@@ -99,6 +99,10 @@ object CognitiveEvidenceReview {
                 return out(Kind.WAITING, Reason.TASK_RUNNING)
             TaskEvidenceLedger.Status.RETURNED_UNVERIFIED ->
                 return out(Kind.NEEDS_OBSERVATION, Reason.UNVERIFIED_RETURN)
+            // This review cannot authenticate a caller's already-observed goal.
+            // Zero action receipts must never masquerade as executed actions.
+            TaskEvidenceLedger.Status.GOAL_OBSERVED ->
+                return out(Kind.NEEDS_OBSERVATION, Reason.UNVERIFIED_RETURN)
             TaskEvidenceLedger.Status.STATE_CONFIRMED -> Unit
         }
         // Only a coherent LOCAL typed action receipt may provide a candidate
