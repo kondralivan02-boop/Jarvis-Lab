@@ -15,7 +15,8 @@ def accepted(script, target=None, old=None, new=None):
     def read(path, *args, **kwargs):
         content = READ(path, *args, **kwargs)
         if target and path.resolve() == (ROOT / target).resolve():
-            assert old in content, 'mutation no longer matches production source'
+            if old not in content:
+                raise RuntimeError('mutation no longer matches production source')
             content = content.replace(old, new, 1)
         return content
     with patch.object(Path, 'read_text', read), redirect_stdout(StringIO()), redirect_stderr(StringIO()):
@@ -53,4 +54,10 @@ cases = [
 ]
 for case in cases:
     assert not accepted(*case), 'unsafe mutation accepted: ' + str(case[:3])
+try:
+    accepted(scripts[0], ORCH, 'NONEXISTENT_MUTATION_TARGET_20261025', 'removed')
+except RuntimeError as error:
+    assert str(error) == 'mutation no longer matches production source'
+else:
+    raise AssertionError('missing mutation target was counted as a rejected unsafe mutation')
 print(f'MIGRATION VALIDATORS: {len(scripts)} positive + {len(cases)} negative controls PASS')
