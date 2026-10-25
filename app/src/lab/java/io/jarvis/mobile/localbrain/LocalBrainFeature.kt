@@ -185,10 +185,20 @@ object LocalBrainFeature {
     fun voiceReviewCurrent(stamp: Long): Boolean =
         voiceReviewEnabled() && generation.get() == stamp
 
+    /**
+     * The native observer may prove that a goal is already satisfied without
+     * dispatching an action. A proposal needing an effect still requires the
+     * existing operation-bound owner confirmation. Neither verdict is authority.
+     */
+    sealed interface VoiceTorchReview {
+        data class RequiresConfirmation(val action: Action.SetFlashlight) : VoiceTorchReview
+        data class GoalAlreadyObserved(val enabled: Boolean) : VoiceTorchReview
+    }
+
     fun reviewVoiceTorchCandidate(
         context: Context, text: String, taskId: Long, cancellationEpoch: Long,
         active: () -> Boolean
-    ): Action.SetFlashlight? {
+    ): VoiceTorchReview? {
         if (!voiceReviewEnabled() || taskId <= 0 || cancellationEpoch < 0 ||
             text.isBlank() || text.length > 128 ||
             Looper.myLooper() == Looper.getMainLooper()) return null
@@ -213,9 +223,20 @@ object LocalBrainFeature {
         val preview = CognitiveAndroidTorchObservation.inspectReadOnly(
             context, taskId, cancellationEpoch, requested
         ).getOrNull() ?: return null
-        if (!live() || preview.handoff !is Handoff.Verdict.RequiresNativeGate) return null
+        if (!live()) return null
         val lock = context.getSystemService(KeyguardManager::class.java) ?: return null
         if (lock.isDeviceLocked || lock.isKeyguardLocked || !live()) return null
+        if (preview.handoff is Handoff.Verdict.UnverifiedAlreadyObserved) {
+            // The symbolic verdict alone is NOT proof. Take a second real Android
+            // sample with the same camera and owner before reporting observed state.
+            if (preview.actualEnabled != requested) return null
+            val readback = CognitiveAndroidTorchObservation.readback(context, preview)
+                .getOrNull() ?: return null
+            if (!live() || lock.isDeviceLocked || lock.isKeyguardLocked ||
+                !readback.targetCurrentlyObserved || readback.actualEnabled != requested) return null
+            return VoiceTorchReview.GoalAlreadyObserved(requested)
+        }
+        if (preview.handoff !is Handoff.Verdict.RequiresNativeGate) return null
         val world = Core.World(preview.captureId, listOf(Core.Observation(
             Core.Fact("device.flashlight.enabled", preview.actualEnabled.toString()),
             preview.capturedAtMs, Core.Source.DEVICE_ADAPTER
@@ -232,7 +253,7 @@ object LocalBrainFeature {
             reviewed.deviceEffectVerified || reviewed.nativeConfirmationSatisfied) return null
         // Voice must issue a new operation-bound confirmation ticket; the
         // existing ActionEngine repeats all security checks at actual dispatch.
-        return typedAction
+        return VoiceTorchReview.RequiresConfirmation(typedAction)
     }
 
     /** Shared bounded integrity-checked weight load, with byte wiping on all paths. */
