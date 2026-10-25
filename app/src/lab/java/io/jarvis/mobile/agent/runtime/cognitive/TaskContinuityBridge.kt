@@ -239,7 +239,8 @@ object TaskContinuityBridge {
             val expectedEvidence = when (ledger.status) {
                 TaskEvidenceLedger.Status.RUNNING, TaskEvidenceLedger.Status.WAITING_CONFIRMATION ->
                     VoiceTaskTrace.Evidence.NONE
-                TaskEvidenceLedger.Status.STATE_CONFIRMED -> VoiceTaskTrace.Evidence.STATE_CONFIRMED
+                TaskEvidenceLedger.Status.STATE_CONFIRMED,
+                TaskEvidenceLedger.Status.GOAL_OBSERVED -> VoiceTaskTrace.Evidence.STATE_CONFIRMED
                 TaskEvidenceLedger.Status.RETURNED_UNVERIFIED -> VoiceTaskTrace.Evidence.RETURNED_UNVERIFIED
                 TaskEvidenceLedger.Status.BLOCKED -> VoiceTaskTrace.Evidence.BLOCKED
                 TaskEvidenceLedger.Status.FAILED -> VoiceTaskTrace.Evidence.FAILED
