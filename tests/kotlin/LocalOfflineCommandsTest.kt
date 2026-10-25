@@ -28,6 +28,9 @@ fun main() {
         check(LocalCommandRouter.match(phrase)?.action == action) { "Missing local route: $phrase" }
         passed++
     }
+    // Deliberately not a fast-path dictionary entry: use reviewed model/Cognitive Core.
+    check(LocalCommandRouter.match("потуши фонарик") == null)
+    passed++
     for (phrase in listOf(
         "дади в настройки", "выключи интернет", "включи блютуз",
         "зайди в настройки и удали аккаунт",
