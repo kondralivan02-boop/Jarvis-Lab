@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from pathlib import Path
 import sys
+import re
 
 ROOT = Path(__file__).resolve().parents[1]
 MAIN = ROOT / "app/src/main/java/io/jarvis/mobile/MainActivity.kt"
@@ -44,13 +45,15 @@ require(
     and 'if (voiceModeStopPending) {' in text,
     "Voice mode button must reflect foreground-service state after return",
 )
+dictation = text[text.index('button("🎙")'):text.index('contentDescription = "Продиктовать сообщение"')]
 require(
-    "if (VoiceForegroundService.serviceRunning || voiceModeStartRequested || voiceModeStopPending) {" in text
-    and 'voiceStatus?.text = "Голосовой режим уже слушает.' in text
-    and "voice.listen()" in text
+    "if (VoiceForegroundService.serviceRunning || voiceModeStartRequested || voiceModeStopPending) {" in dictation
+    and dictation.count("voice.listen()") == 1
+    and re.search(r"else\s*\{\s*voice\.listen\(\)", dictation) is not None
     and "voice.cancelListening()" in text,
     "Chat dictation must not start a second recognizer while Voice mode is running",
 )
+
 require(
     "private fun updateRuntimeInfo()" in text
     and "settingsPanel.addView(runtimeInfo)" in text
@@ -134,13 +137,19 @@ require(
     and "remainingChecks - 1" in text,
     "Voice stop must gate dictation during asynchronous service shutdown",
 )
+startup = text[text.index("private fun waitForVoiceModeStart("):text.index("private fun waitForVoiceModeStop(")]
+start_calls = re.findall(r"waitForVoiceModeStart\((\d+)\)", text)
 require(
-    "waitForVoiceModeStart(16)" in text
-    and "if (!voiceModeStartRequested || voiceModeStopPending) return@postDelayed" in text
-    and 'VoiceForegroundService.serviceRunning -> {' in text
-    and 'voiceStatus?.text = "Запуск голосового режима не подтверждён"' in text,
+    bool(start_calls) and all(1 <= int(n) <= 100 for n in start_calls)
+    and "if (!voiceModeStartRequested || voiceModeStopPending) return@postDelayed" in startup
+    and "VoiceForegroundService.serviceRunning && VoiceStartupTrace.isListeningReady() -> {" in startup
+    and "remainingChecks == 0 -> {" in startup
+    and "voiceModeStartRequested = false" in startup.split("remainingChecks == 0 -> {", 1)[-1]
+    and "waitForVoiceModeStart(remainingChecks - 1)" in startup
+    and '"Запуск голосового режима не подтверждён"' in startup,
     "Voice start must time out its pending UI state if Android never starts the service",
 )
+
 require(
     "logView" not in text,
     "Legacy monolithic logView must not return",

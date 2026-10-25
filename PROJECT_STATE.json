@@ -49,7 +49,7 @@
     "local_brain_model": "Kotlin parity/veto and 7 Python tests PASS",
     "local_brain_boundary": "82/82 PASS after epoch fixture migration",
     "refresh_lifecycle": "23 tests PASS; same production methods, portable compiler runner",
-    "static": "29 validators PASS; four retained failures listed in handoff"
+    "static": "Baseline: 29 validators PASS / four FAIL. Subsequent validator changes recovered from prior session commands; prior 4 positive + 10 negative PASS report, not rerun here."
   },
   "blocked": {
     "android_gradle": "UnknownHostException: services.gradle.org; no cached Gradle distribution, Android SDK absent",
@@ -58,11 +58,29 @@
     "device": "NOT_RUN"
   },
   "remaining": [
-    "Resolve retained UI/voice/navigation/foundation validator failures against source baseline",
+    "Rerun four recovered static validators and tests/python/test_migration_validator_regressions.py in an execution environment; inspect Hearing warmup log/rerun.",
     "Run full Gradle debug/release with native Hearing dependencies",
     "Verify actual installed Lab package/version/signature before any update",
     "Samsung A52 voice/STOP/permissions/readback/CPU/PSS/battery regression",
     "Review cloud provider alternatives and weight/CELL experiments separately, not automatic integration"
   ],
-  "last_updated": "2026-10-25"
+  "last_updated": "2026-10-25",
+  "recovery_checkpoint": {
+    "date": "2026-10-25",
+    "base_remote_head": "343308dbba000dc566f6d16f5ba0b0dac9e09129",
+    "status": "RECOVERED_FROM_PRIOR_SESSION_COMMANDS_NOT_REEXECUTED",
+    "files": [
+      "scripts/validate_agent_navigation.py",
+      "scripts/validate_master_foundation_wiring.py",
+      "scripts/validate_ui_contract.py",
+      "scripts/validate_voice_startup.py",
+      "scripts/build_lab.sh",
+      "tests/python/test_migration_validator_regressions.py"
+    ],
+    "previous_session_report": "4 positive + 10 negative controls PASS; not independently rerun in recovery session",
+    "hearing_warmup": "UNVERIFIED: prior command metadata exitCode=0; test output and log unavailable",
+    "environment": "Previous /workspace/scratch/06dc6d920838/Jarvis-Lab is not attached to this session. Recovery performed in memory using GitHub and prior session history; user computer not used for recovery edits.",
+    "validation": "INSPECTED: recovered added contracts compared with pinned source, mutation suite has 4 positive and 10 negative cases; no trailing whitespace. Python/JVM/git diff --check not rerun.",
+    "android_build": "BLOCKED: services.gradle.org / SDK; not retried"
+  }
 }

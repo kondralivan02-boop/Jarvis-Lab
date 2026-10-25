@@ -28,6 +28,7 @@ if command -v kotlinc >/dev/null 2>&1 && command -v java >/dev/null 2>&1; then
     bash scripts/test_task_evidence_ledger.sh
     bash scripts/test_confirmation_ticket_gate.sh
     bash scripts/test_voice_wake_phrase.sh
+    bash scripts/test_hearing_warmup.sh
     bash scripts/test_cloud_no_action_reply.sh
     bash scripts/test_android_operation_authority_host.sh
 else

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from pathlib import Path
 import sys
+import re
 
 ROOT = Path(__file__).resolve().parents[1]
 orch = (
@@ -35,16 +36,16 @@ require("pendingAppOpenVerification" in orch,
         "Agent must gate follow-up actions on verified app launch")
 require("target package not observed before next action" in orch,
         "Unverified app launch must block the next Android action")
-require(
-    orch.find("pendingAppOpenVerification") < orch.find("val obj = actions.optJSONObject(0)"),
-    "App launch verification gate must run before parsing/executing the next action",
-)
-
-require(
-    "pendingNotificationOpenVerification" in orch
-    and orch.find("pendingNotificationOpenVerification") < orch.find("if (actions.length() > 1)"),
-    "Notification opens must be verified before a follow-up Android action",
-)
+# Null-safe parsing and optional cognitive plans changed spelling, not the gate.
+# Require real matches before comparing offsets: find() == -1 must never PASS.
+parse = re.search(r"val\s+obj\s*=\s*actions\??\.optJSONObject\(0\)", orch)
+multiple = re.search(r"if\s*\((?:actions\s*!=\s*null\s*&&\s*)?actions\.length\(\)\s*>\s*1\)", orch)
+for gate, boundary, message in (
+    ("pendingAppOpenVerification", parse, "App launch verification must precede parsing the next action"),
+    ("pendingNotificationOpenVerification", multiple, "Notification verification must precede accepting follow-up actions"),
+):
+    position = orch.find("val " + gate)
+    require(position >= 0 and boundary is not None and position < boundary.start(), message)
 require(
     "SCREEN_SUMMARY_PACKAGE_PATTERN" in orch
     and "screenSummaryPackageNames(" in orch

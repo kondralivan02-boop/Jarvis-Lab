@@ -57,7 +57,9 @@ warmup = source("hearing/HearingBackendWarmup.kt")
 factory = source("hearing/LabHearingBackendFactory.kt")
 assert "HearingBackendWarmup.prewarm" in main
 assert "maybePrewarmLocalHearing()" in main
-assert "ownerGate.canExecuteAndroidActions(current)" in main
+prewarm = main[main.index("private fun maybePrewarmLocalHearing()"):main.index("override fun onResume()")]
+assert "if (!ownerGate.canExecuteAndroidActions(session)) return" in prewarm
+assert prewarm.index("if (!ownerGate.canExecuteAndroidActions(session)) return") < prewarm.index("HearingBackendWarmup.prewarm")
 assert "VoiceForegroundService.serviceRunning || voiceModeStartRequested || voiceModeStopPending" in main
 assert "HearingBackendWarmup.releaseIdle()" in main
 assert "HearingBackendWarmup.takeOrCreate(" in service

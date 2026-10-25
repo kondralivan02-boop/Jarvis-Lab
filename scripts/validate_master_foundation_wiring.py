@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Narrow source checks, not a claim that master authorization is implemented."""
 from pathlib import Path
+import re
 r=Path(__file__).resolve().parents[1]
 s=(r/'app/src/main/java/io/jarvis/mobile/accessibility/JarvisAccessibilityService.kt').read_text()
 e=(r/'app/src/main/java/io/jarvis/mobile/agent/ActionEngine.kt').read_text()
@@ -11,7 +12,7 @@ checks={
     'non-Lab retains old Accessibility behavior': 'if (!io.jarvis.mobile.BuildConfig.APPLICATION_ID.endsWith(".lab")) return false' in s,
     'window transitions invalidate pending approvals': 'AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED' in s and 'AccessibilityEvent.TYPE_WINDOWS_CHANGED' in s and 'ConfirmationTicketGate.invalidateAll()' in s,
     'Lab subscribes to windows-changed events': 'info.eventTypes = info.eventTypes or AccessibilityEvent.TYPE_WINDOWS_CHANGED' in s and 'serviceInfo = info' in s,
-    'disconnect interrupts invalidate approvals': all(fragment in s for fragment in ('override fun onInterrupt() { invalidatePendingLabConfirmation();', 'override fun onUnbind', 'override fun onDestroy')) and s.count('invalidatePendingLabConfirmation()') >= 4 and 'invalidatePendingLabConfirmation(windowChange=true)' in s and 'ConfirmationTicketGate.invalidateForWindowChange()' in s,
+    'disconnect interrupts invalidate approvals': all(re.search(r'override\s+fun\s+' + method + r'\s*\([^)]*\)[^{]*\{\s*invalidatePendingLabConfirmation\(\)', s) for method in ('onInterrupt', 'onUnbind', 'onDestroy')) and s.count('invalidatePendingLabConfirmation()') >= 4 and 'invalidatePendingLabConfirmation(windowChange=true)' in s and 'ConfirmationTicketGate.invalidateForWindowChange()' in s,
     'unknown traversal fails closed': 'if (node == null) { truncated = true; return false }' in s and 'catch (_: Exception) { true }' in s,
     'direct global screenshot checks sensitivity': 'action == GLOBAL_ACTION_TAKE_SCREENSHOT && isSensitiveWindowActive()' in s,
     'window events do not cancel ordinary commands': 'AgentCommandCancellation.cancel()' not in s,
