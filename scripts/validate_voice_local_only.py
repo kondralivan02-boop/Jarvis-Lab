@@ -46,6 +46,9 @@ assert "candidate.decision != LocalBrainContract.Decision.CANDIDATE_ONLY" in rev
 assert "candidate.slots != LocalBrainContract.Slots(enabled = requested)" in review
 assert "CognitiveAndroidTorchObservation.inspectReadOnly(" in review
 assert "LocalBrainGoalAdapter.inspectHandoffReadOnly(" in review
+assert "CognitiveAndroidTorchObservation.readback(context, preview)" in review
+assert "VoiceTorchReview.GoalAlreadyObserved" in review
+assert "VoiceTorchReview.RequiresConfirmation" in review
 assert "voiceReviewCurrent" in runtime
 assert "reviewVoiceTorchCandidate(" in runtime
 assert runtime.index("if (deferredLocalReview)") < runtime.index("val cloudSession = fresh")
@@ -56,6 +59,10 @@ assert "VoiceTaskTrace.Event.CONFIRMATION_REQUIRED" in runtime
 assert "val allowConfirmedAction = ownerGate.canExecuteAndroidActions(activeSession)" in voice
 assert "val localLabConfirmation =" in voice and "if (localLabConfirmation) null else" in voice
 assert "TaskEvidenceLedger.localResult(evidenceTaskId, pending, result)" in voice
+assert "TaskEvidenceLedger.meaningOrigin(traceId, TaskEvidenceLedger.MeaningOrigin.LOCAL_BRAIN)" in runtime
+assert "TaskEvidenceLedger.goalObserved(traceId)" in runtime
+assert "VoiceTaskTrace.Event.GOAL_OBSERVED" in runtime
+assert "VoiceTaskTrace.Event.PREFLIGHT_BLOCKED" in runtime
 assert "CognitiveAndroidTorchObservation" in torch and "camera.unregisterTorchCallback(callback)" in torch
 for forbidden in ("ActionEngine(", "executeConfirmed(", "AgentRuntime.confirm(", "ConfirmationTicketGate.issue(",
                   "setTorchMode(", "LocalCommandRouter.Match(", "CognitiveRuntimeFeature.setEnabled("):
