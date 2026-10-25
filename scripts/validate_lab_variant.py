@@ -10,6 +10,7 @@ assert 'applicationIdSuffix' not in b and 'diagnosticsLab' not in b
 assert 'versionCode = 14' in b
 assert 'namespace = "io.jarvis.mobile"' in b
 assert 'java.srcDir("src/lab/java")' in b
+assert 'kotlin.srcDir("src/lab/java")' in b
 assert 'implementation(project(":cell-contract"))' in b
 for field in ['TASK_FLOW_ENABLED','LOCAL_BRAIN_SHADOW_ENABLED','COGNITIVE_RUNTIME_ENABLED']:
  assert f'"{field}"' in b

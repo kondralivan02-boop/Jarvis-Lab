@@ -7,6 +7,17 @@ import java.util.concurrent.atomic.AtomicReference
 
 /** Host-only task slot: deterministic pause after invalidation, before sink replacement. */
 object TaskContext {
+    // Borrowed meaning is not exercised by this deterministic admission fixture.
+    // Its lifecycle and snapshot checks use the production TaskContext in voice tests.
+    enum class Origin { USER_TURN, MODEL, CELL }
+    data class Turn(val id: String, val origin: Origin)
+    data class Meaning(val downSteps: Int? = null,
+        val conditions: List<String> = emptyList(), val negations: Set<String> = emptySet(),
+        val order: List<String> = emptyList(), val unsupported: Set<String> = emptySet())
+    data class MeaningToken(val epoch: Long)
+    data class MeaningSnapshot(val token: MeaningToken, val meaning: Meaning, val turns: List<Turn>)
+    fun meaning(token: MeaningToken, currentEpoch: Long): MeaningSnapshot? = null
+
     enum class Stage { OPENED, QUEUED, CANCELLED }
     data class Task(val taskId: Long, val cancellationEpoch: Long,
         val requestGeneration: Long, val stage: Stage)

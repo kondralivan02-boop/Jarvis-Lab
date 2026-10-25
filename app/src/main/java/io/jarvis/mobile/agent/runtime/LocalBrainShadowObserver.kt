@@ -6,6 +6,11 @@ import io.jarvis.mobile.agent.AgentCommandCancellation
 object LocalBrainShadowObserver {
     fun interface Sink {
         fun enqueue(text: String, task: TaskContext.Task, active: () -> Boolean)
+
+        /** Read-only borrowed meaning; the voice owner retains the task lifecycle. */
+        fun observeAcceptedMeaning(
+            text: String, meaning: TaskContext.MeaningSnapshot, active: () -> Boolean
+        ) = Unit
     }
 
     private class Registration(val sink: Sink?)
@@ -17,6 +22,27 @@ object LocalBrainShadowObserver {
     fun install(observer: Sink?) = synchronized(installLock) {
         TaskContext.invalidateAll()
         registration = Registration(observer)
+    }
+
+    /** Observe accepted input without opening, advancing, closing, or cancelling its task. */
+    fun observeAcceptedMeaning(text: String, meaning: TaskContext.MeaningSnapshot) {
+        val captured = registration
+        val observer = captured.sink ?: return
+        if (text.isBlank() || text.length > 128) return
+        val typed = meaning.meaning
+        if (typed.downSteps == null || typed.conditions.isNotEmpty() ||
+            typed.negations.isNotEmpty() || typed.order.isNotEmpty() ||
+            typed.unsupported.isNotEmpty() || meaning.turns.size != 2 ||
+            meaning.turns.any { it.origin != TaskContext.Origin.USER_TURN }) return
+        val epoch = meaning.token.epoch
+        fun active(): Boolean = registration === captured &&
+            AgentCommandCancellation.isActive(epoch) &&
+            TaskContext.meaning(meaning.token, epoch) == meaning &&
+            registration === captured && AgentCommandCancellation.isActive(epoch)
+        // A failed diagnostic cannot revoke the borrowed owner's context.
+        runCatching {
+            if (active()) observer.observeAcceptedMeaning(text, meaning, ::active)
+        }
     }
 
     fun observe(text: String, epoch: Long, active: () -> Boolean) {

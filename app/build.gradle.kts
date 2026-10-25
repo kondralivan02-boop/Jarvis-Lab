@@ -127,6 +127,7 @@ val prepareHearingModels by tasks.registering(Exec::class) {
 // Reuse the existing Lab implementations in both debug and release.
 android.sourceSets.getByName("main").apply {
     java.srcDir("src/lab/java")
+    kotlin.srcDir("src/lab/java")
     kotlin.srcDir(rootProject.file("lab-research/speech-engine/kotlin/src"))
     assets.srcDir("src/lab/assets")
     assets.srcDir(rootProject.file(".local/hearing/assets"))

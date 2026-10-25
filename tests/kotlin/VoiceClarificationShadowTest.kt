@@ -155,5 +155,39 @@ fun main() {
     verify(observe("на два деления", "off2", 60_100) == null, "switch OFF")
     verify(!TaskContext.isMeaningFresh(disabled.token, 7), "OFF invalidates context")
     verify(TaskContext.current() == null, "no live task after OFF")
+    // A broken borrowed sink must not cancel/close the voice-owned context.
+    var borrowedCalls = 0
+    var throwingCallback: (() -> Boolean)? = null
+    val brokenSink = object : LocalBrainShadowObserver.Sink {
+        override fun enqueue(text: String, task: TaskContext.Task, active: () -> Boolean) =
+            error("borrowed meaning must not enqueue an owned shadow task")
+        override fun observeAcceptedMeaning(
+            text: String, meaning: TaskContext.MeaningSnapshot, active: () -> Boolean
+        ) {
+            borrowedCalls++
+            throwingCallback = active
+            error("optional model failed")
+        }
+    }
+    LocalBrainShadowObserver.install(brokenSink)
+    requireNotNull(observe("убавь громкость", "broken1", 70_000))
+    val retained = requireNotNull(observe("на два деления", "broken2", 70_100))
+    verify(borrowedCalls == 1 && TaskContext.meaning(retained.token, 7) == retained,
+        "throwing borrowed sink cannot mutate or cancel accepted meaning")
+    verify(TaskContext.current()?.stage == TaskContext.Stage.OPENED &&
+        !TaskContext.authorityFor(retained.token.taskId), "borrow grants no stage or authority")
+    LocalBrainShadowObserver.observeAcceptedMeaning("", retained)
+    LocalBrainShadowObserver.observeAcceptedMeaning("x".repeat(129), retained)
+    verify(borrowedCalls == 1, "borrowed text remains bounded")
+    val replacedCallback = requireNotNull(throwingCallback)
+    verify(replacedCallback(), "failed sink does not revoke owner freshness")
+    LocalBrainShadowObserver.install(brokenSink)
+    val replacement = TaskContext.begin(7)
+    verify(!replacedCallback(), "reinstalling the same sink revokes borrowed callback")
+    LocalBrainShadowObserver.observeAcceptedMeaning("убавь громкость", retained)
+    verify(borrowedCalls == 1 && TaskContext.isFresh(replacement),
+        "stale borrowed delivery cannot replace or cancel successor")
+    LocalBrainShadowObserver.install(null)
+    VoiceClarificationShadow.reset()
     println("VOICE_CLARIFICATION_SHADOW_PASS $checks")
 }
