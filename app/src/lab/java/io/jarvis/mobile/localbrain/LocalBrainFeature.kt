@@ -9,6 +9,7 @@ import android.widget.LinearLayout
 import android.widget.Switch
 import android.widget.TextView
 import io.jarvis.mobile.BuildConfig
+import io.jarvis.mobile.agent.Action
 import io.jarvis.mobile.agent.AgentCommandCancellation
 import io.jarvis.mobile.agent.AndroidOperationAuthority
 import io.jarvis.mobile.agent.runtime.LocalBrainShadowObserver
@@ -17,6 +18,7 @@ import io.jarvis.mobile.agent.runtime.ShadowTaskQueue
 import io.jarvis.mobile.agent.runtime.cognitive.CognitiveAndroidVolumeObservation
 import io.jarvis.mobile.agent.runtime.cognitive.CognitiveAndroidTorchObservation
 import io.jarvis.mobile.agent.runtime.cognitive.GoalReasoningCore as Core
+import io.jarvis.mobile.agent.runtime.cognitive.CognitiveStepHandoff as Handoff
 import java.security.MessageDigest
 import java.util.concurrent.ArrayBlockingQueue
 import java.util.concurrent.RejectedExecutionException
@@ -165,6 +167,63 @@ object LocalBrainFeature {
         } catch (_: RejectedExecutionException) {
             // A rejected diagnostic must never cancel the live voice meaning.
         }
+    }
+
+    /**
+     * Existing voice worker may request a bounded, reviewed torch hypothesis.
+     * The model never executes Android actions, issues tickets or supplies authority.
+     * This is only usable from the active Lab voice worker after explicit opt-in.
+     */
+    fun voiceReviewEnabled(): Boolean =
+        BuildConfig.APPLICATION_ID == "io.jarvis.mobile.lab" &&
+            BuildConfig.LOCAL_BRAIN_SHADOW_ENABLED && enabled
+
+    fun reviewVoiceTorchCandidate(
+        context: Context, text: String, taskId: Long, cancellationEpoch: Long,
+        active: () -> Boolean
+    ): Action.SetFlashlight? {
+        if (!voiceReviewEnabled() || taskId <= 0 || cancellationEpoch < 0 ||
+            text.isBlank() || text.length > 128 ||
+            Looper.myLooper() == Looper.getMainLooper()) return null
+        val stamp = generation.get()
+        fun live(): Boolean = voiceReviewEnabled() && generation.get() == stamp &&
+            AgentCommandCancellation.isActive(cancellationEpoch) &&
+            runCatching { active() }.getOrDefault(false)
+        if (!live()) return null
+        // Uncalibrated neural scores are never permission. Only a narrow
+        // model hypothesis can be considered for explicit owner confirmation.
+        val candidate = runCatching { inferModel(context, text) }.getOrNull() ?: return null
+        if (!live() || candidate.decision != LocalBrainContract.Decision.CANDIDATE_ONLY ||
+            candidate.constraints.isNotEmpty() || candidate.missingSlots.isNotEmpty()) return null
+        val requested = when (candidate.capability) {
+            LocalBrainContract.Capability.FLASHLIGHT_ON -> true
+            LocalBrainContract.Capability.FLASHLIGHT_OFF -> false
+            else -> return null
+        }
+        if (candidate.slots != LocalBrainContract.Slots(enabled = requested)) return null
+        // The real Android observer owns the device-state provenance; the
+        // symbolic Core/adapter alone cannot attest the flashlight state.
+        val preview = CognitiveAndroidTorchObservation.inspectReadOnly(
+            context, taskId, cancellationEpoch, requested
+        ).getOrNull() ?: return null
+        if (!live() || preview.handoff !is Handoff.Verdict.RequiresNativeGate) return null
+        val world = Core.World(preview.captureId, listOf(Core.Observation(
+            Core.Fact("device.flashlight.enabled", preview.actualEnabled.toString()),
+            preview.capturedAtMs, Core.Source.DEVICE_ADAPTER
+        )))
+        val reviewed = LocalBrainGoalAdapter.inspectHandoffReadOnly(
+            candidate, world, taskId, cancellationEpoch,
+            AgentCommandCancellation.snapshot(), SystemClock.elapsedRealtime(),
+            ownerReady = true, unlocked = true, isActive = ::live
+        ).getOrNull() as? Handoff.Verdict.RequiresNativeGate ?: return null
+        val typedAction = Action.SetFlashlight(requested)
+        if (!live() || reviewed.taskId != taskId ||
+            reviewed.cancellationEpoch != cancellationEpoch ||
+            reviewed.action != typedAction || reviewed.authorityGranted ||
+            reviewed.deviceEffectVerified || reviewed.nativeConfirmationSatisfied) return null
+        // Voice must issue a new operation-bound confirmation ticket; the
+        // existing ActionEngine repeats all security checks at actual dispatch.
+        return typedAction
     }
 
     /** Shared bounded integrity-checked weight load, with byte wiping on all paths. */
