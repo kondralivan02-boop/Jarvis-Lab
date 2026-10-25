@@ -5,8 +5,8 @@
   "commit_sha": "Resolve git rev-parse HEAD; self-reference is intentionally not hardcoded",
   "source_baseline": "2ce3f8326fb8c0d05a4751477a2aa5d71dcc6063",
   "selected_research_head": "57e893c0a783f01118105f2340b5e27fe340b298",
-  "current_goal": "Validate standalone Lab migration and signed update before adoption",
-  "status": "PARTIAL_ANDROID_BUILD_BLOCKED",
+  "current_goal": "Finalize reviewed Local Brain → Cognitive Core voice integration on Samsung A52 after successful v15 Android build",
+  "status": "PARTIAL_MIGRATION_PLUS_V15_FEATURE_BUILT_DEVICE_UNVERIFIED",
   "app": {
     "application_id": "io.jarvis.mobile.lab",
     "namespace": "io.jarvis.mobile",
@@ -82,5 +82,46 @@
     "environment": "Previous /workspace/scratch/06dc6d920838/Jarvis-Lab is not attached to this session. Recovery performed in memory using GitHub and prior session history; user computer not used for recovery edits.",
     "validation": "INSPECTED: recovered added contracts compared with pinned source, mutation suite has 4 positive and 10 negative cases; no trailing whitespace. Python/JVM/git diff --check not rerun.",
     "android_build": "BLOCKED: services.gradle.org / SDK; not retried"
+  },
+  "active_feature_validation": {
+    "branch": "feature/localbrain-reviewed-torch-20261025",
+    "source_remote_head_before_docs": "24340ee5bab5c7c4eda51557df5b2ed20e8236a4",
+    "build_environment": "Vercel named sandbox jarvis-lab-android-build-20261025, isolated validation worktree based on preserved ephemeral ceba8b61 source snapshot (229 of 535 tracked GitHub files; all 229 common files matched expected base before 4 Kotlin overlays; build.gradle.kts v15 overlay); not an exact full remote checkout",
+    "build_ref_embedded": "ceba8b61be497b82c2d45bc2829630a6fc054eed-dirty",
+    "app_version_code": 15,
+    "app_version_name": "0.7.1-lab",
+    "app_id": "io.jarvis.mobile.lab",
+    "local_brain_build_flag": true,
+    "model_runtime_opt_in": "OFF until user toggles in existing settings; local_only voice separate manual setting",
+    "gradle_compile": "PASS :app:compileDebugKotlin",
+    "gradle_assemble": "PASS :app:assembleDebug (57 tasks, 1m)",
+    "jvm_host_checks": [
+      "offline routing 91 PASS",
+      "wake/custom/STOP PASS",
+      "Local Brain boundary 82/82 PASS",
+      "native torch contract 46/46 PASS",
+      "ConfirmationTicketGate 35/35 PASS"
+    ],
+    "python_validators_pass": [
+      "validate_lab_variant.py",
+      "validate_voice_local_only.py",
+      "validate_security_contract.py",
+      "validate_shared_agent_runtime.py",
+      "validate_runtime_diagnostics.py",
+      "validate_confirmation_lifecycle.py"
+    ],
+    "apk_size_bytes": 131280392,
+    "apk_sha256": "d848a0ded1ff581aa0bb3f54388e590155928bf58e21fab0320b906593ab83ee",
+    "previous_apk_sha256": "6a3f4281385489196eb8d5c89486362b43ad6906cd7aea0efdf741630562c295",
+    "signer_cert_sha256": "4f90cea6c93b8ff98ec284c72a435f189f584ecb3783815d24b22658d2cef8ed",
+    "native_lab_update_check": "PASS: same package & signer; versionCode 14→15",
+    "device": "NOT RUN: Samsung A52 unavailable via available tools",
+    "publishing": "NOT DONE; artifact currently in named Vercel sandbox, not Google Drive or GitHub Release",
+    "risks": [
+      "No full canonical repository checkout; 306 remote files (mostly tests, docs, scripts) not present in ephemeral APK checkout.",
+      "Installed Android device verification and effects/STOP remain UNVERIFIED.",
+      "Android ASR may omit punctuation; question/speech-act distinction remains limited.",
+      "Compiler warnings exist; no new Kotlin compilation errors."
+    ]
   }
 }
