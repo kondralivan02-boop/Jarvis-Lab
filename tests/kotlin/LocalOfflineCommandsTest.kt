@@ -45,5 +45,23 @@ fun main() {
     passed++
     check(VoiceWakePhrase.commandAfterWake("сейчас слово Джарвис открой настройки") == null)
     passed++
+    // A question must never be silently converted into an Android action.
+    // Wake stripping and local routing must preserve that distinction.
+    for (command in listOf("включи фонарик", "выключи фонарик", "открой настройки",
+        "домой", "вернись назад", "покажи уведомления")) {
+        for (suffix in listOf("?", "?!", " ?", "??", "？")) {
+            check(LocalCommandRouter.match(command + suffix) == null) {
+                "Question interpreted as a local command: $command$suffix"
+            }
+            val afterWakeQuestion = checkNotNull(
+                VoiceWakePhrase.commandAfterWake("Джарвис, $command$suffix"))
+            check(LocalCommandRouter.match(afterWakeQuestion) == null) {
+                "Wake-question interpreted as local action: $command$suffix"
+            }
+            passed += 2
+        }
+    }
+    check(LocalCommandRouter.match("включи фонарик!")?.action == Action.SetFlashlight(true))
+    passed++
     println("LOCAL OFFLINE ROUTING: PASS $passed")
 }
