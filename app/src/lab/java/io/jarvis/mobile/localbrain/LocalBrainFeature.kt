@@ -214,6 +214,8 @@ object LocalBrainFeature {
             context, taskId, cancellationEpoch, requested
         ).getOrNull() ?: return null
         if (!live() || preview.handoff !is Handoff.Verdict.RequiresNativeGate) return null
+        val lock = context.getSystemService(KeyguardManager::class.java) ?: return null
+        if (lock.isDeviceLocked || lock.isKeyguardLocked || !live()) return null
         val world = Core.World(preview.captureId, listOf(Core.Observation(
             Core.Fact("device.flashlight.enabled", preview.actualEnabled.toString()),
             preview.capturedAtMs, Core.Source.DEVICE_ADAPTER
