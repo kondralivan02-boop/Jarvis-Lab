@@ -12,8 +12,10 @@ import java.util.LinkedHashMap
  */
 object TaskEvidenceLedger {
     enum class Route { UNKNOWN, LOCAL, CLOUD }
+    /** Where a proposed meaning originated; never a permission or a training label. */
+    enum class MeaningOrigin { NONE, LOCAL_RULE, LOCAL_BRAIN }
     enum class Status {
-        RUNNING, WAITING_CONFIRMATION, STATE_CONFIRMED, RETURNED_UNVERIFIED,
+        RUNNING, WAITING_CONFIRMATION, GOAL_OBSERVED, STATE_CONFIRMED, RETURNED_UNVERIFIED,
         BLOCKED, FAILED, CANCELLED
     }
 
@@ -53,7 +55,8 @@ object TaskEvidenceLedger {
         val startedAtMs: Long,
         val durationMs: Long? = null,
         val hadConfirmation: Boolean = false,
-        val actionReceipts: ActionReceipts = ActionReceipts()
+        val actionReceipts: ActionReceipts = ActionReceipts(),
+        val meaningOrigin: MeaningOrigin = MeaningOrigin.NONE
     )
 
     private const val MAX_TASKS = 32
@@ -71,6 +74,29 @@ object TaskEvidenceLedger {
     @Synchronized
     fun route(id: Long, route: Route) = mutate(id) { current ->
         if (current.status != Status.RUNNING) current else current.copy(route = route)
+    }
+
+    /** Retains a typed hypothesis source on the SAME bounded voice task. */
+    @Synchronized
+    fun meaningOrigin(id: Long, origin: MeaningOrigin) = mutate(id) { current ->
+        if (current.status != Status.RUNNING || origin == MeaningOrigin.NONE ||
+            current.meaningOrigin != MeaningOrigin.NONE) current
+        else current.copy(meaningOrigin = origin)
+    }
+
+    /**
+     * A real Android observation twice confirmed a neural goal ALREADY true.
+     * No Android action was dispatched. Keep this distinct from action receipts.
+     * The trusted native adapter and liveness checks must precede this call.
+     */
+    @Synchronized
+    fun goalObserved(id: Long) = mutate(id) { current ->
+        if (current.status != Status.RUNNING || current.route != Route.LOCAL ||
+            current.meaningOrigin != MeaningOrigin.LOCAL_BRAIN) current
+        else current.copy(
+            status = Status.GOAL_OBSERVED,
+            evidence = VoiceTaskTrace.Evidence.STATE_CONFIRMED
+        )
     }
 
     @Synchronized
@@ -145,6 +171,7 @@ object TaskEvidenceLedger {
             append(" route=").append(entry.route.name)
             append(" status=").append(entry.status.name)
             append(" evidence=").append(entry.evidence.name)
+            append(" meaning_origin=").append(entry.meaningOrigin.name)
             append(" duration_ms=").append(entry.durationMs?.toString() ?: "pending")
             append(" confirmation=").append(entry.hadConfirmation)
             append(" actions_total=").append(entry.actionReceipts.total)
