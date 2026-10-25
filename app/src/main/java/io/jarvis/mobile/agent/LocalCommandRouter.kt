@@ -10,6 +10,8 @@ object LocalCommandRouter {
     )
 
     fun match(raw: String): Match? {
+        // A question is not permission to execute an Android action.
+        if ('?' in raw || '？' in raw) return null
         val command = normalize(raw)
 
         return when (command) {
