@@ -108,6 +108,12 @@ fun main() {
     check(!VoiceStopPhrases.matches("Рико, стоп музыку", "Рико"))
     check(!VoiceStopPhrases.matches("слово Рико стоп", "Рико"))
     println("CUSTOM WAKE JVM: PASS; assertions=23")
+    // End punctuation must retain the question/command distinction for local routing.
+    check(VoiceWakePhrase.commandAfterWake("Джарвис, включи фонарик?") == "включи фонарик?")
+    check(VoiceWakePhrase.commandWithinWakeWindow("включи фонарик?") == "включи фонарик?")
+    check(VoiceWakePhrase.commandAfterWake("Джарвис, открой настройки?!") == "открой настройки?")
+    check(VoiceWakePhrase.commandAfterWake("Джарвис?") == "")
+    check(VoiceWakePhrase.commandAfterWake("Джарвис? расскажи погоду") == "расскажи погоду")
     println("VOICE WAKE JVM: PASS; valid=${accepted.size}; invalid=${rejected.size}; window=${followUpWindow.size}")
     // Regression: "Jarvis, cancel" must cancel, not become a new cloud/local command.
     val stopAccepted = listOf(
