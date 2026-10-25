@@ -919,6 +919,7 @@ class VoiceForegroundService : Service(), RecognitionListener, TextToSpeech.OnIn
                     if (!commandIsActive()) {
                         return@Thread
                     }
+                    TaskEvidenceLedger.meaningOrigin(traceId, TaskEvidenceLedger.MeaningOrigin.LOCAL_RULE)
                     val localDiagnosticType = when (val action = localMatch.action) {
                         is Action.SetFlashlight -> "SetFlashlight(enabled=${action.enabled})"
                         else -> action.javaClass.simpleName
@@ -956,24 +957,37 @@ class VoiceForegroundService : Service(), RecognitionListener, TextToSpeech.OnIn
                     // Only the current task may accept a neural proposal. The
                     // cognitive review reads real torch state; neither that
                     // review nor a learned class is Android execution authority.
-                    val proposed = io.jarvis.mobile.localbrain.LocalBrainFeature.reviewVoiceTorchCandidate(
+                    val review = io.jarvis.mobile.localbrain.LocalBrainFeature.reviewVoiceTorchCandidate(
                         this@VoiceForegroundService, command, traceId, cancellationEpoch, commandIsActive
                     )
                     if (!commandIsActive()) return@Thread
-                    if (proposed == null || voiceReviewStamp == null ||
-                        !io.jarvis.mobile.localbrain.LocalBrainFeature.voiceReviewCurrent(voiceReviewStamp)) {
-                        VoiceDiagnosticSession.recordRoute(traceId, command, false)
-                        VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.ROUTE_CLOUD)
-                        TaskEvidenceLedger.route(traceId, TaskEvidenceLedger.Route.CLOUD)
-                        VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.CLOUD_DISABLED, VoiceTaskTrace.Evidence.BLOCKED)
-                        TaskEvidenceLedger.blocked(traceId)
-                        speakIfActive("Не удалось безопасно определить локальное действие. Облачный запрос отключён.",
-                            commandIsActive)
-                        return@Thread
-                    }
+                    // The neural review is LOCAL, including its refusals; it
+                    // must not be falsely labelled a cloud request in evidence.
                     VoiceDiagnosticSession.recordRoute(traceId, command, true)
                     VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.ROUTE_LOCAL)
                     TaskEvidenceLedger.route(traceId, TaskEvidenceLedger.Route.LOCAL)
+                    if (review == null || voiceReviewStamp == null ||
+                        !io.jarvis.mobile.localbrain.LocalBrainFeature.voiceReviewCurrent(voiceReviewStamp)) {
+                        VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.PREFLIGHT_BLOCKED,
+                            VoiceTaskTrace.Evidence.BLOCKED)
+                        TaskEvidenceLedger.blocked(traceId)
+                        speakIfActive("Локальная модель не смогла безопасно проверить запрос. Действие не выполнено.",
+                            commandIsActive)
+                        return@Thread
+                    }
+                    TaskEvidenceLedger.meaningOrigin(traceId, TaskEvidenceLedger.MeaningOrigin.LOCAL_BRAIN)
+                    if (review is io.jarvis.mobile.localbrain.LocalBrainFeature.VoiceTorchReview.GoalAlreadyObserved) {
+                        // Two independent Android torch samples matched the goal.
+                        // No action, approval ticket or action receipt exists.
+                        if (!commandIsActive()) return@Thread
+                        TaskEvidenceLedger.goalObserved(traceId)
+                        VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.GOAL_OBSERVED,
+                            VoiceTaskTrace.Evidence.STATE_CONFIRMED)
+                        speakIfActive(if (review.enabled) "Фонарик уже включён." else "Фонарик уже выключен.",
+                            commandIsActive)
+                        return@Thread
+                    }
+                    val proposed = (review as io.jarvis.mobile.localbrain.LocalBrainFeature.VoiceTorchReview.RequiresConfirmation).action
                     val binding = runCatching {
                         io.jarvis.mobile.agent.AndroidOperationAuthority.snapshot(this@VoiceForegroundService, proposed)
                     }.getOrNull()
