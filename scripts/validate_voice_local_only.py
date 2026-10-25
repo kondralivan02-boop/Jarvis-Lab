@@ -30,4 +30,35 @@ assert 'getBoolean("local_only", false)' in main
 on_create = main.split("override fun onCreate(", 1)[1].split("private fun offerConversationAfterUpdate", 1)[0]
 assert "it.subject.isNotBlank() && !labLocalOnly" in on_create
 assert "loadModels(it)" in on_create
+# Neural voice proposals remain read-only until an operation-bound owner confirmation.
+brain = read("app/src/lab/java/io/jarvis/mobile/localbrain/LocalBrainFeature.kt")
+review = brain.split("fun reviewVoiceTorchCandidate(", 1)[1].split(
+    "/** Shared bounded integrity-checked weight load", 1)[0]
+torch = read("app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveAndroidTorchObservation.kt")
+assert 'BuildConfig.LOCAL_BRAIN_SHADOW_ENABLED && enabled' in brain
+assert "fun voiceReviewStamp(): Long?" in brain
+assert "fun voiceReviewCurrent(stamp: Long)" in brain
+assert "if (!on) io.jarvis.mobile.agent.ConfirmationTicketGate.invalidateAll()" in brain
+assert "Looper.myLooper() == Looper.getMainLooper()" in review
+assert "text.length > 128" in review
+assert "inferModel(context, text)" in review
+assert "candidate.decision != LocalBrainContract.Decision.CANDIDATE_ONLY" in review
+assert "candidate.slots != LocalBrainContract.Slots(enabled = requested)" in review
+assert "CognitiveAndroidTorchObservation.inspectReadOnly(" in review
+assert "LocalBrainGoalAdapter.inspectHandoffReadOnly(" in review
+assert "voiceReviewCurrent" in runtime
+assert "reviewVoiceTorchCandidate(" in runtime
+assert runtime.index("if (deferredLocalReview)") < runtime.index("val cloudSession = fresh")
+assert "ConfirmationTicketGate.issue(proposed, cancellationEpoch, prompt, binding)" in runtime
+assert "AndroidOperationAuthority.snapshot(this@VoiceForegroundService, proposed)" in runtime
+assert "pendingConfirmation = proposed" in runtime and "TaskEvidenceLedger.pendingConfirmation(traceId)" in runtime
+assert "VoiceTaskTrace.Event.CONFIRMATION_REQUIRED" in runtime
+assert "val allowConfirmedAction = ownerGate.canExecuteAndroidActions(activeSession)" in voice
+assert "val localLabConfirmation =" in voice and "if (localLabConfirmation) null else" in voice
+assert "TaskEvidenceLedger.localResult(evidenceTaskId, pending, result)" in voice
+assert "CognitiveAndroidTorchObservation" in torch and "camera.unregisterTorchCallback(callback)" in torch
+for forbidden in ("ActionEngine(", "executeConfirmed(", "AgentRuntime.confirm(", "ConfirmationTicketGate.issue(",
+                  "setTorchMode(", "LocalCommandRouter.Match(", "CognitiveRuntimeFeature.setEnabled("):
+    assert forbidden not in review, "model review must not authorize or dispatch: " + forbidden
+print("VOICE LOCAL-BRAIN REVIEW WIRING: PASS (static only)")
 print("VOICE LOCAL-ONLY WIRING: PASS")
