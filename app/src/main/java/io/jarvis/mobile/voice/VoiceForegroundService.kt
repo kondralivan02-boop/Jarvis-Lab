@@ -971,6 +971,9 @@ class VoiceForegroundService : Service(), RecognitionListener, TextToSpeech.OnIn
                             commandIsActive)
                         return@Thread
                     }
+                    VoiceDiagnosticSession.recordRoute(traceId, command, true)
+                    VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.ROUTE_LOCAL)
+                    TaskEvidenceLedger.route(traceId, TaskEvidenceLedger.Route.LOCAL)
                     val binding = runCatching {
                         io.jarvis.mobile.agent.AndroidOperationAuthority.snapshot(this@VoiceForegroundService, proposed)
                     }.getOrNull()
@@ -994,9 +997,6 @@ class VoiceForegroundService : Service(), RecognitionListener, TextToSpeech.OnIn
                         }
                         return@Thread
                     }
-                    VoiceDiagnosticSession.recordRoute(traceId, command, true)
-                    VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.ROUTE_LOCAL)
-                    TaskEvidenceLedger.route(traceId, TaskEvidenceLedger.Route.LOCAL)
                     pendingConfirmationTicket = ticket
                     pendingConfirmation = proposed
                     pendingTaskId = traceId
