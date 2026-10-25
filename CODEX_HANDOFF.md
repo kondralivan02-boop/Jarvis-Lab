@@ -1,5 +1,16 @@
 # Jarvis Lab — текущая передача, 25.10.2026
 
+## Текущий Lab-патч: подтверждаемое локальное предложение фонарика — 25.10.2026
+
+**IMPLEMENTED, NOT BUILT, DEVICE UNVERIFIED.** Ветка `feature/localbrain-reviewed-torch-20261025` создана от `fix/local-question-intent-boundary-20261025` (в неё входит защита вопроса «Джарвис, включи фонарик?»). Активная базовая ветка `migration/standalone-lab-20261025` не изменялась; изменений других агентов не перезаписывали.
+
+Цель: при локальном голосовом режиме и явном включении уже существующего Local Brain использовать INT8-модель только как источник **гипотезы** для фонарика. На существующем голосовом worker запрашивается проверка `CognitiveAndroidTorchObservation.inspectReadOnly` с действительной выборкой Android, затем `LocalBrainGoalAdapter.inspectHandoffReadOnly` и строгая сверка задачи, STOP-эпохи, opt-in поколения, блокировки экрана и точного `Action.SetFlashlight`. Модель не передаёт полномочий и не делает dispatch. Голосовой путь создаёт обязательный operation-bound `ConfirmationTicketGate`; только после отдельного подтверждения пользовательской речью штатные `AgentRuntime.confirm / AndroidOperationAuthority / ActionEngine` могут исполнить действие. При неизвестном смысле, недоступном observer, STOP, stale generation или отказе подтверждения остаётся BLOCKED. Рабочая APK остаётся одной; эксперимент не включён по умолчанию (build flag + ручной toggle).
+
+Сопутствующее исправление: в local-only Lab подтверждение не требует облачной сессии; OwnerGate и AndroidOperationAuthority повторно проверяют native authority. Выключение Local Brain отзывает ожидающий ticket.
+
+Проверки: 31/31 программных статических source-contract проверок непосредственно по считанным файлам GitHub — PASS. **Полный существующий Python/JVM runner и Kotlin/Gradle build НЕ ЗАПУСКАЛИСЬ; Android устройство НЕ ПРОВЕРЕНО.** Следующий этап: доступный checkout → `python3 scripts/validate_voice_local_only.py`, `bash scripts/test_voice_local_only.sh`, `bash scripts/test_voice_wake_phrase.sh`, `bash lab-research/local-brain/test-boundary.sh`, `bash scripts/test_cognitive_android_torch_jvm.sh`, `git diff --check`; затем сборка единой APK с подписанной совместимостью и фактическое испытание на A52. Не сливать ветку без проверок и принятия владельцем. Тестовые веса и синтетические наблюдения сами по себе не доказывают работоспособность на телефоне.
+
+
 **Статус: PARTIAL — самостоятельные исходники и host-проверки подготовлены; Android build/signature/device заблокированы или не проверены.** Рабочий репозиторий kondralivan02-boop/Jarvis-Lab, ветка migration/standalone-lab-20261025. Точный текущий commit получать `git rev-parse HEAD`; исходное происхождение указано в docs/MIGRATION_20261025.md. Не считать этот документ свидетельством принятия основной версии.
 
 ## Аварийное сохранение поздних изменений, 25.10.2026
