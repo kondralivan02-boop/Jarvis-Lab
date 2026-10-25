@@ -650,12 +650,14 @@ class VoiceForegroundService : Service(), RecognitionListener, TextToSpeech.OnIn
             scheduleListen(150L)
             val worker = Thread {
                 try {
-                    val activeSession =
-                        auth.existingSession()
-                            ?.also {
-                                session = it
-                            }
-                    if (activeSession == null) {
+                    // Voice in local-only Lab must not consult an OpenAI session
+                    // merely to dispatch an already confirmed local hypothesis.
+                    val localLabConfirmation =
+                        io.jarvis.mobile.BuildConfig.APPLICATION_ID == "io.jarvis.mobile.lab" &&
+                            isVoiceLocalOnly()
+                    val activeSession = if (localLabConfirmation) null else
+                        auth.existingSession()?.also { session = it }
+                    if (activeSession == null && !localLabConfirmation) {
                         session = null
                     }
                     // LOCAL_APP authority depends on Android native gates, not
