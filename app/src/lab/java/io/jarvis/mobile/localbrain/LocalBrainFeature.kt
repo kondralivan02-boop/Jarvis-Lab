@@ -178,6 +178,10 @@ object LocalBrainFeature {
         BuildConfig.APPLICATION_ID == "io.jarvis.mobile.lab" &&
             BuildConfig.LOCAL_BRAIN_SHADOW_ENABLED && enabled
 
+    fun voiceReviewStamp(): Long? = if (voiceReviewEnabled()) generation.get() else null
+    fun voiceReviewCurrent(stamp: Long): Boolean =
+        voiceReviewEnabled() && generation.get() == stamp
+
     fun reviewVoiceTorchCandidate(
         context: Context, text: String, taskId: Long, cancellationEpoch: Long,
         active: () -> Boolean
