@@ -67,6 +67,12 @@ object CognitiveEvidenceReviewTest {
         case("mixed verified/unverified receipts are not full completion") {
             expect(Review.Kind.NEEDS_OBSERVATION, review(receipt(confirmed = 1, unverified = 1)), Review.Reason.PARTIAL_OR_UNVERIFIED_ACTIONS)
         }
+        case("native goal observed without action does not become cognitive action evidence") {
+            val noAction = receipt(
+                status = Ledger.Status.GOAL_OBSERVED, confirmed = 0, total = 0
+            ).copy(meaningOrigin = Ledger.MeaningOrigin.LOCAL_BRAIN)
+            expect(Review.Kind.NEEDS_OBSERVATION, review(noAction), Review.Reason.UNVERIFIED_RETURN)
+        }
         case("zero-action confirmed label cannot prove anything") {
             expect(Review.Kind.NEEDS_OBSERVATION, review(receipt(total = 0, confirmed = 0)), Review.Reason.PARTIAL_OR_UNVERIFIED_ACTIONS)
         }
