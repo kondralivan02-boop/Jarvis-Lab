@@ -45,6 +45,9 @@ object LocalBrainFeature {
             isChecked=enabled
             setOnCheckedChangeListener { _,on ->
                 enabled=on;generation.incrementAndGet();pool.queue.clear()
+                // An experiment opt-out revokes any unconsumed voice ticket.
+                // The existing native gate remains the only dispatch authority.
+                if (!on) io.jarvis.mobile.agent.ConfirmationTicketGate.invalidateAll()
                 if(!on) LocalBrainShadowObserver.install(null)
                 else LocalBrainShadowObserver.install(object : LocalBrainShadowObserver.Sink {
                     override fun enqueue(text: String, task: TaskContext.Task, active: () -> Boolean) =
