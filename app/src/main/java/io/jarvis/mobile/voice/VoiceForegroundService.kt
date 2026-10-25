@@ -658,11 +658,10 @@ class VoiceForegroundService : Service(), RecognitionListener, TextToSpeech.OnIn
                     if (activeSession == null) {
                         session = null
                     }
-                    val allowConfirmedAction =
-                        activeSession != null &&
-                            ownerGate.canExecuteAndroidActions(
-                                activeSession
-                            )
+                    // LOCAL_APP authority depends on Android native gates, not
+                    // on the existence of an OpenAI session. Stable modes still
+                    // require their owner-bound session inside OwnerGate.
+                    val allowConfirmedAction = ownerGate.canExecuteAndroidActions(activeSession)
                     if (!commandIsActive()) {
                         return@Thread
                     }
@@ -840,25 +839,37 @@ class VoiceForegroundService : Service(), RecognitionListener, TextToSpeech.OnIn
             VoiceClarificationShadow.observeAccepted(command, "voice:$traceId", SystemClock.elapsedRealtime())
         }.getOrNull()
         val localMatch = AgentRuntime.matchLocal(command, observeShadow = shadowMeaning == null)
-        VoiceDiagnosticSession.recordRoute(traceId, command, localMatch != null)
-        VoiceTaskTrace.note(
-            traceId,
-            if (localMatch == null) VoiceTaskTrace.Event.ROUTE_CLOUD else VoiceTaskTrace.Event.ROUTE_LOCAL
-        )
-        TaskEvidenceLedger.route(traceId, if (localMatch == null) TaskEvidenceLedger.Route.CLOUD else TaskEvidenceLedger.Route.LOCAL)
+        // Resolve expensive neural inference only on the existing voice worker.
+        // An unmatched local-only utterance may request an explicit-confirmation
+        // candidate; it must never become direct model-authorized dispatch.
+        val voiceReviewStamp = if (localMatch == null && isVoiceLocalOnly())
+            io.jarvis.mobile.localbrain.LocalBrainFeature.voiceReviewStamp() else null
+        val deferredLocalReview = voiceReviewStamp != null
+        if (!deferredLocalReview) {
+            VoiceDiagnosticSession.recordRoute(traceId, command, localMatch != null)
+            VoiceTaskTrace.note(
+                traceId,
+                if (localMatch == null) VoiceTaskTrace.Event.ROUTE_CLOUD else VoiceTaskTrace.Event.ROUTE_LOCAL
+            )
+            TaskEvidenceLedger.route(traceId,
+                if (localMatch == null) TaskEvidenceLedger.Route.CLOUD else TaskEvidenceLedger.Route.LOCAL)
+        }
 
         // Reject unknown phrases before account/model refresh or cloud planning.
         // Never guess an action from noisy offline ASR hypotheses.
         if (localMatch == null && isVoiceLocalOnly()) {
-            VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.CLOUD_DISABLED, VoiceTaskTrace.Evidence.BLOCKED)
-            TaskEvidenceLedger.blocked(traceId)
-            io.jarvis.mobile.ui.RuntimePresentation.error("Облачные команды отключены")
-            speak("Это не локальная команда. Облачный запрос отключён.")
-            return
+            if (!deferredLocalReview) {
+                VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.CLOUD_DISABLED, VoiceTaskTrace.Evidence.BLOCKED)
+                TaskEvidenceLedger.blocked(traceId)
+                io.jarvis.mobile.ui.RuntimePresentation.error("Облачные команды отключены")
+                speak("Это не локальная команда. Облачный запрос отключён.")
+                return
+            }
         }
 
-        // Local Lab actions are independent of cloud authentication.
-        val localLab = localMatch != null && io.jarvis.mobile.BuildConfig.APPLICATION_ID == "io.jarvis.mobile.lab"
+        // Lab review/confirmed actions are independent of cloud authentication.
+        val localLab = (localMatch != null || deferredLocalReview) &&
+            io.jarvis.mobile.BuildConfig.APPLICATION_ID == "io.jarvis.mobile.lab"
         val current = if (localLab) null else
             auth.existingSession()
                 ?.also { session = it }
@@ -936,6 +947,62 @@ class VoiceForegroundService : Service(), RecognitionListener, TextToSpeech.OnIn
                     val reply = localOutcome.reply
                     if (!commandIsActive()) return@Thread
                     speakIfActive(reply, commandIsActive)
+                    return@Thread
+                }
+
+                if (deferredLocalReview) {
+                    // Only the current task may accept a neural proposal. The
+                    // cognitive review reads real torch state; neither that
+                    // review nor a learned class is Android execution authority.
+                    val proposed = io.jarvis.mobile.localbrain.LocalBrainFeature.reviewVoiceTorchCandidate(
+                        this@VoiceForegroundService, command, traceId, cancellationEpoch, commandIsActive
+                    )
+                    if (!commandIsActive()) return@Thread
+                    if (proposed == null || voiceReviewStamp == null ||
+                        !io.jarvis.mobile.localbrain.LocalBrainFeature.voiceReviewCurrent(voiceReviewStamp)) {
+                        VoiceDiagnosticSession.recordRoute(traceId, command, false)
+                        VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.ROUTE_CLOUD)
+                        TaskEvidenceLedger.route(traceId, TaskEvidenceLedger.Route.CLOUD)
+                        VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.CLOUD_DISABLED, VoiceTaskTrace.Evidence.BLOCKED)
+                        TaskEvidenceLedger.blocked(traceId)
+                        speakIfActive("Не удалось безопасно определить локальное действие. Облачный запрос отключён.",
+                            commandIsActive)
+                        return@Thread
+                    }
+                    val binding = runCatching {
+                        io.jarvis.mobile.agent.AndroidOperationAuthority.snapshot(this@VoiceForegroundService, proposed)
+                    }.getOrNull()
+                    if (!commandIsActive()) return@Thread
+                    if (binding == null ||
+                        !io.jarvis.mobile.localbrain.LocalBrainFeature.voiceReviewCurrent(voiceReviewStamp)) {
+                        VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.PREFLIGHT_BLOCKED, VoiceTaskTrace.Evidence.BLOCKED)
+                        TaskEvidenceLedger.blocked(traceId)
+                        speakIfActive("Проверка безопасности не позволила подготовить действие.", commandIsActive)
+                        return@Thread
+                    }
+                    val prompt = if (proposed.enabled) "Подтвердить включение фонарика"
+                        else "Подтвердить выключение фонарика"
+                    val ticket = ConfirmationTicketGate.issue(proposed, cancellationEpoch, prompt, binding)
+                    if (ticket == null || !commandIsActive() ||
+                        !io.jarvis.mobile.localbrain.LocalBrainFeature.voiceReviewCurrent(voiceReviewStamp)) {
+                        ConfirmationTicketGate.discard(ticket)
+                        if (commandIsActive()) {
+                            TaskEvidenceLedger.blocked(traceId)
+                            speakIfActive("Контекст изменился до подтверждения. Повтори запрос.", commandIsActive)
+                        }
+                        return@Thread
+                    }
+                    VoiceDiagnosticSession.recordRoute(traceId, command, true)
+                    VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.ROUTE_LOCAL)
+                    TaskEvidenceLedger.route(traceId, TaskEvidenceLedger.Route.LOCAL)
+                    pendingConfirmationTicket = ticket
+                    pendingConfirmation = proposed
+                    pendingTaskId = traceId
+                    TaskEvidenceLedger.pendingConfirmation(traceId)
+                    VoiceTaskTrace.note(traceId, VoiceTaskTrace.Event.CONFIRMATION_REQUIRED)
+                    speakIfActive("Локальная модель предлагает " +
+                        (if (proposed.enabled) "включить" else "выключить") +
+                        " фонарик. Подтвердить?", commandIsActive)
                     return@Thread
                 }
 
