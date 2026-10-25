@@ -43,8 +43,17 @@ fun main() {
     checkIt(inspect().getOrThrow().handoff is CognitiveStepHandoff.Verdict.UnverifiedAlreadyObserved,
         "already active is unverified, not native success")
     camera.torchEnabled = false
-    checkIt(inspect(target = false).getOrThrow().handoff is CognitiveStepHandoff.Verdict.UnverifiedAlreadyObserved,
-        "already disabled is unverified")
+    val alreadyOffPreview = inspect(target = false).getOrThrow()
+    checkIt(alreadyOffPreview.handoff is CognitiveStepHandoff.Verdict.UnverifiedAlreadyObserved,
+        "already disabled alone is only a symbolic hint")
+    val offRechecked = CognitiveAndroidTorchObservation.readback(context, alreadyOffPreview).getOrThrow()
+    checkIt(offRechecked.targetCurrentlyObserved && offRechecked.actualEnabled == false &&
+        !offRechecked.actionExecutionProven && !offRechecked.authorizationGranted,
+        "second independent callback confirms current goal, not action")
+    camera.torchEnabled = true // actual state changed between samples
+    val changedOff = CognitiveAndroidTorchObservation.readback(context, alreadyOffPreview).getOrThrow()
+    checkIt(!changedOff.targetCurrentlyObserved, "already-observed goal must fail on changed Android state")
+    camera.torchEnabled = false
     checkIt(inspect(taskId = 0).isFailure, "task id required")
     checkIt(inspect(cancelEpoch = epoch() + 1).isFailure, "stale/future cancel epoch")
     val savedApp = BuildConfig.APPLICATION_ID
