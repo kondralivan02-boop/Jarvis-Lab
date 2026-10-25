@@ -7,7 +7,7 @@ r=Path(__file__).resolve().parents[1]
 b=(r/'app/build.gradle.kts').read_text()
 assert re.findall(r'applicationId\s*=\s*"([^"]+)"', b)==['io.jarvis.mobile.lab']
 assert 'applicationIdSuffix' not in b and 'diagnosticsLab' not in b
-assert 'versionCode = 15' in b
+assert 'versionCode = 16' in b
 assert 'namespace = "io.jarvis.mobile"' in b
 assert 'java.srcDir("src/lab/java")' in b
 assert 'kotlin.srcDir("src/lab/java")' in b
