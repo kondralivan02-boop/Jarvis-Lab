@@ -39,7 +39,7 @@ object LocalBrainFeature {
     fun attach(context:Context,panel:LinearLayout) {
         if(!BuildConfig.APPLICATION_ID.endsWith(".lab") || !BuildConfig.LOCAL_BRAIN_SHADOW_ENABLED) return
         val app=context.applicationContext
-        panel.addView(TextView(context).apply { text="Локальная модель: эксперимент, только гипотезы; команды не исполняет." })
+        panel.addView(TextView(context).apply { text="Локальная модель: цели и наблюдения; действия только через подтверждение и Android-проверки." })
         panel.addView(Switch(context).apply {
             text="Локальная модель — shadow (сброс OFF после перезапуска)"
             isChecked=enabled
