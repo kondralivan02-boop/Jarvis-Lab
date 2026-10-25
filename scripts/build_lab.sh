@@ -9,6 +9,7 @@ export JARVIS_BUILD_REF="$(git rev-parse HEAD)"
 python3 scripts/validate_build_doctor.py
 python3 scripts/validate_lab_variant.py
 python3 scripts/validate_lab_local_authority.py
+python3 scripts/validate_voice_local_only.py
 python3 scripts/validate_shared_agent_runtime.py
 python3 scripts/validate_confirmation_lifecycle.py
 python3 scripts/validate_lab_integration.py
@@ -28,6 +29,7 @@ if command -v kotlinc >/dev/null 2>&1 && command -v java >/dev/null 2>&1; then
     bash scripts/test_task_evidence_ledger.sh
     bash scripts/test_confirmation_ticket_gate.sh
     bash scripts/test_voice_wake_phrase.sh
+    bash scripts/test_voice_local_only.sh
     bash scripts/test_hearing_warmup.sh
     bash scripts/test_cloud_no_action_reply.sh
     bash scripts/test_android_operation_authority_host.sh
