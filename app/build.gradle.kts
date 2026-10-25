@@ -78,8 +78,8 @@ android {
         applicationId = "io.jarvis.mobile.lab"
         minSdk = 26
         targetSdk = 37
-        versionCode = 14
-        versionName = "0.7.0-lab"
+        versionCode = 15
+        versionName = "0.7.1-lab"
         // Existing Lab experiments remain explicitly opt-in for every variant.
         buildConfigField("boolean", "TASK_FLOW_ENABLED", (labTaskFlowFlag == "true").toString())
         buildConfigField("boolean", "LOCAL_BRAIN_SHADOW_ENABLED", (labLocalBrainFlag == "true").toString())
