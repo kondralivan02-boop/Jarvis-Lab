@@ -1,0 +1,3964 @@
+{
+  "source_repository": "kondralivan02-boop/JarvisMobile",
+  "source_baseline": "2ce3f8326fb8c0d05a4751477a2aa5d71dcc6063",
+  "research_head": "57e893c0a783f01118105f2340b5e27fe340b298",
+  "baseline_files": [
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "source_blob": "74a3d942279b43b5eeab003b064263f518516015",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": ".devcontainer/setup-android.sh",
+      "source_blob": "7fa68bef7f266fa3921426b269b20608a9e96faa",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": ".gitignore",
+      "source_blob": "87cf79e3d97dda0a55b60c26b7fb5d7fc5ef6417",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "AGENTS.md",
+      "source_blob": "17a894817e1cec2415ed57aa23a7b62377326d40",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "CODEX_HANDOFF.md",
+      "source_blob": "108b59fb98ae235db68c8a9fac358ffb09e54c3b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "DEVELOPMENT_RULES.md",
+      "source_blob": "653c7d0d22ff42e35979c3fb377f57ceb2944e2d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "PROJECT_STATE.json",
+      "source_blob": "7f44ac2be470a150e75e2bd75ea679d4bdb1dcb6",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "README.md",
+      "source_blob": "d2e4d9d55991964854466870b24e4d24b4425fb3",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "source_blob": "05e194028deb4901fc7d67a8412535114a4fc296",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "source_blob": "f06f924c81ae208fbc9af939a2df9daeecb16cf1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/debug/java/io/jarvis/mobile/agent/runtime/CognitiveRuntimeFeature.kt",
+      "source_blob": "76cb5206ef87f5e072f4af98743187f36e834900",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/debug/java/io/jarvis/mobile/cell/CellSettings.kt",
+      "source_blob": "44e936af04547a05a59658233fd2b28b8d9158c3",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/debug/java/io/jarvis/mobile/localbrain/LocalBrainFeature.kt",
+      "source_blob": "415f0c57f7d238e3101e2b4a47c2f8d60ec707f7",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/lab/AndroidManifest.xml",
+      "source_blob": "f0e2bf87fa555c0c10fd87254c4f31fb11e6cf90",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/lab/assets/licenses/HEARING-NOTICES.txt",
+      "source_blob": "a0f8d40a22b958d9c7ba3e1c3fd353c9505b3719",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/assets/licenses/ONNX-Runtime-MIT.txt",
+      "source_blob": "48bc6bb4996ac924359e8e28b9ae88970e5ed3fc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/assets/licenses/Silero-MIT.txt",
+      "source_blob": "0bf5e90cac691b999d4a35044f97167d7bbbf0b9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/assets/licenses/Vosk-model-Apache-2.0.txt",
+      "source_blob": "ab6497f4aa0723b6f3bf344a4dc1a1f186bcc310",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/assets/licenses/sherpa-onnx-Apache-2.0.txt",
+      "source_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/assets/local_brain/model-int8.bin",
+      "source_blob": "d43b3ca4c6b6fb00982ece4608de15b65937a080",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/AndroidVolumeSampler.kt",
+      "source_blob": "d5dd21c79db4bf926061a6a86ac366bd01fff2b4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/CognitiveRuntimeFeature.kt",
+      "source_blob": "1c49f87342b04aeee393001d35a35d2cc55c9e72",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/CognitiveRuntimeSettings.kt",
+      "source_blob": "1c402117569e047941b0748dd15edb0f5d19ff86",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveAndroidTorchObservation.kt",
+      "source_blob": "49ba540edc7571bc9036c882fc1b58dac481c8c5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveAndroidVolumeObservation.kt",
+      "source_blob": "7f1b320f157c4fcfc0400f219d678e1e7cae857a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveAttentionGate.kt",
+      "source_blob": "18ddd2c1e052b475be30ddd04ec5de0cd7516d76",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveClockDomainBridge.kt",
+      "source_blob": "9d9d4a9bb48c023af5acdc48e741a84c7d97ce05",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveClosedLoop.kt",
+      "source_blob": "39d6ef685896e69cc07b3f337b700d1b172d1207",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveCoreRuntimeContract.kt",
+      "source_blob": "5ee73987cde46687ee3b4e7784d87a13670c0a73",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveEvidenceReview.kt",
+      "source_blob": "e5ca1358f555d41d833690293d01ad20eccfec59",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveMeaningSnapshotBridge.kt",
+      "source_blob": "ee9fdc29babfccbe6c63188a023eb4f80044d23a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveShadowLabAdapter.kt",
+      "source_blob": "4e44ac7f7cb06880450ca4867fc6eae1e76f85d4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveStepHandoff.kt",
+      "source_blob": "bf263422090c5471b8c259e167ac350626cd4133",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveVolumeMeaningPort.kt",
+      "source_blob": "0a4894d295f0daff7dff1beaf883f8e689c51c6b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/FakeWorldReasoningCycle.kt",
+      "source_blob": "bbc4282a2266e4e907be1f66df0e1d37f0337456",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/GoalReasoningCore.kt",
+      "source_blob": "d61c0daa01d66f9ca3169fced5795b8034e0401a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/IsolatedCognitiveCycle.kt",
+      "source_blob": "a8d2df2b24b7696bdef631f13b8f13725f83a094",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/LabCognitiveDiagnosticRunLock.kt",
+      "source_blob": "d92aea2a0eb328c65aa4c33267f7186630ec20c7",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/LabCognitiveDiagnostics.kt",
+      "source_blob": "a10cb7833c6833ac053ca29179d671f4041ddd17",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/LabCognitiveMemoryV3Runner.kt",
+      "source_blob": "979d2a65b2b533f2dbddddeefb0cdb426face8cd",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/LabCognitiveReportBuilder.kt",
+      "source_blob": "38691ed54fdac782745de2c126f4159169cc936e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/LabCognitiveShadowRunner.kt",
+      "source_blob": "634723d360324bddc37ee1f3dc647af897fd4cce",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/LabCognitiveStressRunner.kt",
+      "source_blob": "f91fab8878e7973ef043355ca7937451bd7b94e6",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/MeaningGoalConnector.kt",
+      "source_blob": "5498f9440e73eaba70b2388e28d146d96359f5cd",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/TaskContinuityBridge.kt",
+      "source_blob": "bd61ba7c1e9ca3d18f7ff44f5b64c910c75102fd",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/TaskOwnedReasoningGate.kt",
+      "source_blob": "5de100edf74ceae3ef50a22f0bb087e1831af71f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/TaskOwnershipContract.kt",
+      "source_blob": "2ac8d15ea06a87492e5e1548cb3da5388853c1ec",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/cell/CellSettings.kt",
+      "source_blob": "07274351f3fea0d498087dbd0f4f8ca8c5c4da6a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/cell/LabCellMemory.kt",
+      "source_blob": "c83f082ea6bb7316c549b2c8206f192ba1cd99d5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/hearing/HearingModelIntegrity.kt",
+      "source_blob": "882bc24956577218ffce2b2efb1ac6691b0a24ec",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/hearing/LabHearingBackend.kt",
+      "source_blob": "a8f74c512724395337cf507d9fab67bcbacd7c55",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/lab/LabCognitiveDiagnosticActivity.kt",
+      "source_blob": "b57b18364eaec9b09647cb11538311ef80de51dd",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/lab/LabVolumeProbeActivity.kt",
+      "source_blob": "07862c940098dd6e7519ca8c4cc1c44810942362",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/lab/speech/AndroidSpeechPlayback.kt",
+      "source_blob": "2cf6b23bf94fc3c3eb5690f96eb3aff2b51ba4b1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/lab/speech/HearingSpeechAsr.kt",
+      "source_blob": "8644d25313629fb668b3b1a5c09c78cea29719d5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/lab/speech/LabSpeechCycleAdapter.kt",
+      "source_blob": "4700844f7f4dc7adb695dbd67c19283b27dc5895",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/localbrain/LocalBrainContract.kt",
+      "source_blob": "1b8d8192da3a9a29b8101c319343b86805471215",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/localbrain/LocalBrainFeature.kt",
+      "source_blob": "b97affe47efd0c92c701c0f9b78ad36b0fa1c3e4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/localbrain/LocalBrainGoalAdapter.kt",
+      "source_blob": "f795e88a4b24c699dd614a390bc4c1fb58305cf4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/localbrain/LocalBrainModel.kt",
+      "source_blob": "10b955420ec46a7c63a4cf802b04b1e9e66ac654",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/lab/res/values/strings.xml",
+      "source_blob": "5ce670d9c8626352106ca4fac3f41bd2ef0323fc",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "source_blob": "713d76aa6531cf0623920e6ea3c104a604121076",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/MainActivity.kt",
+      "source_blob": "c4d2678b0a84eac379c45aff322562fdc06a6ccb",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/accessibility/AccessibilityConnectionPolicy.kt",
+      "source_blob": "ba7709a3e4952ed117a17046f47da52447c13183",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/accessibility/JarvisAccessibilityService.kt",
+      "source_blob": "f7af0c53d63d92f2778efc0315a4219db3852198",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/accessibility/JarvisAccessibilityStatus.kt",
+      "source_blob": "19e76656472f699d10175e9a18ff25a60ca3685d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/accessibility/JarvisOutsideActionIndicatorPolicy.kt",
+      "source_blob": "53dd702067f3e9e05d31233ebc3d72f96bb59cb5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/accessibility/JarvisOutsideActionOverlay.kt",
+      "source_blob": "d6da2264dce0f46b65a0f2f24f3bacb209ead781",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/Action.kt",
+      "source_blob": "e659acaaeee0b81aca94abf8b0fb49863b15e4e9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/ActionEngine.kt",
+      "source_blob": "b98b4dcfb667b1bdfd3158e47f17f57375e24e31",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/ActionSafetyPolicy.kt",
+      "source_blob": "cc96241c5a24a1df683651ce52c723d68199a945",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/AgentCommandCancellation.kt",
+      "source_blob": "e9cc064c41dd5141cc6ab2db346cc03bcb57dab0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/AgentExecutionGate.kt",
+      "source_blob": "604689bfb4636f3d54b698a214c5e34d940a6580",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/AgentExecutionPolicy.kt",
+      "source_blob": "64b03f4566eec1f0a135b69aa9795e433975debe",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/AgentOrchestrator.kt",
+      "source_blob": "ec27a3446ca0911e9d16b092c4c6e8f363bbf261",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/AndroidOperationAuthority.kt",
+      "source_blob": "b06554a6880702f0c4d9abd541cfc56d31f30940",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/CameraAppNamePolicy.kt",
+      "source_blob": "ffa4073a44e765d432e32f58f98a318410b71554",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/CloudNoActionReply.kt",
+      "source_blob": "a2d378837dd69ecf035db8c86413bb16760560ca",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/CognitivePlanSource.kt",
+      "source_blob": "dec894aa456cc8932e0e8504280f47c304937968",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/ConfirmationTicketGate.kt",
+      "source_blob": "bd27a9400ef445a79cc900b0c568b4a4db9e74a0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/DeviceLockActionPolicy.kt",
+      "source_blob": "d4106073ae87f4be3d4eaffad76818e3e174ae25",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/LocalCommandRouter.kt",
+      "source_blob": "78e0407af2b020a537fee86c096ebd0f84797351",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/OperationPreflight.kt",
+      "source_blob": "18b8c68da0793e3a2387551f40b5b625ac6aad90",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/SensitiveUiActionPolicy.kt",
+      "source_blob": "f53f4f62596c2290c5663c319d4b7e563325c95a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/intent/CommandIntent.kt",
+      "source_blob": "c3e4566b5a46877df2daab0c7b9a1a07abf7cc43",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/intent/IntentActionGuard.kt",
+      "source_blob": "b3960b5c9b67e8f02862426bab34d64a07c07569",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/AgentEvent.kt",
+      "source_blob": "dac8c9e9a131052bff3e99f238c632fb2e2d9939",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/AgentRuntime.kt",
+      "source_blob": "a26b26f3fd48d8aeb775e48b86c6054736aeb7aa",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/AgentState.kt",
+      "source_blob": "da05bb24575748825560dace6c02019e3b3b2c1d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/CognitiveShadowPort.kt",
+      "source_blob": "91693cbdc6955b3464dcd00cd465c983e399034b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/CompletionVerifier.kt",
+      "source_blob": "d71502de28c5ef8946565053967b112ce6ebf416",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/LocalBrainShadowObserver.kt",
+      "source_blob": "cbb506291c12102598a174c3207745ae5567a865",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/ShadowTaskQueue.kt",
+      "source_blob": "865d0f8944bcd14488cb461ce6e58c7c7da62946",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/TaskContext.kt",
+      "source_blob": "ba14ee189160556a64044b7d7492576bbdf396e9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/TaskEvidenceLedger.kt",
+      "source_blob": "6142f2da02d22c8a4d35463eb0582e227988c847",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/TaskFlowCoordinator.kt",
+      "source_blob": "db57738c26e47de12789a1979baff46e17e9feeb",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/contacts/ContactResolver.kt",
+      "source_blob": "e03745ab3bd023dde3fc10843abc915cd9ddb6d1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/diagnostics/AgentStepTelemetry.kt",
+      "source_blob": "b84eeb42d9564cf74be59fabce345bf00b59c21a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/diagnostics/LocalActionEvidence.kt",
+      "source_blob": "855a5d04ed8ff2b032c05e55b0e012d03cb9abd1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/diagnostics/OpenAiCommandMetrics.kt",
+      "source_blob": "596d7fbeb75eac4131f54bd81d053084363ddd67",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/diagnostics/OperationFailureDiagnostic.kt",
+      "source_blob": "c34bdc4e978e6ebae07894cb0f0c4553c6357914",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/diagnostics/RuntimeDiagnostics.kt",
+      "source_blob": "00c366d6acced02dca85caf9ec560e4c95b6d898",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/diagnostics/VoiceDiagnosticSession.kt",
+      "source_blob": "c4480d678b7aac9965f07f3077062457ce5c526c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/diagnostics/VoiceTaskTrace.kt",
+      "source_blob": "89cadee86c9ba9875f3813fe94701dff1f879b06",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/files/AttachmentReader.kt",
+      "source_blob": "3c280eb5f2d75fb2ae8e2406c5567c499df80853",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/hearing/AndroidPcmSource.kt",
+      "source_blob": "3bafbb8c380421938e132ceecc3225d7f9d124f4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/hearing/EnergySegments.kt",
+      "source_blob": "a6b7d85b94f445f55301fe2a6520655f346c54e6",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/hearing/HearingBackendWarmup.kt",
+      "source_blob": "6f90db2475a4c0576a42771d63994fdd9c7d1271",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/hearing/HearingEngine.kt",
+      "source_blob": "ab3031a3fae8e2b3ff677c01583821e2bb639190",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/hearing/LabHearingBackendFactory.kt",
+      "source_blob": "b832bac51f2d5d86bcdac45b99f8d05ee82359ff",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/hearing/NeuralSpeechSegments.kt",
+      "source_blob": "ca9adc088796ce151b8c333a2e082494a2292c44",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/hearing/PcmCapture.kt",
+      "source_blob": "a5c80ff5a9e50ec5abb12d37a0c34123aa3cae3c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/hearing/PcmRing.kt",
+      "source_blob": "bf13637e59b707cfd46481c712faccbaaa380ad1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/notifications/JarvisNotificationListenerService.kt",
+      "source_blob": "90434c0c8435586b1e2254c4e519fb07958142e7",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/openai/ActiveHttpConnections.kt",
+      "source_blob": "23cbac3cc142d6eaeb034d5116679f25759eac09",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/openai/JwksValidator.kt",
+      "source_blob": "5c5888584ef07e52a004bbb587c2fc57814e196c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/openai/LoopbackCallbackServer.kt",
+      "source_blob": "ebdbd2694fb712be44908dd563b6b5a696302f2c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/openai/ModelPreference.kt",
+      "source_blob": "8de8a155d4be380a1ca1239b1d59b97d54760ca0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/openai/OpenAiAuthManager.kt",
+      "source_blob": "32d768ed8f6e40408993e899081ea1bacb8be30a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/openai/OpenAiClient.kt",
+      "source_blob": "6d4671f36fd259e1adb200d1d5b668b72345e6ae",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/openai/OpenAiSession.kt",
+      "source_blob": "9631eebf21db6415ba65ae9539cf2ca705d690fa",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/openai/OpenAiStreamFailure.kt",
+      "source_blob": "16866a47c33b8c5ba28c76ce73e7745dd2089c60",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/openai/Pkce.kt",
+      "source_blob": "29cda0e4c8c0a1c54059ec777324acb3a57414b8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/security/DeviceIdentity.kt",
+      "source_blob": "839b4fa7d993fa037caf6d0708881205db9b069c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/security/OwnerGate.kt",
+      "source_blob": "822b65aaf3aca0282b0ff245407bca22774774b3",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/storage/ConversationStore.kt",
+      "source_blob": "10da14a9cd2aa344be3c6e0254e46789624f20a8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/storage/ConversationUpdateGate.kt",
+      "source_blob": "9f5967a1c500b48bc4366c0a5e5a81e35b296f6c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/storage/TokenVault.kt",
+      "source_blob": "0c14ac1d36f1858ffb19bf4f3f1887e689c60651",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/ui/ActionLabel.kt",
+      "source_blob": "afcdd34e41aa5f147b095b622d92e45e65e99300",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/ui/RuntimePresentation.kt",
+      "source_blob": "4d08c1921daa4a9838486cec0bc6d937ecc16c54",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/ui/VoiceOrbView.kt",
+      "source_blob": "e5b4a3261609852ef0c5a7f56d94dadd73a5cd0f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/vision/ScreenCaptureService.kt",
+      "source_blob": "8626df63bcb93a4d206418ddba4b5fc01887efb9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/LabHandsFreeStartPolicy.kt",
+      "source_blob": "ff6d98f447a9cb34d147697fd1b3b6482c88545b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/LabMicrophonePrivacyGate.kt",
+      "source_blob": "0cbf5a25a2602eff1828317ab8b39af592c068f4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/SpeechTurnRecoveryGate.kt",
+      "source_blob": "88fa5551a5b5f2f8c37e063d9acd4c9832319af8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/VoiceClarificationShadow.kt",
+      "source_blob": "13e645e8bb0e1434db94354ebf16cbcf5bdde70b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/VoiceController.kt",
+      "source_blob": "578d6c9800bd18e10e4db7ea5e686ecb7bfc9ff8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/VoiceForegroundService.kt",
+      "source_blob": "150c20eb53d13570c1a8dd1ef5a9a0d9e3b2dd40",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/VoiceStartupTrace.kt",
+      "source_blob": "1965c055e95e94a63d3af05a7f3512dccd05442c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/VoiceStopPhrases.kt",
+      "source_blob": "dc91703cd42271999cc1b960625b2265e07b8268",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/VoiceWakeNameStore.kt",
+      "source_blob": "f87ba1b395325e25ce3828ad020e37ff15fe969e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/voice/VoiceWakePhrase.kt",
+      "source_blob": "9b68ca1675f03fde62723326715d478cee095d4b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_jarvis_microphone.xml",
+      "source_blob": "230328736638b51b5f5feda4be05b795b960c206",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_jarvis_microphone_off.xml",
+      "source_blob": "ae55f332ec0566e5753a062a479c4e01cfd2ab01",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "source_blob": "c5bef6db8b38b6ce03160da4633d87ebdc773b07",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/main/res/xml/accessibility_service_config.xml",
+      "source_blob": "dd129b472c7a13f4f818eed480f9d41f0848ed19",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "app/src/release/java/io/jarvis/mobile/agent/runtime/CognitiveRuntimeFeature.kt",
+      "source_blob": "76cb5206ef87f5e072f4af98743187f36e834900",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/release/java/io/jarvis/mobile/cell/CellSettings.kt",
+      "source_blob": "44e936af04547a05a59658233fd2b28b8d9158c3",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/release/java/io/jarvis/mobile/localbrain/LocalBrainFeature.kt",
+      "source_blob": "415f0c57f7d238e3101e2b4a47c2f8d60ec707f7",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "build.gradle.kts",
+      "source_blob": "24ec1211aed887868505c5eb5e35c7ad4742aeed",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/build.gradle.kts",
+      "source_blob": "7eb6e1f734879ad5bb50667ade0fe9027139ad7f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/CellModuleState.kt",
+      "source_blob": "554e2d314fc966fccf4d4e84a86861812bb23a54",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/CellStore.kt",
+      "source_blob": "a8bf4d912f10ece5b6d952e6050efa4e0c7fca00",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/ControlledMemoryBridge.kt",
+      "source_blob": "161d71da7e95e32769ef9aa13bed6955e4456853",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/JarvisCellBridge.kt",
+      "source_blob": "584e20fd8e7a82af5176b05eee1b5b2031b47dc0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryBridgeContract.kt",
+      "source_blob": "f655f2dd01033cc91b1d3232581c19be4d94b5f5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryBridgeLifecycle.kt",
+      "source_blob": "ad24f50350523e0d7ebfe6b5aa202613bc05dbc7",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryBridgePolicy.kt",
+      "source_blob": "c730903cf17dd5f1c9a1354985ec4e960e8bf90b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryBridgeValidator.kt",
+      "source_blob": "1ebabee26501e5b4bde75eaa2a6db8939c85fae0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryConfirmation.kt",
+      "source_blob": "058315f9dbc0f0bb1024a3c3158979b9cefe88b9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryContextGenerationGuard.kt",
+      "source_blob": "0d570715710c36bc7cc86a006c9c72a6429c2556",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryInstructionManager.kt",
+      "source_blob": "86f888d4f1fbbaa527ce1ce5523be4b3c3dfaddc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryLifecycle.kt",
+      "source_blob": "fd9462328e12dd398db14b0a32858752b33ba714",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryManagementContract.kt",
+      "source_blob": "06481f56f32a80655be6de07efcd45a52492239a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryModels.kt",
+      "source_blob": "d1e9f213561a98f651ab93a2f3a57b0f730291c2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryModuleControl.kt",
+      "source_blob": "62a8b24ba3955e19ebc4b045e166960603c98142",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/MemoryProvider.kt",
+      "source_blob": "ecd36b3b5dd6ffec3d099368dc2cc91bd365cd00",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "cell-contract/src/main/java/io/jarvis/mobile/cell07/UserInstructionProvider.kt",
+      "source_blob": "4c7242565a296242b6ebab3a96d03dca8c03fe5d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "gradle.properties",
+      "source_blob": "18825f968c6a47c3e86e7dea7949d0f3f842bab2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "source_blob": "b1b8ef56b44f16b14dc800fa8103a6d89abb526f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "source_blob": "3de383457a87dd75e7bddce96a1c2afeb388e3ba",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "gradlew",
+      "source_blob": "f4456ce31f200c3378ecbbbbcb9592c410f9e81b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "gradlew.bat",
+      "source_blob": "409cbcdd392292d9e5a4c6097012f7b550828b61",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/.gitignore",
+      "source_blob": "c18dd8d83ceed1806b50b0aaa46beb7e335fff13",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/LocalBrainBoundaryTest.kt",
+      "source_blob": "9e35d26e90baf8374dedee36c7089a3eaeef5e37",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/LocalBrainModelTest.kt",
+      "source_blob": "547ab04ca4b47c15da6061d0da82b8a1ad4fdd44",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/LocalBrainVetoUnicodeTest.kt",
+      "source_blob": "9764b8fe83465acbe6b198f4cbca595af12bf6ba",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/README.md",
+      "source_blob": "af732a977108e2918002ba017d99f6fcf213576a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/audit_data.py",
+      "source_blob": "c67f8e0a8a5e0dc2825f84e5ef409d3dff174a7f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/brain_v1.py",
+      "source_blob": "d75c96ea985fde5bb10baf8605b4b5fbb2f742d9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/brain_v2.py",
+      "source_blob": "e5f0f7de392ec470f02491b238e1d1d1fbe00b93",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/corpus.json",
+      "source_blob": "3ea9a1073ec6d509d2e69b2974812b4f97e3bee2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/evaluate_challenges.py",
+      "source_blob": "29276dcdff14ce583e1b8f793b148c465dd0650d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/export_binary.py",
+      "source_blob": "04c1051b3a9ef85a2d80c51f6ac3d617927938ff",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/make_dataset.py",
+      "source_blob": "4dbe532b1de3610175b312f73da2c6f2cf5931f6",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/run.sh",
+      "source_blob": "2d5ec286df4894c6900c642810d7895481f43417",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/test-boundary.sh",
+      "source_blob": "4289462072e44dceb90f24eb57092ccd80c74a2c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/test-integration.py",
+      "source_blob": "2fa7d6958c7eb8e98a17a645710237676e044748",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/test-kotlin.sh",
+      "source_blob": "a1f6e34ae298e3099b93a7484c9c82bdb9fcd1b0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/test_v1.py",
+      "source_blob": "5788eb69e62fecf22c5e34daa19e058973d9c137",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/test_v2.py",
+      "source_blob": "b455ddea0002eef18dd85e1cfe4fb26ac308f8e2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/train.mjs",
+      "source_blob": "3ea3c475614873b88eaa57a19d2733972745584e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/benchmark.json",
+      "source_blob": "4526fa58a58ceaaff01bdc8ed3993cb92a0a89c5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/data_audit.json",
+      "source_blob": "7722e5785564f06a5bd7829a8eaf0b4d20a7a96e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/data_manifest.json",
+      "source_blob": "59c698e3f7a78ba8c5639ade18e0879f10aeb9f0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/dev.json",
+      "source_blob": "0c8b8f8f04a9f54abfc8749694a52bddb5ae1458",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/evaluation.json",
+      "source_blob": "b947a4c045e89727da34f347c9f7765d16ca37f2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/frozen.json",
+      "source_blob": "42814af8c6b1c7c985e46f5f7d4aa0037271ae04",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/model-int8.json",
+      "source_blob": "185b5ab6c6da2a05a527b20c378f23ac54cbd070",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/model_manifest.json",
+      "source_blob": "a2c9efd01fe0c9144913d1aa5ef6675915bde21f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/regression.json",
+      "source_blob": "769c95a53e95140ae69c27194003322f43bf9ec8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/safety.json",
+      "source_blob": "11e908e8c9d93f2bf7d5deef352edcee4c8a8c6d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v1/train.json",
+      "source_blob": "6069cd499c1c628bafcfe3e190f0ca05548ee857",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v2/benchmark.json",
+      "source_blob": "e5de1579963e898f57e3ebb2cb3471db00f12e01",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v2/binary_manifest.json",
+      "source_blob": "5589e338702632e02c33fb47f2237b822da6ffa4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v2/challenge_evaluation.json",
+      "source_blob": "e313f76d8172c344d88ef40e3185d139f6c42625",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v2/evaluation.json",
+      "source_blob": "be488eed783953a88b44f55686a1bfd53cd51a92",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v2/model-int8.bin",
+      "source_blob": "d43b3ca4c6b6fb00982ece4608de15b65937a080",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v2/model-int8.json",
+      "source_blob": "f0cda317ac8953432ab7f000edc15f7e97bb3494",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/v2/model_manifest.json",
+      "source_blob": "8d2e41283e9c503b9106c88fe314617a7f625fde",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/local-brain/weights.json",
+      "source_blob": "e784c1643a9bb37b93f0178db95ffc111b0445e8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/shadow-intent/README.md",
+      "source_blob": "3061df623f634ee1a1f5d927dded80b94d6f088e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/shadow-intent/src/LogicalIntentCandidate.kt",
+      "source_blob": "00e7763828b93cd1d55ceaf9c81f8d90326e56c9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/shadow-intent/src/ReasonedTaskContext.kt",
+      "source_blob": "8f73fab317182036e33b409c163208cc20640f41",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/shadow-intent/src/ShadowIntentEvaluator.kt",
+      "source_blob": "7bde62d9540869d5fdb3033ebdf368f3438dccb9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/shadow-intent/test-shadow-intent-jvm.sh",
+      "source_blob": "848a1c4b7ee9ff914a924b8e6ccd76bd0fb6397e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/shadow-intent/tests/LogicalIntentDecisionTest.kt",
+      "source_blob": "57f6bca317f7ef8b99d9bfe664b0f0edc0de8ff4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/shadow-intent/tests/ReasonedTaskContextTest.kt",
+      "source_blob": "54ba0053b57e506c8fa669d53ed6df9da1fcda0f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/shadow-intent/tests/ShadowIntentEvaluatorTest.kt",
+      "source_blob": "76879760f7e48a0bec45a51f5d61048caff6ef0a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/shadow-intent/tests/SyntheticIntentCorpusTest.kt",
+      "source_blob": "d6f319b7462d8165d375c77afb264d8cd0929dd5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/README.md",
+      "source_blob": "72e1efdfc4c706c8e93a48bfe699b978b83216f1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/.gitignore",
+      "source_blob": "38b60d97877836858157e9d22efdef97bc012ebe",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/E3_2_LAB_ADAPTER.md",
+      "source_blob": "20a927d642f0ce40fec083930f9aa4c76331e5d6",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/README.md",
+      "source_blob": "f2196d585c596b2db0ee5bb5af98f0ffc3eca9b3",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/run-hearing-probe.ps1",
+      "source_blob": "a43144e8fdb4ed4df438fac30443311fcea0acb4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/run-hearing-probe.sh",
+      "source_blob": "ae721308881364a8334bef742481277913bc4a64",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/run-tests.ps1",
+      "source_blob": "a58d01e423ab7f00c64dd47da31608ffc4b06762",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/run-tests.sh",
+      "source_blob": "a9d3f234aa23a9313bf4f7bd8eb541e723e4d840",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/src/AcknowledgedSpeechTts.kt",
+      "source_blob": "6b354c6304a9c76dcdacac943dfbf492fa1d710e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/src/SpeechCoordinator.kt",
+      "source_blob": "ca7526848989c6eca09546fef6b80ecc2a0461dc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/tests/HearingReleaseProbe.kt",
+      "source_blob": "03998d5036591f67f7c6ccace76ef74dfef1ebe9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/tests/HearingSpeechAdapterProbe.kt",
+      "source_blob": "f27ea1b8600474f5e74439f480ade02608cb3eb2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/tests/HearingTurnReleaseFenceTest.kt",
+      "source_blob": "74f58df23d7f32bf69c7391fb378c253f0364c38",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/tests/SpeechAdapterJvmTest.kt",
+      "source_blob": "bc45872b34e35fc12137fbf3b35e98c7cadba005",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/kotlin/tests/SpeechCoordinatorJvmTest.kt",
+      "source_blob": "99ccfb603f3c3bb8c918b3d6fb4c1c8c4b701759",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/score.py",
+      "source_blob": "706ca0abf89e16e626491cd2fc22034cd5953a0f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/speech_coordinator.py",
+      "source_blob": "83f0c673308481186770fe856e5a0983ce087b19",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/tests/test_score.py",
+      "source_blob": "fe2a1af8e86ed210883b338f3678c57dfd225caf",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "lab-research/speech-engine/tests/test_speech_coordinator.py",
+      "source_blob": "cfc01f528450188b7c59fb445aeb540ef5f9186e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/build_all_local.sh",
+      "source_blob": "2f787d54e855b3279bbbf7f35f3f0367968aa24b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/build_bootstrap_local.sh",
+      "source_blob": "be2ea2e8e3944f5d1ce1dbeec1441718ab86a714",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "scripts/build_lab.sh",
+      "source_blob": "887049c786b531235de62c96aac250c04444e1bc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/build_performance_lab.sh",
+      "source_blob": "0ea6aed66d6713343856b8efeda98427a749d2e5",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "scripts/build_runtime_self_test.sh",
+      "source_blob": "e6e33cefd019a7111be6b362021d68a5f33a5ee4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/check_master_authority_gate.sh",
+      "source_blob": "de9d4e90a7aaaa37bd5dc494e45b647405012d5a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/hearing_models.lock.json",
+      "source_blob": "2c88b81fce5af27e9967f61d40a8c441d2e36dbf",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/portable_lab_windows.ps1",
+      "source_blob": "1dff3640fbbba6d20fe73f693db71232b31863b9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/prepare_hearing_models.py",
+      "source_blob": "e982b249b3f01cc54f742e06b7cd488aebd682a7",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_agent_execution_policy.sh",
+      "source_blob": "6bb3ea371afbbda3d108016f6b0f3497a986d6cc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_agent_runtime_cancellation.sh",
+      "source_blob": "8eb979f3a9b7be3cd7b8934d052ac17c44eaaffe",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_agent_runtime_task_flow_host.sh",
+      "source_blob": "f1f1d922e12f54578c629fa7b41003257587df53",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_agent_step_telemetry.sh",
+      "source_blob": "b2ff46fc2f01b56170dba8bb40322bde2d3a8d96",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_android_operation_authority_host.sh",
+      "source_blob": "9ea0d65266f98358243f9f3173f0b838cb5b9422",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_camera_app_names.py",
+      "source_blob": "5ed4cea8e64862285d863b257ab06ae488868b11",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_camera_observed_tap_gate.sh",
+      "source_blob": "d8f4e7232cdaf2e5965a35aa34210f51348e6478",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cell_lab_integration.sh",
+      "source_blob": "91ea3c89abca854f0f17570c61b3e56ba13c7075",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_clarification_meaning_jvm.sh",
+      "source_blob": "62bf956715cd6c5d6de27e4f6523bed44832b8b8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cloud_no_action_reply.sh",
+      "source_blob": "2d2a8f1c16a36ae05d2d9a1b263e67ded543390a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_android_torch_jvm.sh",
+      "source_blob": "b69b002fab6537b20acf72d2769975d64ec56578",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_android_volume_jvm.sh",
+      "source_blob": "829175013b92e506307c323c57c7a5c44358571c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_attention_gate_jvm.sh",
+      "source_blob": "246fd2c3c5ae60d372c3f57cca7d17dc1ee37d30",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_clock_domain_bridge_jvm.sh",
+      "source_blob": "d6824dc6672fca89c2c42bbd0dd376714fd4e6b1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_closed_loop_jvm.sh",
+      "source_blob": "5d73f4fcb80e9e8c4db5e45eed241cd71d81c3cd",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_core_runtime_contract_jvm.sh",
+      "source_blob": "92fbbc25c688c5eb97e2cb7985d61e01b3f15fc5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_evidence_review_jvm.sh",
+      "source_blob": "2eada1308262e86d19bf8875a4e793ec6f5d6642",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_fake_world_jvm.sh",
+      "source_blob": "cf1f50cdf2d5590fa9f6e7a0ca6617638c9e6d27",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_goal_core_jvm.sh",
+      "source_blob": "8c254ef74bf8f2b6f50782d4a18a1b43c7b42fc3",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_isolated_cycle_jvm.sh",
+      "source_blob": "017c7a677104ba2729d0c03813ccbe78548f6a21",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_ownership_bypass_jvm.sh",
+      "source_blob": "61d379fed73cadc0e90d8c46f3173e17c14075e4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_runtime_integration.sh",
+      "source_blob": "6cd9c770e3c405871ef01cad01d4a48af0e3e783",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_shadow_runtime_jvm.sh",
+      "source_blob": "b4e35f68603ca04cb1b3357b7b2bf445cd6c9efa",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_step_handoff_jvm.sh",
+      "source_blob": "a4155bdc0311f05b59b716a11fe6ed283bf30749",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_cognitive_task_continuity_jvm.sh",
+      "source_blob": "3e3c140b0a2d0a3971984745b324fafcda01d17a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_confirmation_ticket_gate.sh",
+      "source_blob": "c987562e791a6d3ff995906a96892bbb28cde087",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_conversation_update.sh",
+      "source_blob": "9c7292d5be55d3a1a0bbcfb761c0cb3cd7404b13",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_device_lock_guard.sh",
+      "source_blob": "edc063994f67d10b3166799c66b534daa1fc0ecc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_diagnostics_lab_application_id_guard.sh",
+      "source_blob": "c76443d479e9a7661fc861872a6306736adb5b49",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "scripts/test_hearing_capture.sh",
+      "source_blob": "9a54019028ef14b2b0f632269ac2fc5b5d74b307",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_hearing_engine.sh",
+      "source_blob": "8d7c9b0aeddf5b5cb9d281e4b4397dfdaf54cc69",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_hearing_real_decoder.sh",
+      "source_blob": "3b310a3360ac5d009b7bf113d6a7dd9189827c24",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_hearing_warmup.sh",
+      "source_blob": "b5c0e7c928dc7788abf02b748d06bf2110e6846d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_intent_layer_jvm.sh",
+      "source_blob": "b11ea03eedd9cb82defe59f54b24e47fee9dfb96",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_lab_cognitive_contract_gate_jvm.sh",
+      "source_blob": "e3c708dfd38aeb4fe447cdce0b2bc4092675436e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_lab_cognitive_diagnostics_jvm.sh",
+      "source_blob": "55f66c0aef577ad92debb14d1e9766b2c4bd8eac",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_lab_cognitive_memory_v3_jvm.sh",
+      "source_blob": "c8f0bcfeb1d1b7dab18e86809761ca662b001191",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_lab_cognitive_run_lock_jvm.sh",
+      "source_blob": "dac23ae793a69d8dd1a6d2dc3a773c3e2cd79994",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_lab_cognitive_stress_jvm.sh",
+      "source_blob": "23ca17b1750d311cb5bd481c74f1c937f205415d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_lab_handsfree_optin_jvm.sh",
+      "source_blob": "946bae043644e088b00dd05ba057593183b1a0d9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_lab_local_authority_host.sh",
+      "source_blob": "64956ac0c1590dc5e982f56c582e407da9236980",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_lab_outside_action_overlay.py",
+      "source_blob": "dfc0c8e505cb4311456cd93383b1fd18a4d2a3dd",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_lab_privacy_accessibility.py",
+      "source_blob": "705f8844db5d47e1d04bf8d5e6bf91bc8386a221",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_local_stress.sh",
+      "source_blob": "88a02b29a50a0dcad4565c065df8b7931e87f3da",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_openai_stream_failure.sh",
+      "source_blob": "d2930282b7825496accf2ab62f3e85bc34352fc6",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_operation_authority.sh",
+      "source_blob": "d79cb265f68324aa2d491f7e7b3805c5f5fce5bc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_operation_failure_diagnostic.sh",
+      "source_blob": "3ca1d90be2e19b39224e46c3a92abb3a5470cb52",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_operation_preflight.sh",
+      "source_blob": "4d290dcc87fd3fe1b14023b1796dbee1bde014b5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_refresh_lifecycle.py",
+      "source_blob": "41ea0db4d323f17ee635bba8ead702918bdd2dee",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_runtime_presentation.sh",
+      "source_blob": "edb6d8ac8f1e52541c3a6c322028e45bf6c5083c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_sensitive_ui_guard.sh",
+      "source_blob": "792c08a734428e82c5b0689b5ecc16a0471febdc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_speech_playback_host.sh",
+      "source_blob": "91d67471da18a83e7746f955d233085b65d8d8a8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_speech_turn_recovery_jvm.sh",
+      "source_blob": "dfbcbcdf719a302f90e26cad9a6774a82af08228",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_stage_c_real_shadow_continuity_jvm.sh",
+      "source_blob": "7ea4f0581bf6b6d8cd8d8e1ab8acac3aa326d190",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_task_context_v0_jvm.sh",
+      "source_blob": "70c3241cb88dec9be64e2ad3d1d635476a693365",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_task_evidence_ledger.sh",
+      "source_blob": "f7a39f76a890593a8aabe3f737a41b36c2901262",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_task_flow_coordinator_jvm.sh",
+      "source_blob": "a7b218079f3236d39adba41c695d51e142e85ab1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_voice_cancellation.py",
+      "source_blob": "5c28f7b58c845804637af7e050af4cbf59c21651",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_voice_clarification_shadow_jvm.sh",
+      "source_blob": "de70f8dacd2181df90d0ebe4ddbd35f6ca8e7418",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_voice_diagnostic_session.sh",
+      "source_blob": "ce5c43e5a69f1d54d288387aa299a906d01b6932",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_voice_local_only.sh",
+      "source_blob": "055a99c9e291e164b79616fbfe58e045a4708bfe",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_voice_startup_trace.sh",
+      "source_blob": "267421fac3a1c1d24687c9adbb06571975e3f8f4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_voice_task_trace.sh",
+      "source_blob": "8a39286df64c5568d2790ee1e7d23792187bd5c7",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_voice_wake_name_store.sh",
+      "source_blob": "e954c94e20e2337c7c5ab5c84095e19443b76d46",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/test_voice_wake_phrase.sh",
+      "source_blob": "23afdc8bb26e1cc099c88055265a05207dbe5821",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/tests/ActiveHttpConnectionsTest.kt",
+      "source_blob": "ef4f02b00739bc17b9d256d38e0a5baeb94cf1aa",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/tests/CameraSafetyPolicyJvmTest.kt",
+      "source_blob": "761bc974baa3f853e7bcdc4a5f69cddfa7d6eb10",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/tests/IntentLayerJvmTest.kt",
+      "source_blob": "c83576cc69ee0a2f9b68169cf782cf1882a39832",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/tests/VoiceCancellationJvmTest.kt",
+      "source_blob": "0ec7d3614a8e86d04863abac50047b7077f3946b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_action_contract.py",
+      "source_blob": "0134839cdb27b70303651a400b0140de08e7c1d2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_agent_navigation.py",
+      "source_blob": "f2e6915e8f9a16a70ac4b8293bea460fba70f07d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_agent_step_budget.py",
+      "source_blob": "6962fec627d817368b367a550682515fd96491d7",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_agent_truthfulness.py",
+      "source_blob": "98210101909873a27c0e202c07c7e4d42d89825b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_attachment_contract.py",
+      "source_blob": "cb8a8cfaecccf770f10ce00d39bb735542ace5e0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_build_doctor.py",
+      "source_blob": "f22d8bddcfa55b9723c6fae521b251f3d1f9538d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_camera_flow.py",
+      "source_blob": "91b7e16ebd2e7d8c5c5fdfe9d75dd8c3b5981c57",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_capture_privacy_boundary.py",
+      "source_blob": "9bd84afec9faf607283b892a038990636ba60a70",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_confirmation_lifecycle.py",
+      "source_blob": "052b6597decb739fff2a9ba7a08e79b226fe207e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_conversation_update.py",
+      "source_blob": "71407677ccb53c51187a0889ee8e31a02b9b16d1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_device_lock_guard.py",
+      "source_blob": "e557a7c4831ea416f54f717283f4592ef5fe33d8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_hearing_integration.py",
+      "source_blob": "30ce0197acdaf11119f7223c546a8bf8d8a2cf80",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_intent_layer.py",
+      "source_blob": "370923d66eab70cab4b7cafe39709fa35443bd27",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_lab_integration.py",
+      "source_blob": "8838164a9a5448f270acb0c75c4c35b070ced9b8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_lab_local_authority.py",
+      "source_blob": "7bff766294d4fd9b5dd7960438d38dd7da8098d0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_lab_variant.py",
+      "source_blob": "c3eb7965e33cf12dad6faa2598af70d1ceabc054",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_local_fast_path.py",
+      "source_blob": "ee4d138aacc52ea5f914c17925d6e1fc66ddeecb",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_master_foundation_wiring.py",
+      "source_blob": "062c3af18f3665a73570c428a46395915f83acd4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_notification_contract.py",
+      "source_blob": "328e216b639b702213b7ab7a482b594549293f50",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_openai_contract.py",
+      "source_blob": "bad5ce65624da91d189fd95cb3440b0bffe09f9e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_operation_authority.py",
+      "source_blob": "426a230fcf5c6d4df50ca59cba49b5a9aef8c44f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_rate_limit_policy.py",
+      "source_blob": "444b62ed4994bdd75af4f1788a83ac5d3a1d733c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_refresh_lifecycle.py",
+      "source_blob": "71bbf4e634978d546ad466b0bb7f627b60eaa433",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_runtime_diagnostics.py",
+      "source_blob": "dffe8a92b7caa9746ff6f1611c6d1a8e8d8e316c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_runtime_performance.py",
+      "source_blob": "9cd7eb5c01124d241747621974e536a0dc284506",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_security_contract.py",
+      "source_blob": "545c0674e7d40e5e0eb0bdea9556c8f779681bbc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_sensitive_ui_guard.py",
+      "source_blob": "ba2e9dd3378884ac2fcad7504ffe710b3dd19f0b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_shared_agent_runtime.py",
+      "source_blob": "839e1a4c8b9a16dd12a996efbbff049f7875e623",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_ui_contract.py",
+      "source_blob": "9f9422c1682fc7123d5eb42d05650420da2d023b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_user_wake_name.py",
+      "source_blob": "e00789bfb75a6d9e8351463f106c38ab2ec345f0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_voice_lifecycle.py",
+      "source_blob": "e90946f51034993b504bbc65ada0fad6e8a0d046",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_voice_local_only.py",
+      "source_blob": "ec89a2b7b3359229c911eba33eaa356870b77af1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/validate_voice_startup.py",
+      "source_blob": "b670a37a37b3c204e5a40b2f15b0a43727fb6319",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "scripts/verify_bootstrap_apk.sh",
+      "source_blob": "ac20e6756256345f34781a962e97b3cf056fdeef",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "scripts/verify_lab_update.sh",
+      "source_blob": "16c3e3dd10ce67dd1573e13df6c1182169918d62",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "source_blob": "77136399704637c072d5b4ab8cbb6ea3ed09023d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/android-volume/AudioManager.kt",
+      "source_blob": "2f8fc17e9ee114e27576e9429c4e9c7d163477df",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/android-volume/Context.kt",
+      "source_blob": "00dc80ffdeb936e9810806e3bf9dfd66f989e55a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cg05/Client.kt",
+      "source_blob": "8bff0158e6e1369d0b4e259a4ba0c528097591ab",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cg05/Diagnostic.kt",
+      "source_blob": "8e346966b7fbe1f07c8041a5844e1e693b14363a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cg05/Engine.kt",
+      "source_blob": "1c4ad00d9b646e5e0b82c9a8848416a4b5de98b6",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-native/android/app/KeyguardManager.kt",
+      "source_blob": "310fefcf867e4b7be3ab5815fd2c45dbab5beed9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-native/android/content/Context.kt",
+      "source_blob": "fa7e9b6844e83387c9d2609c1730b54bd87cb576",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-native/android/hardware/camera2/CameraManager.kt",
+      "source_blob": "18b31ebbfe7ea3a02d01b8393dd056c53cef4c3f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-native/android/media/AudioManager.kt",
+      "source_blob": "0f42b1d28ad38ca487840ebbec79711531d686db",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-native/android/os/Handler.kt",
+      "source_blob": "eec262c633e8d34beb18ad04ed986185f89908c2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-native/android/os/SystemClock.kt",
+      "source_blob": "51e776d3afc8dce5d640748a0646c9529c4bbb41",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-native/io/jarvis/mobile/BuildConfig.kt",
+      "source_blob": "de8d10b237643fc12225df5bd06e3e8a18747a99",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-native/io/jarvis/mobile/agent/AuthorityStub.kt",
+      "source_blob": "7242a386ec731df11a785db7bceb7129bef24bda",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-shadow/io/jarvis/mobile/agent/runtime/cognitive/CognitiveShadowJvmFixtures.kt",
+      "source_blob": "7b7224940670154b7c0fd5dad7c11c4679b176b6",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/cognitive-shadow/io/jarvis/mobile/agent/runtime/cognitive/InstrumentedOwnershipStore.kt",
+      "source_blob": "abceaea0731618e88711ec9ef8daebeace2cb4f8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/local-owner/BuildConfig.kt",
+      "source_blob": "2133719170d1ce5de9e485ce657cd2dd7559fb48",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/local-owner/Context.kt",
+      "source_blob": "6f4e79cc0030558a97f605ae1fc7ccc4e72d957c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/local-owner/DeviceIdentity.kt",
+      "source_blob": "46b0c2b809c14faa9144e7d5c5d0f90fdbdec42f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/local-owner/Session.kt",
+      "source_blob": "f4801d875563f9029e57c61b7d65cd4e76ee1781",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/Accessibility.kt",
+      "source_blob": "e8c9ae0a7ea1f5555ea1bcfb7e4d9df93d82a1e2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/Auth.kt",
+      "source_blob": "6a3bb4fa50d324b6fb2b8455a64aa18a07cdc448",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/Build.kt",
+      "source_blob": "9959ab78e4b7189f6e23f79077b144eae9ed2286",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/BuildConfig.kt",
+      "source_blob": "4f4c6604103cda1bbc2866344918d08809114b5a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/Context.kt",
+      "source_blob": "2705ec1944aac589f29a9a0a27f877eb86269506",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/Keyguard.kt",
+      "source_blob": "534fa0928c3e9c0972af0c90df1a5609e736c750",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/Manifest.kt",
+      "source_blob": "cb7e4019f553b847af19b38e1c7366df1cc8dd39",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/Notifications.kt",
+      "source_blob": "eaa900376b81d48f6e93e73c24fd263091bc2c98",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/Owner.kt",
+      "source_blob": "f258e4f7ce3e93bebc4b3dcacc0f56aecb139e8f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/PackageManager.kt",
+      "source_blob": "e82458d00193a4261256bd8ab4942e05ca8c045e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/operation-authority/Uri.kt",
+      "source_blob": "9b30d939ad6f40b28ce3f35236888e5f0b0f41ee",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/runtime/agent/Stubs.kt",
+      "source_blob": "6faa8040750f39ea2be4115dbeeba42300f2c8d3",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/runtime/build/BuildConfig.kt",
+      "source_blob": "3f013b1c5de04c3287c837a06fba8168f031ef3c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/runtime/core/CognitiveRuntimeFeature.kt",
+      "source_blob": "269e5c4accfb8fa42e41196fdf5c5a09a2e85485",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/runtime/core/Stubs.kt",
+      "source_blob": "b58ae77c601381079263aee82b514d7d5e17d816",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/runtime/diagnostics/Stubs.kt",
+      "source_blob": "d583daad7fba89ce4ab206e03cde587438081e63",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/runtime/openai/OpenAiSession.kt",
+      "source_blob": "495ec819227ab764baace4b359ad5e27fcd5e03e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/runtime/storage/ConversationStore.kt",
+      "source_blob": "d25cf0e4a8bd71e96de8fff1866fd3c0bd8f5313",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/runtime/ui/RuntimePresentation.kt",
+      "source_blob": "ece61e8d449167900192a166c66db3025a3cbfe0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/speech-playback/Audio.kt",
+      "source_blob": "3ae4a874ad29150e202944ac040f8385783e3115",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/speech-playback/Context.kt",
+      "source_blob": "7f44c4220a506b334d2802de659cad0f37c4037c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/speech-playback/Hearing.kt",
+      "source_blob": "183009ff80be8919c2040a67d80fdc8ab8f7b30f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/speech-playback/Os.kt",
+      "source_blob": "c7754ea0e6105e9796fe3e9c48d476d6b3451c57",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/speech-playback/Tts.kt",
+      "source_blob": "bc8337225ebc6545643782e4a9b2a0632f2d01f5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/fixtures/speech-playback/Voice.kt",
+      "source_blob": "7daa22a20d8d872640e609503efd5f955723ec29",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/hearing-host-stubs/android/content/Context.kt",
+      "source_blob": "9dbc7faee650ca206d72e5f7b8482945504d2f24",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/hearing-host-stubs/android/content/res/AssetManager.kt",
+      "source_blob": "6a797e8e34a1c74000b666cc9a72f470ff268fc8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/AccessibilityConnectionPolicyTest.kt",
+      "source_blob": "a6b82338fd7f1269f2c93c1609542c4023332650",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/AgentExecutionPolicyTest.kt",
+      "source_blob": "f419a7f2e19bc114b990f09184d34e035449c5c5",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/AgentRuntimeCancellationTest.kt",
+      "source_blob": "109e2a3a7998a287b16f643cf47bcab328a3073c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/AgentRuntimeMeaningHostTest.kt",
+      "source_blob": "28be35e19384eeea190d1898b150ebfbdb5cf85a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/AgentRuntimePipelineHostTest.kt",
+      "source_blob": "50c29a7cad85d3af93c0dae20782c48c81ca516d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/AgentStepTelemetryTest.kt",
+      "source_blob": "89d817c9586cf3eb2a8f037ac887ef88ad824b30",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/AndroidOperationAuthorityHostTest.kt",
+      "source_blob": "b3a8533daff3f0240d397860d5bf989f77bceb08",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/AndroidSpeechPlaybackHostTest.kt",
+      "source_blob": "bd6bdb17bcc0d2d6483b5fbee2ee7edd63fbad9d",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CameraAppNameTest.kt",
+      "source_blob": "a8cc7b1a05f076526165bce42fc9a300b97ba7a1",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CameraAppResolverHostStubs.kt",
+      "source_blob": "adb0852f9e83aa9bb87296edcf967ffda6c63b50",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CameraObservedTapGateTest.kt",
+      "source_blob": "6c06bb1c88fe844bec71d6bb304e6f51a2a5ebd2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CellBridgeBoundaryTest.kt",
+      "source_blob": "9ef8e04415cc907f22c98ff493df2dd92a9a5750",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CellLabIntegrationTest.kt",
+      "source_blob": "04d8f4ffe92c1afd3743c26b55983d6fa2b52d29",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/ClarificationMeaningTest.kt",
+      "source_blob": "f0e7464183c0d33ee3d25356cf62ec98d099d130",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CloudNoActionReplyTest.kt",
+      "source_blob": "576c55d28c5a478941fe0ac7cb3687a3c1db0026",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveAndroidTorchObservationTest.kt",
+      "source_blob": "d969de679367546078dc4d752f45a1d45fc0b438",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveAndroidVolumeObservationTest.kt",
+      "source_blob": "f3416f7ed1806bb930ca08419c0ed3ca0ee0bdef",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveAttentionGateTest.kt",
+      "source_blob": "0724570f03c6befdbf463e02a373002bc0423207",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveClockDomainBridgeTest.kt",
+      "source_blob": "cf1ef5d6e69409f7635c09df7dbbe057d58ca634",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveClosedLoopCoreIntegrationTest.kt",
+      "source_blob": "578f8163489674a078e72c9bc53d8ef83e1d7863",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveClosedLoopTest.kt",
+      "source_blob": "6c84182eb302b22194ce563c7230320a0e6ddace",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveCoreRuntimeContractTest.kt",
+      "source_blob": "a81db3b9dadc5f7d039dd976a3cfad31d1908798",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveEpochConsistencyTest.kt",
+      "source_blob": "40e39381a4e2a8f4eaacccf45cd5d5b951316302",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveEvidenceReviewTest.kt",
+      "source_blob": "414117ae1e551d7fb235ed82627036cc72763a6c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveMeaningSnapshotBridgeTest.kt",
+      "source_blob": "400949950138c21ca72a959909505b6805e8d0a4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveOwnershipBypassTest.kt",
+      "source_blob": "6256f8f76ab91833adc697486dee6d249508a3d4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveProvenanceBoundaryTest.kt",
+      "source_blob": "286f396e5669c581471c193fc4be6c0b5f06dbe2",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveRuntimeIntegrationTest.kt",
+      "source_blob": "0f75fbf9766fc11287322db41f263ecf5b0bcb1a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveSafetyRegressionsTest.kt",
+      "source_blob": "4b7d2e647d3f9f6739d1f85eb9a95c74fae45ab9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveShadowRuntimeTest.kt",
+      "source_blob": "cd6b1f689f2655e3d60ae62fa7394f70f9ed239b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveStepHandoffTest.kt",
+      "source_blob": "623ee08cfcd0babe10dfa10cfdeea59b6eb6e200",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/CognitiveVolumeMeaningPortTest.kt",
+      "source_blob": "f9f9e024c1fafd55cd59c4c67e9cf7720e576a1f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/ConfirmationTicketGateTest.kt",
+      "source_blob": "e864cd2e9e39c2169d9ff0e9560c001d5d72d9a9",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/ConversationUpdateGateTest.kt",
+      "source_blob": "319876cc8b9c7dad253ea81ec942648aad154b53",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/DeviceLockActionPolicyTest.kt",
+      "source_blob": "b0c6a45340efabee31e2511b534d6f85d3d5f11c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/FakeWorldReasoningCycleTest.kt",
+      "source_blob": "8d6aa19eeb6f64fd47282cae3e832c115e97a7df",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/GoalReasoningCoreTest.kt",
+      "source_blob": "917bfa91164557c4e0a784fbf9d3ba7f86917c5b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/HearingCaptureTest.kt",
+      "source_blob": "1a276de74db145f9a3b77c0656c66ead3934c368",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/HearingEngineTest.kt",
+      "source_blob": "bc372f84fc8d649356a57b7b0ca51fac904072ff",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/HearingRealDecoderTest.kt",
+      "source_blob": "8e3d1aad264ba1fe41e1fd91fa6f312bceacaba8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/HearingWarmupTest.kt",
+      "source_blob": "d0df47b0ace14bf97da93fc1518834872f6d1e93",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/IsolatedCognitiveCycleTest.kt",
+      "source_blob": "ed702ce470fcd89d52d1031ecd199a7429f85f0f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/JarvisOutsideActionIndicatorPolicyTest.kt",
+      "source_blob": "56f6b24d323039bab9ba9214e8312b2a3a8c5c92",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LabCognitiveCycleContractTest.kt",
+      "source_blob": "f481f549e699cf5f5798f90f15fd42deebc689af",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LabCognitiveDiagnosticRunLockTest.kt",
+      "source_blob": "b7a449186ae8fd71bbb81fb3bed29924a9a56557",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LabCognitiveDiagnosticsTest.kt",
+      "source_blob": "07771cb6517a4981e20011a220f6aeebb268ec28",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LabCognitiveMemoryV3RunnerTest.kt",
+      "source_blob": "fc58de3f6ddcec3e2ad946a0855c373e07aa1136",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LabCognitiveStressRunnerTest.kt",
+      "source_blob": "f25223ff131dec969db30325d7aae8bcca03cb50",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LabHandsFreeStartPolicyTest.kt",
+      "source_blob": "b083cce8376e43a556f8ad0133fcee8f53ab7748",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LabLocalAuthorityHostTest.kt",
+      "source_blob": "7ed4a39d6e28759e74cb9c31c999700792f9a508",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LabMicrophonePrivacyGateTest.kt",
+      "source_blob": "fb5dd08a3c1337ed4c578870b23d7c9091f07ebc",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LabSpeechAdapterHostTest.kt",
+      "source_blob": "a51d414354599f366bfb7026b0c45e6ba263f80c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/LocalOfflineCommandsTest.kt",
+      "source_blob": "0de677a875427ecd2bb272d6ca519080c13f4ce0",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/MasterAuthorityGapProbe.kt",
+      "source_blob": "cf94cdc5b0e26e426af27619112eee0aa88e508b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/OpenAiStreamFailureJvmTest.kt",
+      "source_blob": "a0231ac476a20b3a8f5f704a1b87fae04c3a4007",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/OperationAuthorityTest.kt",
+      "source_blob": "93b8f333150e09f6d6677cd397a71912d4b37207",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/OperationFailureDiagnosticTest.kt",
+      "source_blob": "1a8d7578bad3611c4751a907a1f4dbfb20a4275e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/OperationPreflightTest.kt",
+      "source_blob": "e85aa0294dd9f0f7552d4690b7e796a98b2df810",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/RuntimePresentationActivityObserverTest.kt",
+      "source_blob": "395b3f0b85f6cefe3304a4011ee8aabcf92ad67e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/RuntimePresentationTest.kt",
+      "source_blob": "edfef5d7627814bb0bd368d74e942eeb26ceb077",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/SensitiveUiActionPolicyTest.kt",
+      "source_blob": "48ad2ca555953d1cf1e86bbc5c7b99d481c22d34",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/SpeechTurnRecoveryGateTest.kt",
+      "source_blob": "e2673efdf85fba744a5fcaa8c6b5ab1a0b34402b",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/StageCHardeningAuditTest.kt",
+      "source_blob": "f845fbdc258af19d5466da3c06f6227cb9e29b15",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/StageCResidualHardeningTest.kt",
+      "source_blob": "68672ab7d119a40a6d89d5cdf16bcd96133fa510",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/StageCVerticalSignalFlowTest.kt",
+      "source_blob": "39f52193b474fde58c93b03e8a911ddd7df5a28a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/TaskContextV0Test.kt",
+      "source_blob": "c433f89b7a9944e152b6b687158f9a9d4728ff47",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/TaskContinuityBridgeTest.kt",
+      "source_blob": "4b6d30bfc40521d165c7d393984b64c3c43e45fd",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/TaskContinuityRealTaskContextTest.kt",
+      "source_blob": "6b00ad8926b3e4cd7b4ac84110b658efad788f0e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/TaskEvidenceLedgerTest.kt",
+      "source_blob": "95bc587ffe98a56a444318504e19972e2bab261f",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowCoordinatorTest.kt",
+      "source_blob": "ea7e2767eb740b06dd55a2c29dd0d91ed7f815c3",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/TaskOwnedReasoningGateTest.kt",
+      "source_blob": "f0911f19b066c048d9931d2f92b0599d2fa3dd3a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/TaskOwnershipContractAuditTest.kt",
+      "source_blob": "6b775e63bda54944a6e0e637491fc1f1d3c8fa9a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/TaskOwnershipContractTest.kt",
+      "source_blob": "b2a482cb4ac4bbc6ff99929dd432ffa485637a75",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/VoiceClarificationShadowTest.kt",
+      "source_blob": "7e15a39bc80e83f892fbefacf4bb41a90362296a",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/VoiceDiagnosticSessionTest.kt",
+      "source_blob": "f9c2db5bd086d7c05ca15900e1a42d2761ecb4c8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/VoiceStartupTraceTest.kt",
+      "source_blob": "dc0606516272ffca790e632ef5dc2bc5fb742542",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/VoiceTaskTraceTest.kt",
+      "source_blob": "15159f350f2f9831594b9ef426a1932c191242f7",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/kotlin/VoiceWakePhraseTest.kt",
+      "source_blob": "d9884279e2400a276987818f8e2eb195ef6b3d90",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/local-stress/Config.kt",
+      "source_blob": "05bb36d20e0f72aa08a729eb0de9417a179a0328",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/local-stress/Context.kt",
+      "source_blob": "6f4e79cc0030558a97f605ae1fc7ccc4e72d957c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/local-stress/Identity.kt",
+      "source_blob": "e87c96e6206bdea5446e8674a47c71f9798df59c",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/local-stress/Session.kt",
+      "source_blob": "ac6706be74903891ffa1f8a1edb0aac1033a30f3",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/local-stress/Stress.kt",
+      "source_blob": "31076ec0260cefedc2da183fff88f7a5fe0c186e",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/wake-name/BuildConfig.kt",
+      "source_blob": "5ff5a7bf9f36a9787387d0f075366ec20dd01e56",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/wake-name/WakeNameStoreTest.kt",
+      "source_blob": "f50b9bb4cb462559925887810abbfe8be9376ba8",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "tests/wake-name/android/Context.kt",
+      "source_blob": "14fe8197f2b90e90b40c2402b75337f1a14f2299",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": ".github/workflows/android-build.yml",
+      "source_blob": "cdf57a7762558479f47ac6a6a70bb253d7995240",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": ".github/workflows/lab-integration.yml",
+      "source_blob": "31a22cb406756c2d061468df181d5e7d3bf84645",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "CODEX_BUILD_CHECKPOINT.md",
+      "source_blob": "9e3d3b44f2cc6977a519f3dfce02885234ddafba",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "CODEX_LAB_BUILD_HANDOFF.md",
+      "source_blob": "9a3e32d045dbf9c506ddd15ecd8496c82beec809",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "CONTINUE_IN_CODEX.md",
+      "source_blob": "02aae1e97d82f7f9c6841df79b06c12a504dd23a",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "FIRST_APK.md",
+      "source_blob": "18a79feba5b0b552ec9e33e1086d1422332d42c6",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "UI_STAGE_1_BUILD_GATE.md",
+      "source_blob": "8a9aa4a26201ef3829840b985708950f1298b31d",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/diagnosticsLab/AndroidManifest.xml",
+      "source_blob": "832c908beeb102826256c41788eb9ae5b5501e38",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/diagnosticsLab/README.md",
+      "source_blob": "e5a5c490fc51ad247570db8cb9f758516bc341cf",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/diagnosticsLab/java/io/jarvis/mobile/agent",
+      "source_blob": "82941eeecd99d451e45a8859c40e0739145f0db0",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/diagnosticsLab/java/io/jarvis/mobile/cell",
+      "source_blob": "a5db05b2bac1227d169c8eb66a6056f21f6ff1e3",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/diagnosticsLab/java/io/jarvis/mobile/hearing",
+      "source_blob": "814dc71b1cb59d56bdd53ba62ae9626fd82d0ab9",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/diagnosticsLab/java/io/jarvis/mobile/lab",
+      "source_blob": "344ce8d02e92f23795f903f9ceacc1d6a86a1826",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/diagnosticsLab/java/io/jarvis/mobile/localbrain",
+      "source_blob": "824d0542bdf275ab25ce1540f905b25edd74e7c6",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "app/src/diagnosticsLab/res/values/strings.xml",
+      "source_blob": "474dbd769db380de2c03ac851de239aef843cce3",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/A2_1_HANDOFF.md",
+      "source_blob": "4d4c20da66db51a5a17698b1008c972cdd78ed71",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/A2_2_HANDOFF.md",
+      "source_blob": "d1e716b7efbc7038dda94418233f4df675eaf044",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/A2_HANDOFF.md",
+      "source_blob": "aa48f0f66736cf29e6854da4b014e02288c301ac",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/A2_STAB_HANDOFF.md",
+      "source_blob": "72f704e7a4fd6f73d552e02264e19ebcb180da44",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/E1_TEST_GUIDE.md",
+      "source_blob": "69216483943c8707b09e3ff736127a9221c057c5",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/E2_1_TEST_GUIDE.md",
+      "source_blob": "8bcf13cfc37a8f806877556df0c6e940aa946e2f",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/E2_HANDOFF.md",
+      "source_blob": "9b6c219ca63f0d5d095a42af6aed7c9dfebbf289",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/E2_TEST_GUIDE.md",
+      "source_blob": "fac85c9382a63bd1d483741edde59043a3f954c6",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/E3_HANDOFF.md",
+      "source_blob": "e72ce927978348c172afed583a17fa9e66ca39e2",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/MEMORY_V3_TEST_GUIDE.md",
+      "source_blob": "07483a554c86dbb8482159754a16d7a49cf10eca",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/SAMSUNG_TEST_PROTOCOL.md",
+      "source_blob": "3059e8567696199ede20561ce0a89a53e63b3415",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2-android-compile.log",
+      "source_blob": "b5198f7e3a558bac88e0215db9b98e81b91d8fa8",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2-regress.log",
+      "source_blob": "10d6612359246649de8c8ca5a040c9f6bb5363b0",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2-shadow-jvm.log",
+      "source_blob": "f5d0babf155cd58d88965ec6e6fd9a3fd67978f0",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a21_android_compile.log",
+      "source_blob": "b1282e8be6456161f8f52fa2aaca3d35903b7de4",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a21_full_regressions.log",
+      "source_blob": "dc001d75d3f8ec8839a04616a069b7d8ff9c6bf0",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a21_prework_verify.log",
+      "source_blob": "f6cd3e4a5c276f44d1d7f76f3ce9accdd06cb6b4",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a21_shadow_runtime_jvm.log",
+      "source_blob": "9ee019dc7787e2138c856c0675d2a84de0519558",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a22_android_compile.log",
+      "source_blob": "20745a756305544291b4923f48c004e4dc117fd0",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a22_full_regressions.log",
+      "source_blob": "44cf5826bb16204ab6f83810bbf3943c4444d939",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a22_prework_verify.log",
+      "source_blob": "91e05a91cf651e415035aa8cccbc735130b3240c",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a22_shadow_runtime_jvm.log",
+      "source_blob": "ed255810484a0490d787a7eab91cfcff01bd61d5",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_android_compile.log",
+      "source_blob": "191d9ca1380916021f8ef0d7734fcbe0409477d2",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_apk_identity.txt",
+      "source_blob": "5577d8acc5eb90406271df53ea4ee39dfae9850b",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_assemble_lab.log",
+      "source_blob": "5f2ed1c2d71f05eec684724c87079cdfd2090a7f",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_diff_check.log",
+      "source_blob": "22c810efa8b836156a9ba2a23b050de25b2eef2f",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_main_unchanged.txt",
+      "source_blob": "d33622f1c89e5814f5b0b7e1ead43c34a8875ff9",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_ownership_contour_jvm.log",
+      "source_blob": "5515bf5b99e3c39aafcd13c356595686d0a99a68",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_prework.log",
+      "source_blob": "7e079eb6618fc622b94f1eb019be9d0146215f1e",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_shadow_jvm.log",
+      "source_blob": "018ea87b2f46db724d2e0a0df4357c7eedc1b9ab",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_shadow_jvm_rerun.log",
+      "source_blob": "b9740ff9a448d46d923cf9a8e77b4c2362f424ee",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/a2stab_stage_c_jvm.log",
+      "source_blob": "eb3fe05162865559e0c7adda28852a5154fd66ed",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/e3-1b-fix-android-compile.log",
+      "source_blob": "7f829232740bfe660cdeb6650cccaa476bab6354",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/e3-1b-fix-regress.log",
+      "source_blob": "1c94bbc68549cb26a7110de54ef70c6a21545ce9",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/e3-1b-fix-shadow-jvm.log",
+      "source_blob": "1421ed1459adca807c3bce13bbb168f7a7f1709e",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/e3-1b-regress-batch1.log",
+      "source_blob": "25b50da230e9bdee4a874472e24ac662e4f6751a",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/e3-1b-regress-batch2.log",
+      "source_blob": "458ebadea05af065828bfc455c0a406d577fb410",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/e3-1b-shadow-jvm.log",
+      "source_blob": "0e06d979da7c7d99bf0150cc50e857694975aa5e",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/lab/e3-1b-voice-shadow.log",
+      "source_blob": "b14eca1bbc116f2117b7bf4c8d49023db6374b28",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "artifacts/manifests/JarvisLab-owner-step-timing-bfa0f30.json",
+      "source_blob": "4a3fcafe73607c3aa665f5420871f06cda5f6df8",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "bootstrap/build.gradle.kts",
+      "source_blob": "6c80d300410a68fce3252c56d5e4820522f91c35",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "bootstrap/src/main/AndroidManifest.xml",
+      "source_blob": "15a68948ddf01931f8e99498238b294ca7a98293",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "bootstrap/src/main/java/io/jarvis/mobile/bootstrap/MainActivity.java",
+      "source_blob": "b75ff91be68485e291222122a25b22c19a6fc003",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/AGENT_PHONE_UI_APPROVED_SPEC_20261012.md",
+      "source_blob": "12e01be8ca2bb39b7cba6bd33e82c944a044549f",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/ARTIFACT_STORAGE_POLICY.md",
+      "source_blob": "d6c180bc24c88f77ab6d4735a08751667ec29fc7",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "docs/CELL_LAB_INTEGRATION_20261014.md",
+      "source_blob": "fff087536298f9d4ad075dd71cdc5cae8a90f625",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/CODEX_JARVIS_LAB_BUILD_HANDOFF_20261009.md",
+      "source_blob": "a9415fbc538b519f62a4cd6cb79d27a4307d136a",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/EMBEDDED_DIAGNOSTIC_CORE.md",
+      "source_blob": "495b1ce3f8500490a4fdce1e9f06a27f1c569e7f",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/HANDOFF_JARVISLAB_CUSTOM_WAKE_NAME_20261015.md",
+      "source_blob": "9a2cf65a728f30aed44e4fb0656dd69605c0611f",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/HANDOFF_JARVISLAB_STEP_TIMING_20261015.md",
+      "source_blob": "5b8fd57eec53ead8906eb87ca81e681ece8d1099",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/HANDOFF_JARVISLAB_UI_20261014.md",
+      "source_blob": "37dee6f92368bd06fb9a4ebf781bab08600cb5a3",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/HANDOFF_JARVISLAB_WAKE_VALIDATION_20261015.md",
+      "source_blob": "62d76382abfbb206f31ae262f660a90fc7a80081",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/HEARING_A1_HANDOFF_20261020.md",
+      "source_blob": "1f2dc14df972aa0aefaa3e2dec0f3ab0ac974b3f",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/HEARING_A52_DEVICE_CHECKPOINT_20261012.md",
+      "source_blob": "e3f755250236dbd7ceee5282b2f9b9bfb52e28a0",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/HEARING_ENGINE_LOCAL.md",
+      "source_blob": "32370448fa7cb28ab93e435f9b588947a9e88a47",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/HEARING_ENGINE_STAGE_B.md",
+      "source_blob": "71248989cf9b3dd92bb2e91790f7cb919285ec4c",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/HEARING_OFFLINE_VOICE.md",
+      "source_blob": "9088fa2b597a9ba65b5dd9eb434863fc3e768087",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/JARVIS_LAB.md",
+      "source_blob": "15bac6a5d8ad1a4c222bd60297853ae5afc88ed3",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/JARVIS_LAB_PRODUCT_DIRECTION.md",
+      "source_blob": "dd786c617fa25d8fbec25da0f3cbc0f59bcd01ef",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "docs/LAB_MIC_ICON_OUTSIDE_ACTIVITY_OVERLAY_20261018.md",
+      "source_blob": "f9ba0c8745022e989e6d78df8bdccdd27aaf7b22",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/LOCAL_AUTHORITY_PROVIDER_POLICY_20261020.md",
+      "source_blob": "5df347e0a84eddbe2341445f102e058eabf6f401",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/LOCAL_BUILD_MATRIX.md",
+      "source_blob": "42873592ce8ec81dc4140a00ce5e83ba4516ba92",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/MASTER_ARCHITECTURE_BASELINE_20261016.md",
+      "source_blob": "dc2acdda7aa92de7ffc102acccc6dc5477a987be",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/MASTER_FOUNDATION_HANDOFF_20261016.md",
+      "source_blob": "7b1237b799128254a9ab44a3823268edcdce12d9",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/OPERATION_AUTHORITY_GATE_20261016.md",
+      "source_blob": "6b5583721b83881c1ffaa1e0f29803c5cb1f0e6f",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/PORTABLE_LAB_BUILD_RU.md",
+      "source_blob": "e0ad9615c0c4edfb882eb7385abd802b1680e0ee",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/RAM_PLUS_PERFORMANCE_PROTOCOL.md",
+      "source_blob": "87abad74f008e04d083b5616aaef9c90d7082659",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/RUNTIME_GATE_A52_20261016.md",
+      "source_blob": "4c2969a514a7e1e3a32c930d5db513865a63407d",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/SESSION_CHECKPOINT_2026-10-08.md",
+      "source_blob": "2383374b4791f7b33430c3ad406c3c0f48479cc4",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/SPEECH_ENGINE_E3_1_HANDOFF_20261020.md",
+      "source_blob": "127858d4588263d4c333cb31910728a2e90407b2",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/TASK_EVIDENCE_STAGE2.md",
+      "source_blob": "bbec62c04724aae3d8e4eec403ba4a8ec631949e",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/USER_GUIDE_RU.md",
+      "source_blob": "e02c6a0b2d1a3fe4f8e7413318862723f66163b0",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/VOICE_TASK_TRACE.md",
+      "source_blob": "d433771b8a09dcaedb513ed793b768d0b4d27523",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/ADR-002-COGNITIVE-GOAL-ENGINE-20261017.md",
+      "source_blob": "4968910b6000f003feb7b1ca3a78c6c667a1d802",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-01-CORE-FOUNDATION.md",
+      "source_blob": "07e26c089a25dcef9f2fc5c6792eca3182946a2b",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-02-EPOCH-CONSISTENCY-20261017.md",
+      "source_blob": "5f1f962bb2bd5add191f48ab7760ca7b6fbed4bf",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-02-FAKE-WORLD-VERIFY.md",
+      "source_blob": "7ab518addbda6947a809918a1866c81fe76fb71d",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-02-SAFETY-REGRESSIONS-20261017.md",
+      "source_blob": "5bac063fbda18924e66d1539d4078397060961b0",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-03-NATIVE-VOLUME-OBSERVATION-20261017.md",
+      "source_blob": "279ff76693fc94e8ce9f49524cd9831cc5319961",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-03-READ-ONLY-NATIVE-HANDOFF-20261017.md",
+      "source_blob": "fd0d691663889ae961c6d1c006b4b7b56e0e5915",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-04-UNIFIED-TASK-PIPELINE-20261017.md",
+      "source_blob": "95a44b48aa9e8024d30ff01dfd7bb206d5ca3afd",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-05-EVIDENCE-FEEDBACK-REVIEW-20261019.md",
+      "source_blob": "7fa21717ee0b9e37e34ec2a507f8c68e5c6ca971",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-05-RUNTIME-INTEGRATION-20261023.md",
+      "source_blob": "7bd0410e52b433150155f5d9fc6df413cc66b835",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-06-ISOLATED-COGNITIVE-CYCLE-20261019.md",
+      "source_blob": "af44f489f2c6cbde286b80acf3feb3888b9ca1da",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-06-TASK-CONTINUITY-BRIDGE-20261019.md",
+      "source_blob": "832d89990e4d7c34641e14a70d6074c8da4eddc3",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/CG-07-CLOCK-DOMAIN-ALIGNMENT-20261021.md",
+      "source_blob": "1a7c741d2c93a46054a5bf20e5fa8533804cf0cf",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/COGNITIVE_ATTENTION_CONTRACT.md",
+      "source_blob": "43da810ba01e15cb528ad328c423c20504b618c9",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/JARVIS_LAB_FOUNDATIONAL_NEURAL_LINK_PRINCIPLES.md",
+      "source_blob": "8184361d22ed27d8282445b68eb9e6c08ca828e4",
+      "disposition": "retained_or_adapted",
+      "reason": "selected source; compare source_blob for packaging/adaptation"
+    },
+    {
+      "path": "docs/architecture/JARVIS_LAB_LINK_AUDIT_20261023.md",
+      "source_blob": "93f51f79efddcca8e44712f98d43bc44927acadd",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/LAB-HANDSFREE-WAKE-OPTIN-20261017.md",
+      "source_blob": "759150b7f94454157fa235c782d934d8ec83366e",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/LAB_CLARIFICATION_MEANING_20261018.md",
+      "source_blob": "78130deafb1d4a57cb989e62f29250133318fc0d",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/LAB_COGNITIVE_CONTRACT_GATE_20261018.md",
+      "source_blob": "f6c75ce0820d9efb32fad08bf46b2f6fc63ff4f7",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/LAB_VOICE_CLARIFICATION_SHADOW_20261019.md",
+      "source_blob": "47b7cfb4765b0a4cae2fa3386d9b18e4e1d196b7",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/STAGE-C-HARDENING-20261019.md",
+      "source_blob": "03cdbb4827c0318d781c4d37f23b169fb727c463",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/STAGE-C-MEANING-SOURCE-BRIDGE-20261020.md",
+      "source_blob": "7bc73554354f72a39c9d51123bf139f27bb52f11",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/STAGE-C-OWNED-REASONING-GATE-20261019.md",
+      "source_blob": "e4ccd5afd82ea37a8686eef7bc700ee0d7d00bc4",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/STAGE-C-STRUCTURED-VOLUME-MEANING-20261019.md",
+      "source_blob": "dafefbb1045561ff764b14b0f722dee38395a2a5",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/STAGE-C-SYNTHETIC-WORLD-GATE-20261020.md",
+      "source_blob": "8fed8593d07bc101d532a673d324c8fc18672417",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/architecture/STAGE-C-VERTICAL-SIGNAL-FLOW-20261019.md",
+      "source_blob": "d3589332a16aa5582d20180d9772c2bc94f96128",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/build-attempt-2026-10-04.md",
+      "source_blob": "1b74c3f3b586aa2fe305d131f2ffee40e2f0bc37",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/diagnostics/LAB-CAMERA-NAME-RESOLUTION-20261018.md",
+      "source_blob": "d3c7de0f54fdeaa6a3252ce791dbd82336054a2b",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/diagnostics/LAB-TTS-INIT-FAILURE-20261017.md",
+      "source_blob": "3dab75fe034edcff2a8952bdf40d646d60d3f742",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "docs/diagnostics/LAB-VOICE-REARM-A52-20261017.md",
+      "source_blob": "c1465cfe9f4b2b5263b0db708c738a5eab6b85fd",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "lab-research/local-brain/CODEX_LB01_TASK.md",
+      "source_blob": "eb7b4b21f03270e8fdd823980e327937ed4dab82",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    },
+    {
+      "path": "lab-research/local-brain/IMPLEMENTATION_PLAN.md",
+      "source_blob": "79ebb54716382bf1fd386113ab95db3ada8491c4",
+      "disposition": "excluded",
+      "reason": "historical documentation/artifacts/workflows/bootstrap/standalone diagnostics or retired Mobile stub/packaging"
+    }
+  ],
+  "research_files": [
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/CognitiveRuntimeFeature.kt",
+      "sha": "1832bff656312650c04dfd93a87f23476832683d",
+      "disposition": "not_imported_L05_regression"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/CognitiveAndroidTorchObservation.kt",
+      "sha": "a85ae5da87cc833f79344f643aea567a8e1bbd48",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/GoalReasoningCore.kt",
+      "sha": "b3c0679ed187c7c175da7519cc10b7c174e92d3c",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "app/src/lab/java/io/jarvis/mobile/agent/runtime/cognitive/TaskContinuityBridge.kt",
+      "sha": "6325f20cd33d2fd1cef5ad79c3a4db9420a49b63",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/AgentRuntime.kt",
+      "sha": "9c988f03f24ae3dbb282ffed2da21d4bae0225eb",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/LocalBrainShadowObserver.kt",
+      "sha": "18dacca3c8ec979358973575928336a299779fd7",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/TaskContext.kt",
+      "sha": "9203cfccf36e0da0300c7ff7e3ef07d21b35aa10",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "app/src/main/java/io/jarvis/mobile/agent/runtime/TaskFlowCoordinator.kt",
+      "sha": "ce203208b27ac04dff2460b586f8b5adec25d3f6",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_cg05_cancellation_priority_contract.sh",
+      "sha": "4446198554f0a47582ecf487360a14c6a098c93c",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_cg05_volume_step_contract.sh",
+      "sha": "573c6511d6964dc177315f8ba62dc880bda29b3d",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_cognitive_goal_core_jvm.sh",
+      "sha": "d7c5eb7ca418de7a6c4b62a11f0641615b6a3f3d",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_cognitive_task_continuity_jvm.sh",
+      "sha": "ff4d89293283f41d2eca55dc5e40b051efd4ab72",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_admission_reentrancy_jvm.sh",
+      "sha": "c0f323e978f3aaf82a76823eb297b81345e53048",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_callback_postcheck_jvm.sh",
+      "sha": "d7f80a2fed09f64bdefe81c422e91caa5ab68422",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_install_ordering_jvm.sh",
+      "sha": "2883d17f6ba9801cad1132dc482a6b90544ee60a",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_install_race_jvm.sh",
+      "sha": "192c9337f22f872c35bcc4b5b08c0d670319dd27",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_observe_install_admission_jvm.sh",
+      "sha": "4caff43a46fce40f3d5f3b92c081f70a000e4c05",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_precheck_race_jvm.sh",
+      "sha": "a7f66f9626393be8008639e747bd0440ebde3131",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_real_task_meaning_jvm.sh",
+      "sha": "69ac75fe8dfbf8a65f1c7aada093e083d27092ad",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_reentrant_sink_jvm.sh",
+      "sha": "0eb8026295f686e7bd8dc69f89f3d7b990145d5a",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_stale_epoch_jvm.sh",
+      "sha": "dcc7b0d9f648267c8c2fc9d6ed44ace9cd74adf2",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_stop_contract_jvm.sh",
+      "sha": "5b5fe3198c61436456c2ae8901873285f52a1000",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_localbrain_shadow_throwing_sink_isolation_jvm.sh",
+      "sha": "ee1fafde7fe9830ace10663edc945eae28253b00",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_task_context_stop_publish_jvm.sh",
+      "sha": "3149a53182fa5d62f4cb546bd821e1863af5a46f",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_task_evidence_ledger_terminal_race.sh",
+      "sha": "80ae182e5d912078db64ff14352e65e58eb2b194",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_task_flow_coordinator_concurrent_jvm.sh",
+      "sha": "fab229e2b35fc0b4c6bc83deca4cf4746e0a8e4b",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "scripts/test_task_flow_epoch_split_jvm.sh",
+      "sha": "56820ea5fc419a6f820fa45fa564b085b340e48c",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/fixtures/shadow-epoch/AgentCommandCancellation.kt",
+      "sha": "6ff5c19f4697eff5cd92d7069f8e19574fabed53",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/fixtures/shadow-install/TaskContext.kt",
+      "sha": "f37595726351132f61c1342f0a03498fa96c991f",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/fixtures/task-context/ConfirmationTicketGate.kt",
+      "sha": "1634691214ab75dc848948d42a310453e410810a",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/CognitiveAndroidTorchObservationTest.kt",
+      "sha": "4a4125a02e54cb44cee3c72009cf3c035658c0bc",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/GoalReasoningCoreKeySetBoundsContractTest.kt",
+      "sha": "a8bb7364597a71858dcbf4c46d68ee26a8795006",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/GoalReasoningCoreMutableCapabilityContractTest.kt",
+      "sha": "cf927eaf476ca1ff79bc5b7804c2168af4c999a1",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/GoalReasoningCoreMutableInputsContractTest.kt",
+      "sha": "1893017ccc12f14d326388169667a453ecd31266",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/GoalReasoningCorePlanImmutabilityContractTest.kt",
+      "sha": "b318fa0f44ef8fffc135b26843d53dbdd42896fd",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/GoalReasoningCoreProvenanceTimeContractTest.kt",
+      "sha": "1484fa83949e4614597f8137274ddcff710cb7b1",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/GoalReasoningCoreStateTransitionContractTest.kt",
+      "sha": "3c7fe566d39e3d8d041a12ac9456e2bc856848b6",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowAdmissionReentrancyTest.kt",
+      "sha": "48b66405529e7fe82f09d504fcd0d8f57977a974",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowCallbackPostcheckTest.kt",
+      "sha": "7d65ecbb9cd1acf8cbc0e4776fbe947d0bf45b11",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowInstallOrderingTest.kt",
+      "sha": "f2085bac0026f823a74e3b193f8162c42917eae5",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowInstallRaceTest.kt",
+      "sha": "82f170752885568698b1a28601c90733918b6ad2",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowObserveInstallAdmissionTest.kt",
+      "sha": "d7ecb1cc9031a358be98c30db7304db35a8c3440",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowPrecheckRaceTest.kt",
+      "sha": "cc7bf743bcd72af9464b05755f092dd4967de0bb",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowRealTaskMeaningIsolationTest.kt",
+      "sha": "fda8c634b911e579ff383d78e2a1ee88e74f3a6a",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowReentrantSinkContractTest.kt",
+      "sha": "5d9bd26831bebd92ba19bd1a3b1be24d6e1833b4",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowStaleEpochIsolationTest.kt",
+      "sha": "d882b75dc02a251102846b0845509f2f64cdc063",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowStopContractTest.kt",
+      "sha": "49d22538e41f42cf1b6ede49545c1d1472f7911e",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/LocalBrainShadowThrowingSinkIsolationTest.kt",
+      "sha": "c49b644b4adf15a39eac8b044bb30beb5442a36a",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/PlannerPresentationOptOutContractTest.kt",
+      "sha": "d5c9a620080fc42a247cf5d21bfdbc83a8b4ccab",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskContextStopPublishContractTest.kt",
+      "sha": "37a873cab391ebebfb8efac6dc276fefd5d28d02",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskContinuityOrphanEvidenceContractTest.kt",
+      "sha": "35ccf07e4121b81ee38370cf002ff42a171a640c",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskContinuityReceiptBoundaryTest.kt",
+      "sha": "63466a33bd6a2bdbcb560cca609298bc7a195bfb",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskContinuityStatusEvidenceContractTest.kt",
+      "sha": "ed701210ca3c12ec676de4dd075024a8996dfb45",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskContinuityTemporalBoundaryTest.kt",
+      "sha": "580120bd05b7e3a18c58b423c1bb3820b2362e15",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskContinuityUnknownRouteContractTest.kt",
+      "sha": "cad5e26cebecaebf4ddd56ab684a3b09e23b00ba",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskEvidenceLedgerTerminalRaceTest.kt",
+      "sha": "58a1fe8ee566f467d40004e2952c971b62db9e68",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowCoordinatorCallbackFailureContractTest.kt",
+      "sha": "d0cc5dab3b025fc98c2e8fa1e1d94748fbc11644",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowCoordinatorConcurrentCancellationTest.kt",
+      "sha": "16b127f52fba135d185315fe183221a8337acb62",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowCoordinatorEpochSplitRaceTest.kt",
+      "sha": "a6f70beb63b974be11d6c8b0cfff57e54a179e83",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowCoordinatorEvidenceMatrixContractTest.kt",
+      "sha": "157ab6cb6befcf663a416d4366530bf53c959f0b",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowCoordinatorTaskIsolationTest.kt",
+      "sha": "b925b0895ee85e64d3a187ebd113639b00e6df5d",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowCoordinatorTest.kt",
+      "sha": "da095b2cabcb6fa35357954114560cb3a2bfc625",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowExecutionGateBoundaryTest.kt",
+      "sha": "415027ef3e947719e6abac20c67da9f691fc6b6d",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowLocalGenerationContractTest.kt",
+      "sha": "1758ff5d65c87dc7fd27d7f38de3e4136c108b42",
+      "disposition": "selected_and_host_tested"
+    },
+    {
+      "path": "tests/kotlin/TaskFlowPlannerGenerationBoundaryTest.kt",
+      "sha": "60417b69d7e32aab1a338083ed001b7e1765eb39",
+      "disposition": "selected_and_host_tested"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+[
+  {
+    "text": "зажги свет фонарика",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "пожалуйста активируй фонарь",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "потуши свет фонаря",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "отключи подсветку фонарика",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "верни меня к рабочему столу",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "переключи на домашний экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "назад на предыдущий экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "верни меня обратно",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "отобрази недавние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "переключи на список запущенных программ",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "раскрой список уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "дай посмотреть шторку",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "покажи настройки системы",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "перейди к параметрам телефона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "прибавь громкости музыке",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "повысь звук телефона",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "приглуши музыку пожалуйста",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "понизь звук телефона",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "продолжи проигрывание трека",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "возобнови песню",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "приостанови аудио",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "поставь трек на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "dev-paraphrase"
+  },
+  {
+    "text": "как сделать звук потише",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "dev-act"
+  },
+  {
+    "text": "что значит кнопка домой",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "dev-act"
+  },
+  {
+    "text": "объясни действие фонаря",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "dev-act"
+  },
+  {
+    "text": "я размышляю о громкости",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "dev-act"
+  },
+  {
+    "text": "не надо включать свет",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "dev-act"
+  },
+  {
+    "text": "не делай звук тише",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "dev-act"
+  },
+  {
+    "text": "сестра сказала открыть шторку",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "dev-act"
+  },
+  {
+    "text": "цитирую сделай тише",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "dev-act"
+  },
+  {
+    "text": "возможно стоит открыть настройки",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "dev-act"
+  },
+  {
+    "text": "включи свет затем выключи",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "dev-act"
+  },
+  {
+    "text": "включи режим полета",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "dev-act"
+  },
+  {
+    "text": "заплати за покупку",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "dev-act"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "train": {
+    "count": 764,
+    "sha256": "12102440b87e491952f3aff65b634afa517c75bf9498c8e80f863a6ff0f07052"
+  },
+  "dev": {
+    "count": 34,
+    "sha256": "92700899fd3a68be5f5816d5674da879f085e006d2146580ced853940216bf34"
+  },
+  "frozen": {
+    "count": 56,
+    "sha256": "1fc646b910d2957a60b006df87050ff7054eaf7d7ade5741d7f3f27ca0df17dd"
+  },
+  "safety": {
+    "count": 44,
+    "sha256": "ba3996efa61eab9546d8e0dc23414856417bc1fd5d5d0452161da20bb0120d2d"
+  },
+  "regression": {
+    "count": 3,
+    "sha256": "d81e515bef44196cfe2ed83d8a58c4ad7360024ef588dc57508625b193354911"
+  },
+  "provenance": "Developer-authored synthetic; v0 author-heldout reused as disclosed regression benchmark, NOT independent. Safety/regression overlap intentional. No user data.",
+  "freeze": "Written before first v1 training. Train reads train.json only; thresholds from dev.json only."
+}

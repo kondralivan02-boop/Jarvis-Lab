@@ -1,0 +1,68 @@
+{
+  "product": "Jarvis Lab",
+  "repository": "kondralivan02-boop/Jarvis-Lab",
+  "working_branch": "migration/standalone-lab-20261025",
+  "commit_sha": "Resolve git rev-parse HEAD; self-reference is intentionally not hardcoded",
+  "source_baseline": "2ce3f8326fb8c0d05a4751477a2aa5d71dcc6063",
+  "selected_research_head": "57e893c0a783f01118105f2340b5e27fe340b298",
+  "current_goal": "Validate standalone Lab migration and signed update before adoption",
+  "status": "PARTIAL_ANDROID_BUILD_BLOCKED",
+  "app": {
+    "application_id": "io.jarvis.mobile.lab",
+    "namespace": "io.jarvis.mobile",
+    "version_code": 14,
+    "variants": [
+      "debug",
+      "release"
+    ],
+    "compile_sdk": 37,
+    "min_sdk": 26,
+    "target_sdk": 37
+  },
+  "experimental_defaults": {
+    "task_flow": false,
+    "local_brain_shadow": false,
+    "cognitive_runtime": false,
+    "standalone_diagnostics_apk": false
+  },
+  "components": {
+    "runtime_orchestrator_actionengine": "preserved; single native executor",
+    "hearing": "preserved; native models/runtime pinned by SHA-256 lock, not bundled in Git",
+    "local_brain": "model and research preserved, shadow OFF",
+    "cognitive_core_attention": "preserved, isolated/opt-in; not universal speech understanding",
+    "cell": "preserved, no permission authority",
+    "stop_and_confirmation": "preserved; L05 atomic finalization retained"
+  },
+  "verified": {
+    "runtime_host": "65 checks PASS",
+    "stage_c": "pinned/current 16 main PASS; historical blob retained as local fixture",
+    "core_and_continuity_latest_contracts": "PASS",
+    "authority_host": "21 PASS",
+    "confirmation": "35/35 PASS",
+    "attention": "32 PASS",
+    "task_flow_concurrent": "245 assertions PASS",
+    "task_flow_epoch_split": "640 assertions PASS",
+    "task_context_stop_publish": "264 assertions PASS",
+    "shadow_real_task_meaning": "26/26 PASS",
+    "cell_host": "PASS",
+    "hearing_coordinator": "15 unittest PASS",
+    "local_brain_model": "Kotlin parity/veto and 7 Python tests PASS",
+    "local_brain_boundary": "82/82 PASS after epoch fixture migration",
+    "refresh_lifecycle": "23 tests PASS; same production methods, portable compiler runner",
+    "static": "29 validators PASS; four retained failures listed in handoff"
+  },
+  "blocked": {
+    "android_gradle": "UnknownHostException: services.gradle.org; no cached Gradle distribution, Android SDK absent",
+    "apk": "NOT_PRODUCED",
+    "signature": "UNVERIFIED; original signer not present",
+    "device": "NOT_RUN"
+  },
+  "remaining": [
+    "Resolve retained UI/voice/navigation/foundation validator failures against source baseline",
+    "Run full Gradle debug/release with native Hearing dependencies",
+    "Verify actual installed Lab package/version/signature before any update",
+    "Samsung A52 voice/STOP/permissions/readback/CPU/PSS/battery regression",
+    "Review cloud provider alternatives and weight/CELL experiments separately, not automatic integration"
+  ],
+  "last_updated": "2026-10-25"
+}

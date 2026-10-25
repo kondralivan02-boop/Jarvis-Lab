@@ -1,0 +1,12 @@
+{
+  "platform": "Linux host CPU, NOT Samsung A52",
+  "warm_feature_cache_p50_ms": 0.0597235,
+  "warm_feature_cache_p95_ms": 0.08168609999999998,
+  "uncached_raw_text_p50_ms": 0.115176,
+  "uncached_raw_text_p95_ms": 0.14872214999999994,
+  "samples": 200,
+  "batch32_repeated_input_ms": 0.581864,
+  "warm_cpu_seconds": 0.013392555,
+  "peak_process_rss_kib": 29732,
+  "weights_bytes": 259529
+}

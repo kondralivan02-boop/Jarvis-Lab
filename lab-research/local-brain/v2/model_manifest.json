@@ -1,0 +1,38 @@
+{
+  "seed": 20261018,
+  "epochs": 160,
+  "architecture": "charhash1536 -> tanh32 + linear residual; capability12 / speech_act7",
+  "parameters": 78995,
+  "numpy": "2.3.5",
+  "training_seconds": 5.067478031000064,
+  "peak_host_rss_kib": 44364,
+  "model_bytes": 259529,
+  "model_sha256": "11bd1c765d719cb6658f7cb9d7d5d2e34af21471ce5890faf21c3634a4044d3e",
+  "threshold": 0.8,
+  "margin_threshold": 0.4,
+  "dev_gate_found": true,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 3.382721675112215
+    },
+    {
+      "epoch": 41,
+      "loss": 0.00546607267559059
+    },
+    {
+      "epoch": 81,
+      "loss": 0.0013086697147113573
+    },
+    {
+      "epoch": 121,
+      "loss": 0.0005306673018775358
+    },
+    {
+      "epoch": 160,
+      "loss": 0.0002628261083351486
+    }
+  ],
+  "provenance": "Own weights trained from seed, no external data/teacher/pretrained model",
+  "quantization": "symmetric INT8 per tensor; JSON format with float scales"
+}

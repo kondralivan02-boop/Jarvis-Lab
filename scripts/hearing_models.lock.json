@@ -1,0 +1,51 @@
+{
+  "runtime": [
+    {
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.14/sherpa-onnx-1.12.14.aar",
+      "sha256": "5a629a899888cb2760e245d9d5340858b15591aee7fa13644cf57199ff2829b9",
+      "path": "sherpa.aar"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/snakers4/silero-vad/v5.1/src/silero_vad/data/silero_vad.onnx",
+      "path": "assets/hearing/silero_vad.onnx",
+      "sha256": "2623a2953f6ff3d2c1e61740c6cdb7168133479b267dfef114a4a3cc5bdd788f"
+    }
+  ],
+  "model_archive": {
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16.tar.bz2",
+    "sha256": "6ba68a01ff3c5445aaf2d61e9b97b026f1149dcc9049d11af3f44f55176341d8",
+    "directory": "sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16"
+  },
+  "models": [
+    {
+      "name": "encoder.int8.onnx",
+      "sha256": "e0db705e94ec35d803b1df4f40cda23d064e1142977c80ab288430b109777a9d"
+    },
+    {
+      "name": "decoder.onnx",
+      "sha256": "89b3088a9e20e1ef7f2e85ce1a3478afe6a9c4ac57369cabcc4beb8e95328ea0"
+    },
+    {
+      "name": "joiner.int8.onnx",
+      "sha256": "b55784b071ab7512eab4c7c44e4f5478284ef33c83562cc6a249b972515a31e5"
+    },
+    {
+      "name": "tokens.txt",
+      "sha256": "93bbbc0bae6b78c0bbb743d4aa9fded3bb5ff3aac5f0200e3a769a5a05e0fdf6"
+    }
+  ],
+  "host_test_runtime": {
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.14/sherpa-onnx-v1.12.14-linux-x64-jni.tar.bz2",
+    "sha256": "7da2f92a6f34555d6e4d65dd9ca493cbcdfd679d90bb6f786486f71ba1469827"
+  },
+  "test_wavs": [
+    {
+      "name": "0.wav",
+      "sha256": "f3ac4f6e5b818ec89bdd884f60637daa32ef0ed19a11981b7e02e3e7799dfd79"
+    },
+    {
+      "name": "1.wav",
+      "sha256": "d6e768803b3bc3afcb08326677f3bb872c9beeed29af40d3579bcc14e74484f8"
+    }
+  ]
+}

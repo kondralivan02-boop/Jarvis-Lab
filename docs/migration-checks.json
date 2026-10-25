@@ -1,0 +1,582 @@
+{
+  "core": [
+    {
+      "script": "test_cognitive_goal_core_jvm",
+      "exit": 0,
+      "tail": [
+        "COGNITIVE CORE MUTABLE INPUTS CONTRACT: PASS; checks=7; android=NOT_RUN; dispatches=0",
+        "COGNITIVE CORE PLAN IMMUTABILITY CONTRACT: PASS; checks=8; android=NOT_RUN; dispatches=0",
+        "COGNITIVE CORE KEY SET BOUNDS CONTRACT: PASS; checks=7; android=NOT_RUN; dispatches=0"
+      ]
+    },
+    {
+      "script": "test_cognitive_task_continuity_jvm",
+      "exit": 0,
+      "tail": [
+        "TASK CONTINUITY STATUS/EVIDENCE: PASS; checks=14; android=NOT_RUN",
+        "TASK CONTINUITY ORPHAN EVIDENCE: PASS; checks=10; android=NOT_RUN",
+        "TASK CONTINUITY UNKNOWN ROUTE: PASS; checks=13; android=NOT_RUN"
+      ]
+    },
+    {
+      "script": "test_cognitive_attention_gate_jvm",
+      "exit": 0,
+      "tail": [
+        "CognitiveAttentionGateTest: 32 PASS, 0 FAIL (pure Kotlin; no Android execution)"
+      ]
+    },
+    {
+      "script": "test_cognitive_evidence_review_jvm",
+      "exit": 0,
+      "tail": [
+        "tests/kotlin/CognitiveEvidenceReviewTest.kt:52:31: warning: no cast needed",
+        "            check((a.proposal as Core.Proposal.Plan).steps.single().capabilityId == capability.id)",
+        "                              ^"
+      ]
+    }
+  ],
+  "safety": [
+    {
+      "script": "test_cell_lab_integration",
+      "exit": 0,
+      "tail": [
+        "tests/kotlin/CellBridgeBoundaryTest.kt:179:28: warning: no cast needed",
+        "            check(!(bridge as Any is MemoryConfirmation))",
+        "                           ^"
+      ]
+    },
+    {
+      "script": "test_android_operation_authority_host",
+      "exit": 0,
+      "tail": [
+        "PASS: non-window revocation blocks unconfirmed compound operation",
+        "PASS: window event still revokes confirmed operation before native use",
+        "ANDROID AUTHORITY HOST STUB: 21 PASS; Android runtime NOT RUN"
+      ]
+    },
+    {
+      "script": "test_confirmation_ticket_gate",
+      "exit": 0,
+      "tail": [
+        "ConfirmationTicketGate: 35/35 PASS"
+      ]
+    },
+    {
+      "script": "test_voice_wake_phrase",
+      "exit": 0,
+      "tail": [
+        "CUSTOM WAKE JVM: PASS; assertions=23",
+        "VOICE WAKE JVM: PASS; valid=14; invalid=19; window=8",
+        "VOICE STOP JVM: PASS; valid=11; invalid=10"
+      ]
+    },
+    {
+      "script": "test_task_flow_coordinator_concurrent_jvm",
+      "exit": 0,
+      "tail": [
+        "TASK FLOW CONCURRENT CANCELLATION JVM: PASS; assertions=245; Android=NOT_RUN"
+      ]
+    },
+    {
+      "script": "test_task_flow_epoch_split_jvm",
+      "exit": 0,
+      "tail": [
+        "TASK FLOW EPOCH SPLIT RACE JVM: PASS; assertions=640; Android=NOT_RUN"
+      ]
+    }
+  ],
+  "observation": [
+    {
+      "script": "test_localbrain_shadow_real_task_meaning_jvm",
+      "exit": 0,
+      "tail": [
+        "LOCALBRAIN SHADOW REAL TASK MEANING ISOLATION JVM: 26/26 PASS; Android=NOT_RUN"
+      ]
+    },
+    {
+      "script": "test_task_context_stop_publish_jvm",
+      "exit": 0,
+      "tail": [
+        "TASK CONTEXT STOP/PUBLISH JVM: PASS; assertions=264; Android=NOT_RUN"
+      ]
+    },
+    {
+      "script": "test_cognitive_android_torch_jvm",
+      "exit": 0,
+      "tail": [
+        "tests/fixtures/cognitive-native/io/jarvis/mobile/agent/AuthorityStub.kt:11:22: warning: parameter 'context' is never used",
+        "    fun requireOwner(context: Context): String {",
+        "                     ^"
+      ]
+    }
+  ],
+  "python-host": [
+    {
+      "script": "test_camera_app_names",
+      "exit": 0,
+      "tail": [
+        "CAMERA APP NAME MATCHER JVM: 18/18 PASS (actual extracted matcher; no Android launch)"
+      ]
+    },
+    {
+      "script": "test_lab_outside_action_overlay",
+      "exit": 0,
+      "tail": [
+        "LAB OUTSIDE ACTION INDICATOR POLICY: 13/13 PASS",
+        "LAB OUTSIDE ACTIVITY OVERLAY CONTRACTS: 18/18 PASS"
+      ]
+    },
+    {
+      "script": "test_lab_privacy_accessibility",
+      "exit": 0,
+      "tail": [
+        "LAB MICROPHONE PRIVACY: 10/10 PASS",
+        "ACCESSIBILITY CONNECTION POLICY: 6/6 PASS",
+        "LAB PRIVACY AND ACCESSIBILITY SOURCE CONTRACTS: 20/20 PASS"
+      ]
+    },
+    {
+      "script": "test_refresh_lifecycle",
+      "exit": 0,
+      "tail": [
+        "/tmp/jarvis-refresh-m_2hiip_/RefreshTest.kt:338:13: warning: unreachable code",
+        "            error(\"Expected terminal request error\")",
+        "            ^"
+      ]
+    },
+    {
+      "script": "test_voice_cancellation",
+      "exit": 0,
+      "tail": [
+        "VOICE CANCELLATION JVM: PASS; stop=9; normal=5; cancellation scenarios=5",
+        "VOICE CANCELLATION CONTRACT: PASS (static integration checks)"
+      ]
+    }
+  ],
+  "model-hearing": [
+    {
+      "command": [
+        "bash",
+        "lab-research/local-brain/test-kotlin.sh"
+      ],
+      "exit": 0,
+      "tail": [
+        "PASS clean-no-veto открой настройки constraints=[]",
+        "clean открой настройки -> COMMAND/CANDIDATE_ONLY/OPEN_SETTINGS",
+        "VETO_UNICODE_STRICT pass=88 fail=0"
+      ]
+    },
+    {
+      "command": [
+        "bash",
+        "lab-research/local-brain/test-boundary.sh"
+      ],
+      "exit": 1,
+      "tail": [
+        "\tat LocalBrainBoundaryTestKt.main$expect(LocalBrainBoundaryTest.kt:8)",
+        "\tat LocalBrainBoundaryTestKt.main(LocalBrainBoundaryTest.kt:153)",
+        "\tat LocalBrainBoundaryTestKt.main(LocalBrainBoundaryTest.kt)"
+      ]
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "lab-research/local-brain",
+        "-p",
+        "test_v2.py"
+      ],
+      "exit": 0,
+      "tail": [
+        "Ran 7 tests in 0.074s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "lab-research/speech-engine/tests"
+      ],
+      "exit": 0,
+      "tail": [
+        "Ran 15 tests in 0.012s",
+        "",
+        "OK"
+      ]
+    }
+  ],
+  "static_final": [
+    {
+      "command": "python scripts/validate_action_contract.py",
+      "exit": 0,
+      "tail": [
+        "Action contract OK: 43 Action classes, 43 planner types, 43 schema types"
+      ]
+    },
+    {
+      "command": "python scripts/validate_agent_navigation.py",
+      "exit": 1,
+      "tail": [
+        "AGENT NAVIGATION CONTRACT: FAIL",
+        " - App launch verification gate must run before parsing/executing the next action",
+        " - Notification opens must be verified before a follow-up Android action"
+      ]
+    },
+    {
+      "command": "python scripts/validate_agent_step_budget.py",
+      "exit": 0,
+      "tail": [
+        "AGENT STEP BUDGET CONTRACT: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_agent_truthfulness.py",
+      "exit": 0,
+      "tail": [
+        "AGENT TRUTHFULNESS CONTRACT: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_attachment_contract.py",
+      "exit": 0,
+      "tail": [
+        "Attachment contract OK"
+      ]
+    },
+    {
+      "command": "python scripts/validate_build_doctor.py",
+      "exit": 0,
+      "tail": [
+        "BUILD INPUTS: PASS; Gradle/SDK/native models require separate execution"
+      ]
+    },
+    {
+      "command": "python scripts/validate_camera_flow.py",
+      "exit": 0,
+      "tail": [
+        "CAMERA FLOW CONTRACT: PASS (static source checks)",
+        "CAMERA SAFETY JVM: SKIPPED (kotlinc unavailable; Android Gradle build still required)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_capture_privacy_boundary.py",
+      "exit": 0,
+      "tail": [
+        "CAPTURE PRIVACY BOUNDARY: PASS (static; Android runtime NOT RUN)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_confirmation_lifecycle.py",
+      "exit": 0,
+      "tail": [
+        "CONFIRMATION LIFECYCLE CONTRACT: PASS (static source check)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_conversation_update.py",
+      "exit": 0,
+      "tail": [
+        "CONVERSATION UPDATE CONTRACT: PASS (static wiring only)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_device_lock_guard.py",
+      "exit": 0,
+      "tail": [
+        "PASS | screen observation redacts sensitive context",
+        "PASS | vision request denied for sensitive context",
+        "Device lock preflight static PASS; Android build/device tests still required"
+      ]
+    },
+    {
+      "command": "python scripts/validate_hearing_integration.py",
+      "exit": 0,
+      "tail": [
+        "HEARING INTEGRATION: PASS (static wiring/privacy only)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_intent_layer.py",
+      "exit": 0,
+      "tail": [
+        "INTENT LAYER CONTRACT: PASS (source only)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_lab_integration.py",
+      "exit": 0,
+      "tail": [
+        "LAB CROSS-PR INTEGRATION CONTRACT: PASS (static source checks only)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_lab_local_authority.py",
+      "exit": 0,
+      "tail": [
+        "LAB LOCAL AUTHORITY STATIC WIRING: PASS; Android runtime NOT RUN"
+      ]
+    },
+    {
+      "command": "python scripts/validate_lab_variant.py",
+      "exit": 0,
+      "tail": [
+        "STANDALONE LAB PACKAGING: PASS (static only; APK not built)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_local_fast_path.py",
+      "exit": 0,
+      "tail": [
+        "LOCAL FAST PATH CONTRACT: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_master_foundation_wiring.py",
+      "exit": 1,
+      "tail": [
+        "PASS | direct global screenshot checks sensitivity",
+        "PASS | window events do not cancel ordinary commands",
+        "PASS | node budget checked before child IPC and propagated"
+      ]
+    },
+    {
+      "command": "python scripts/validate_notification_contract.py",
+      "exit": 0,
+      "tail": [
+        "NOTIFICATION CONTRACT: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_openai_contract.py",
+      "exit": 0,
+      "tail": [
+        "OpenAI contract OK"
+      ]
+    },
+    {
+      "command": "python scripts/validate_operation_authority.py",
+      "exit": 0,
+      "tail": [
+        "OPERATION AUTHORITY SOURCE WIRING: PASS (not Android runtime)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_rate_limit_policy.py",
+      "exit": 0,
+      "tail": [
+        "RATE LIMIT POLICY CONTRACT: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_refresh_lifecycle.py",
+      "exit": 0,
+      "tail": [
+        "REFRESH LIFECYCLE CONTRACT: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_runtime_diagnostics.py",
+      "exit": 0,
+      "tail": [
+        "RUNTIME DIAGNOSTICS CONTRACT: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_runtime_performance.py",
+      "exit": 0,
+      "tail": [
+        "RUNTIME PERFORMANCE CONTRACT: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_security_contract.py",
+      "exit": 0,
+      "tail": [
+        "Security contract OK"
+      ]
+    },
+    {
+      "command": "python scripts/validate_sensitive_ui_guard.py",
+      "exit": 0,
+      "tail": [
+        "PASS | blocks direct gesture at dispatch",
+        "PASS | blocks text and node-click operations",
+        "Sensitive UI source wiring: PASS (static only; not Android build/device evidence)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_shared_agent_runtime.py",
+      "exit": 0,
+      "tail": [
+        "SHARED AGENT RUNTIME WIRING: PASS (static source checks)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_ui_contract.py",
+      "exit": 1,
+      "tail": [
+        "Chat dictation must not start a second recognizer while Voice mode is running",
+        "Voice start must time out its pending UI state if Android never starts the service"
+      ]
+    },
+    {
+      "command": "python scripts/validate_user_wake_name.py",
+      "exit": 0,
+      "tail": [
+        "PASS | no voice name authority",
+        "PASS | one-shot and typed cancellation use selected name",
+        "CUSTOM WAKE WIRING: PASS (static only; Android build is separate)"
+      ]
+    },
+    {
+      "command": "python scripts/validate_voice_lifecycle.py",
+      "exit": 0,
+      "tail": [
+        "VOICE LIFECYCLE CONTRACT: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_voice_local_only.py",
+      "exit": 0,
+      "tail": [
+        "VOICE LOCAL-ONLY WIRING: PASS"
+      ]
+    },
+    {
+      "command": "python scripts/validate_voice_startup.py",
+      "exit": 1,
+      "tail": [
+        "    assert \"ownerGate.canExecuteAndroidActions(current)\" in main",
+        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError"
+      ]
+    }
+  ],
+  "boundary_retry": {
+    "command": "PATH=<Kotlin> bash lab-research/local-brain/test-boundary.sh",
+    "exit": 0,
+    "result": "82/82 PASS; added stale epoch rejection"
+  },
+  "integration": {
+    "command": "JARVIS_TEST_JSON_JAR=<verified jar> bash scripts/test_cognitive_runtime_integration.sh",
+    "exit": 0,
+    "result": "65 checks PASS"
+  },
+  "stage_c": {
+    "command": "bash scripts/test_stage_c_real_shadow_continuity_jvm.sh",
+    "exit": 0,
+    "result": "16 JVM main PASS pinned/current"
+  },
+  "gradle": {
+    "command": "timeout 45 ./gradlew --no-daemon --offline :app:assembleDebug",
+    "exit": 1,
+    "failure": "java.net.UnknownHostException: services.gradle.org; SDK also absent"
+  },
+  "log_sha256": {
+    "migration-final-validate_security_contract.log": "e32831d2378395e8eb34659d2df94f7f1e0ca5538f3818322c13a3394e4291e9",
+    "migration-check-validate_confirmation_lifecycle.log": "0e6d420fc18de58f293cab4d2a99b1e7a9f03193925732e2ae54c7a496634708",
+    "migration-test_lab_privacy_accessibility-retry.log": "92e71d0a0cd666bd6d4cfd4563bb1b3d8b11f1686043174572413a4ec2b42768",
+    "migration-test_refresh_lifecycle-retry.log": "7a1b1df0a925e11f52c6295902ab6e9801be1601f0678e23201f2ea15b6ae6a2",
+    "migration-final-validate_master_foundation_wiring.log": "d3bfa8bc9abe580a43b75da193c56a513e0d965b0b39bb991772e0e03fdc5076",
+    "migration-final-validate_refresh_lifecycle.log": "6a9447b8105a75b7f4d75c861092fb72c30c333999353793974e92e75f1ce7c0",
+    "migration-final-validate_agent_step_budget.log": "63cca39cced5474308b15de190f97210c1e221fa433760584364aa244633c3ad",
+    "migration-final-validate_operation_authority.log": "c50de301e5f19064e728a1cdca2ebdd1f2792a627be3f66bd52a67af1819752c",
+    "migration-check-validate_action_contract.log": "9920a15ea412424c2064c9904de971633739fea8cd8c35437e86a878c055c1a1",
+    "migration-gradle.log": "d86ab9e869b82732cf441be7d4b6b9ad8460ec698836dea5724e0bce99c7c5a6",
+    "migration-check-validate_user_wake_name.log": "df1f720ab22f9307008f396f61ae45740b97bd5eb75d3af66ba74eacaab3deb8",
+    "migration-test_camera_app_names-retry.log": "fbc91aca1164790602b482a29bccf0f8975546c58548bc1154b4d2d37b4090d1",
+    "migration-check-validate_lab_integration.log": "70e3b634d62c504fcaec073d43a2bcd41cfb383399daf775a593181b4439f270",
+    "migration-test_cognitive_android_torch_jvm.log": "f850f77a1dae95679142b2aeece30614de0179df9a506849c2e2a4ee096743f8",
+    "migration-check-validate_notification_contract.log": "06e9525816be5c179f2238b185e61396ab89da6cf23725fc89b44ab913237392",
+    "migration-model-hearing-2.log": "3e5917dfc1786bd7a112da89dae00c8042e7da2032f142c53166e98151766c7c",
+    "migration-test_cognitive_attention_gate_jvm.log": "b9b3525175ba480cd6926a17a250c6d25f653c7f70c7300813ae4ff9bc72a64f",
+    "migration-check-validate_local_fast_path.log": "505b3486720872d25b6ee861f71d8ab9de5b22a78515fec1c4042ced4f81ad99",
+    "migration-test_cognitive_evidence_review_jvm.log": "e50ca311c2e61ebc7bf73be36bff15d70e6d38cb46ac0b4c98232621439fc35b",
+    "migration-test_localbrain_shadow_real_task_meaning_jvm.log": "3731ad30f8b2eea99ea6e7697338c0cb849878c4b18eac7899cf9f222d6c0573",
+    "migration-final-validate_voice_startup.log": "ed375f2eef80f8cd0716aa068ac40c96f16afda70b17e9315caf13f7b37b5e84",
+    "migration-test_cognitive_task_continuity_jvm.log": "08f3791decfbdf6d2c1b99d0b4b17ac0698242eb642956a03d02b11efede4826",
+    "migration-check-validate_attachment_contract.log": "4cefdce07972a7f193be06ae5cca3f10ca584f22a6f0d6c8228fa7ff1e13016c",
+    "migration-check-validate_voice_lifecycle.log": "a024941cc99eddc150d97d024daf35d57ae5d43fc95c397a95d72fce3d2119d5",
+    "migration-test_task_flow_coordinator_concurrent_jvm.log": "04f471eb6d5f67502227d1694d30adb70c31071de09c7f1ed74b0da6a7090d4e",
+    "migration-model-hearing-3.log": "4cf7f1d1a01e0a87de085e4e4242cda3c66c0ff89e95a7b50cce948ed3d375cf",
+    "migration-check-validate_build_doctor.log": "c0c0ee13201a97d0755d33e590ff7aeefddd27d27f915ac40466a95f247b9716",
+    "migration-final-validate_runtime_diagnostics.log": "e99f1ceda44316e1b7b230edfc74ad67359e5314413bfefb973855119c477e97",
+    "migration-final-validate_conversation_update.log": "f0d524fd50ccb5adf7f8afafd6708635af9697c760eb976ace3e5e32cddbfbb7",
+    "migration-final-validate_lab_variant.log": "e6b36f400542e0cff6aa7686df9eb9270ded9d425b78f21939e5d2c2e5281a5d",
+    "migration-final-validate_confirmation_lifecycle.log": "0e6d420fc18de58f293cab4d2a99b1e7a9f03193925732e2ae54c7a496634708",
+    "migration-check-validate_lab_variant.log": "e6b36f400542e0cff6aa7686df9eb9270ded9d425b78f21939e5d2c2e5281a5d",
+    "migration-final-validate_local_fast_path.log": "505b3486720872d25b6ee861f71d8ab9de5b22a78515fec1c4042ced4f81ad99",
+    "migration-model-hearing-0.log": "e23c8c6076681fbdf137ca15a202137cdf31b1f7d0823d2d681dbabe03c16b17",
+    "migration-final-validate_lab_integration.log": "683909bbcd1c17c431936deacabfcbc08daaef875abc90f3a82c82cb72446984",
+    "migration-test_voice_cancellation-retry.log": "8bbaa6a238bb86c5d8fa83a65e7d024fd1a665dafbd3addd2ea9c1e9dafb0c3c",
+    "migration-final-validate_openai_contract.log": "1e1728d22636298488176f9d0571b9f444ab5f0e383b76b23d8331729505aa43",
+    "migration-final-validate_device_lock_guard.log": "497d2ad6eab86d83dd879acf5d1f3b8e1667e13f04dbd636e2bdc548ce3d8d9c",
+    "migration-final-validate_agent_truthfulness.log": "d01f56a72f8cd5212c6c76b1bb6f01def64788c191725a2f85e0fb8bd0ab8303",
+    "migration-final-validate_build_doctor.log": "c0c0ee13201a97d0755d33e590ff7aeefddd27d27f915ac40466a95f247b9716",
+    "migration-check-validate_voice_startup.log": "ed375f2eef80f8cd0716aa068ac40c96f16afda70b17e9315caf13f7b37b5e84",
+    "migration-final-validate_attachment_contract.log": "4cefdce07972a7f193be06ae5cca3f10ca584f22a6f0d6c8228fa7ff1e13016c",
+    "migration-final-validate_runtime_performance.log": "77c86c05c6083381eb3016ef9453306d0f487eb05cb7c48fa7ab3188e06093b1",
+    "migration-test_confirmation_ticket_gate.log": "6bdbbed0a850166a833960afb5949078b7328535ca29dc6043bd8460ae4d3238",
+    "migration-test_task_context_stop_publish_jvm.log": "145992fe878fe05cea00ba71c6426b8825c7ae52b6b85445a320808ddd8c981e",
+    "migration-final-validate_action_contract.log": "9920a15ea412424c2064c9904de971633739fea8cd8c35437e86a878c055c1a1",
+    "migration-check-test_refresh_lifecycle.log": "aa72de7c4780155c1c87c27d9498237b51869f7d5312cb18e6d1bb549af091df",
+    "migration-check-validate_lab_local_authority.log": "5bb7f37c9f1ee27b78567d376bcdf78d819084815235072a42106b8145c3b5bc",
+    "migration-runtime.log": "2feff4455d8df8f91170c71582d329b7791639aab8326fe699769a4c20903115",
+    "migration-check-validate_sensitive_ui_guard.log": "f1dfcc3bcbccf242a28970c9808a96f6d75a57c9ac2acc0997f90677652c8df5",
+    "migration-test_lab_outside_action_overlay-retry.log": "294c286aa6b58e9c2b7ea62e19698060e0c6acc82637df21735aca79f1562a4d",
+    "migration-final-validate_capture_privacy_boundary.log": "aab8e7b6519b9858b4d253dd6c8baa80e17ce025da31d3edc97982624f9f80ce",
+    "migration-check-validate_hearing_integration.log": "7ceb3504e3153d9bf3ce94b3b1dee79b6b260b6e018f2ab49ad55e88b4c4170b",
+    "migration-check-validate_camera_flow.log": "6936a2ce08191e107cf9fc4903e8e3864ddf44751e13e14d2ef5542bb767cf57",
+    "migration-final-validate_hearing_integration.log": "7ceb3504e3153d9bf3ce94b3b1dee79b6b260b6e018f2ab49ad55e88b4c4170b",
+    "migration-check-validate_agent_step_budget.log": "63cca39cced5474308b15de190f97210c1e221fa433760584364aa244633c3ad",
+    "migration-check-validate_shared_agent_runtime.log": "bab521babf8249051c6c6b6469c20d01515e3cce6ff2e4c700004415421321db",
+    "migration-final-validate_user_wake_name.log": "df1f720ab22f9307008f396f61ae45740b97bd5eb75d3af66ba74eacaab3deb8",
+    "migration-check-test_camera_app_names.log": "e90b0f6c21d8819676e3f424d2f987c1a0930e7bbc345f911bb0e35b43ca4b29",
+    "migration-test_cell_lab_integration.log": "b309dd58cfcc76ef9fa2043b5d625e123c996e4ea9fb29a5425b8cac8f3ea661",
+    "migration-final-validate_voice_local_only.log": "a3e2e90c63e58cc3bc20cc67ca9899f374f19ddd1fd5c17952c05055c6355be5",
+    "migration-test_task_flow_epoch_split_jvm.log": "49fcf87cc3e67441496d1dbef62602acc0f5afc2ca36463f7e967bf06f954b71",
+    "migration-final-validate_lab_local_authority.log": "5bb7f37c9f1ee27b78567d376bcdf78d819084815235072a42106b8145c3b5bc",
+    "migration-check-test_lab_outside_action_overlay.log": "a3713b06a6cd374b856d8f36dd0b97fab09e84bcd9afd0c729a1c68d389720cb",
+    "migration-model-hearing-1.log": "a2e629548c413ceb43e1f53b611d9a45e378bf06d7be6166b979367a379b10cc",
+    "migration-check-validate_conversation_update.log": "f0d524fd50ccb5adf7f8afafd6708635af9697c760eb976ace3e5e32cddbfbb7",
+    "migration-check-validate_refresh_lifecycle.log": "6a9447b8105a75b7f4d75c861092fb72c30c333999353793974e92e75f1ce7c0",
+    "migration-final-validate_ui_contract.log": "24bbb821d3394736b73bab626b6b2254d763fa3fb959d6ec700546e33b05284b",
+    "migration-final-validate_agent_navigation.log": "d9b289f4ea6b9d5d4d5eb18686b4afdec3c996e96d85c3ad6dd9be1da3f108b6",
+    "migration-check-validate_rate_limit_policy.log": "0a59b84a49ee24823a4927807b8d2e32837be184caa3d9baebcde79fc90171ee",
+    "migration-final-validate_sensitive_ui_guard.log": "f1dfcc3bcbccf242a28970c9808a96f6d75a57c9ac2acc0997f90677652c8df5",
+    "migration-final-validate_rate_limit_policy.log": "0a59b84a49ee24823a4927807b8d2e32837be184caa3d9baebcde79fc90171ee",
+    "migration-stage-c.log": "44739c274f60e273f6b8ddcf8bd2fe807f7f5efd0653ece8d360e313145591c3",
+    "migration-test_cognitive_goal_core_jvm.log": "1b263f611af34ff2aba7a24728556b23a4c8dade3fd612ca2ac87b42bbc45411",
+    "migration-check-validate_runtime_diagnostics.log": "e99f1ceda44316e1b7b230edfc74ad67359e5314413bfefb973855119c477e97",
+    "migration-check-validate_runtime_performance.log": "77c86c05c6083381eb3016ef9453306d0f487eb05cb7c48fa7ab3188e06093b1",
+    "migration-test_android_operation_authority_host.log": "4776887211345e837971c349720b018f6bb2fd75bb18513df4146442d92de464",
+    "migration-final-validate_shared_agent_runtime.log": "bab521babf8249051c6c6b6469c20d01515e3cce6ff2e4c700004415421321db",
+    "migration-check-validate_openai_contract.log": "1e1728d22636298488176f9d0571b9f444ab5f0e383b76b23d8331729505aa43",
+    "migration-check-test_voice_cancellation.log": "4a68675edc1706d4af14524458a4bab0abfaf995005841c79a57f56d7909ee54",
+    "migration-check-validate_voice_local_only.log": "a3e2e90c63e58cc3bc20cc67ca9899f374f19ddd1fd5c17952c05055c6355be5",
+    "migration-final-validate_voice_lifecycle.log": "a024941cc99eddc150d97d024daf35d57ae5d43fc95c397a95d72fce3d2119d5",
+    "migration-final-validate_camera_flow.log": "6936a2ce08191e107cf9fc4903e8e3864ddf44751e13e14d2ef5542bb767cf57",
+    "migration-localbrain-boundary-fixed.log": "486a22ddc7bbdd305ec5eaed82fa86450edba389667cda5fd17368b7c0ee0f44",
+    "migration-test_voice_wake_phrase.log": "62ca4f11f904ec5e28d9750ffcd8199a97449e90d6ae2f6fe56faea02e599ec7",
+    "migration-final-validate_intent_layer.log": "d26818c90bd51b1d3dcf0ac6de6d1ab897420f463f532c526c6acf8b295324de",
+    "migration-check-validate_agent_truthfulness.log": "d01f56a72f8cd5212c6c76b1bb6f01def64788c191725a2f85e0fb8bd0ab8303",
+    "migration-check-validate_capture_privacy_boundary.log": "aab8e7b6519b9858b4d253dd6c8baa80e17ce025da31d3edc97982624f9f80ce",
+    "migration-check-validate_ui_contract.log": "24bbb821d3394736b73bab626b6b2254d763fa3fb959d6ec700546e33b05284b",
+    "migration-final-validate_notification_contract.log": "06e9525816be5c179f2238b185e61396ab89da6cf23725fc89b44ab913237392",
+    "migration-check-validate_security_contract.log": "e32831d2378395e8eb34659d2df94f7f1e0ca5538f3818322c13a3394e4291e9",
+    "migration-check-validate_intent_layer.log": "d26818c90bd51b1d3dcf0ac6de6d1ab897420f463f532c526c6acf8b295324de",
+    "migration-check-validate_agent_navigation.log": "d9b289f4ea6b9d5d4d5eb18686b4afdec3c996e96d85c3ad6dd9be1da3f108b6",
+    "migration-check-test_lab_privacy_accessibility.log": "37a2ad1bc622190ce17dceab71a08754b7503ad213804cfe57ec20771138da9e",
+    "migration-check-validate_device_lock_guard.log": "497d2ad6eab86d83dd879acf5d1f3b8e1667e13f04dbd636e2bdc548ce3d8d9c",
+    "migration-check-validate_master_foundation_wiring.log": "d3bfa8bc9abe580a43b75da193c56a513e0d965b0b39bb991772e0e03fdc5076",
+    "migration-check-validate_operation_authority.log": "c50de301e5f19064e728a1cdca2ebdd1f2792a627be3f66bd52a67af1819752c"
+  }
+}

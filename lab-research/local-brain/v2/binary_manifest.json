@@ -1,0 +1,6 @@
+{
+  "format": "JLB2 big-endian v1; fixed dimensions, tensor count/scale/int8",
+  "bytes": 79099,
+  "sha256": "ff7cd0f3b4db55fdc55593988f3240d06e6696ae91a20563dfe755b07ca1518c",
+  "source_json_sha256": "11bd1c765d719cb6658f7cb9d7d5d2e34af21471ce5890faf21c3634a4044d3e"
+}

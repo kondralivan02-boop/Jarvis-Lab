@@ -1,0 +1,9 @@
+{
+  "platform": "Linux host CPU, NOT Samsung A52",
+  "samples": 200,
+  "p50_ms": 0.074752,
+  "p95_ms": 0.18283829999999993,
+  "cpu_seconds": 0.030457370999999997,
+  "peak_process_rss_kib": 27860,
+  "weights_bytes": 13970
+}

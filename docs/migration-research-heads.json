@@ -1,0 +1,317 @@
+[
+  {
+    "branch": "experiment/lab-cg05-evidence-matrix-20261024",
+    "head": "0118a1340062a38d8a2b3aa5f5721f465576c269",
+    "ahead": 12,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-23T22:06:35Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-cg05-gate-lifetime-contract-20261024",
+    "head": "91df2ebb89da5b311db0bff08fc9010ef8d0aef6",
+    "ahead": 14,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T00:04:30Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-cg05-local-generation-boundary-20261024",
+    "head": "659c1ae7a2a399992a5ddef53a8a399bba04aa94",
+    "ahead": 17,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T02:08:48Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-cg05-planner-optout-publication-20261024",
+    "head": "6923afe68d86ad18a41f427fe88e8f3db3ae9757",
+    "ahead": 15,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T01:08:30Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-cg05-planner-presentation-generation-20261024",
+    "head": "382b0006f5761f9728e1c570e7a17b3a1de192a6",
+    "ahead": 18,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T02:58:58Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-cg05-task-isolation-contract-20261024",
+    "head": "2bfe06cf4fb5d1656d5ea9fd76c98343b190df16",
+    "ahead": 13,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-23T23:04:11Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-continuity-monotonic-ledger-boundary-20261025",
+    "head": "c5727f36d6660e8310f6a33ad2230aeb70605980",
+    "ahead": 52,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-25T05:00:20Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-continuity-orphan-typed-evidence-20261025",
+    "head": "2abd25b53246a6fac97eecc26ec56a975fcbca4f",
+    "ahead": 54,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-25T07:03:35Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-continuity-receipt-summary-boundary-20261025",
+    "head": "8d340902bac741641480fad3ef1f34aef35b9375",
+    "ahead": 51,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-25T04:05:32Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-continuity-status-evidence-consistency-20261025",
+    "head": "b0490837a371cda81713f52fe8b644ea0d9b4b3f",
+    "ahead": 53,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-25T06:04:14Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-continuity-unresolved-route-boundary-20261025",
+    "head": "57e893c0a783f01118105f2340b5e27fe340b298",
+    "ahead": 57,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-25T08:08:20Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-core-key-set-bounds-20261025",
+    "head": "934c751b6d47f7540a3eb7880839b2c578a7390e",
+    "ahead": 50,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-25T03:01:00Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-core-model-contract-runner-20261025",
+    "head": "f4c5e06a985cdc611af154c2c5a9ab3c17e642e1",
+    "ahead": 45,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T21:59:46Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-core-mutable-capability-snapshot-20261025",
+    "head": "43488bcd4a51e5bb96ebbd046615be769ad13b44",
+    "ahead": 47,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-25T00:09:56Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-core-mutable-goal-world-snapshot-20261025",
+    "head": "91eb95bb87540c9d691a4ecf77a37696ce51a643",
+    "ahead": 48,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-25T01:02:18Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-core-plan-immutable-output-20261025",
+    "head": "1a12bceb7ccde10e4664764ae841ce24be139e56",
+    "ahead": 49,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-25T02:09:51Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-core-provenance-freshness-contract-20261025",
+    "head": "ba756096810a4e9b1437870e37bab05066730470",
+    "ahead": 46,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T23:05:19Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-core-state-transition-model-contract-20261024",
+    "head": "263f19dc054ea04959081641b738b7b6f9196c25",
+    "ahead": 44,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T21:02:10Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-admission-predicate-reentrancy-20261024",
+    "head": "6b95be9147d5e3d290347f7a7fb7f976a27e5135",
+    "ahead": 35,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T13:58:22Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-callback-postpredicate-20261024",
+    "head": "24eaefb4155f5445ee67db37d0f6ab434b7913c0",
+    "ahead": 32,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T12:02:24Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-install-ordering-20261024",
+    "head": "0598af2d4396744a006af513d908887923c0494e",
+    "ahead": 29,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T08:59:19Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-observe-install-admission-20261024",
+    "head": "5b8317e688029a65fae537fb37c75123d29818d9",
+    "ahead": 30,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T10:04:32Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-observer-stop-epoch-20261024",
+    "head": "9dd3c8e405b2fd6f30fad713e11616e0ed571d1c",
+    "ahead": 23,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T05:02:08Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-precheck-cas-20261024",
+    "head": "c723937d8b64ea462272f7bf610fabd67ea912fa",
+    "ahead": 27,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T07:03:22Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-real-task-meaning-isolation-20261024",
+    "head": "6735b0535a4f7abc1546dd294db648dfcd57c582",
+    "ahead": 37,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T16:04:29Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-reentrant-sink-contract-20261024",
+    "head": "bbc8e4774a705f6d9ccb4d487e50f74202b88385",
+    "ahead": 34,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T13:01:43Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-stale-epoch-isolation-20261024",
+    "head": "48960391e0d1b0271e88c72312a71667921edde9",
+    "ahead": 26,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T06:02:24Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-throwing-sink-isolation-20261024",
+    "head": "c7aaf2c6b7c79235dff7f5f94ee909f425bfbf25",
+    "ahead": 36,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T15:08:55Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-uninstall-callback-lifetime-20261024",
+    "head": "a9b0d8830f4589012dbce70ded6159a4ebb17c2b",
+    "ahead": 28,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T08:03:36Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-shadow-uninstall-race-contract-20261024",
+    "head": "06268947dcd47b3fe7ee852f0218d62c00d02dee",
+    "ahead": 31,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T11:01:56Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-taskcontext-stale-stop-publish-20261024",
+    "head": "c57b7724a38a3c03e4941898c1073125c4875a61",
+    "ahead": 22,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T04:00:07Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-torch-package-context-boundary-20261024",
+    "head": "8c73a3facad52153c9eaa3d2eaa3324d249e3bb7",
+    "ahead": 40,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T18:06:49Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-torch-post-owner-stop-20261024",
+    "head": "1987b76497922f6ad5a37e854ffb94728594275f",
+    "ahead": 39,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T17:00:38Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-torch-registration-exception-cleanup-20261024",
+    "head": "a9a4e7cb5c93a1b918c1eb81c04b051421e38fa0",
+    "ahead": 43,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T20:01:16Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  },
+  {
+    "branch": "experiment/lab-torch-stop-during-camera-selection-20261024",
+    "head": "2e96316f3ca71ca2e6cdb500626d075bdd677ce9",
+    "ahead": 42,
+    "behind": 11,
+    "common_ancestor": "b4151154a3d7b531e6ca635a03dbb49729839fd8",
+    "last_commit_date": "2026-10-24T19:04:29Z",
+    "classification": "serial research chain; selected changes reviewed against integration, no branches imported"
+  }
+]

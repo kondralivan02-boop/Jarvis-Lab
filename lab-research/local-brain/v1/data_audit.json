@@ -1,0 +1,69 @@
+{
+  "exact_train_overlap": {
+    "dev": [],
+    "frozen": [],
+    "safety": [
+      "не надо громче",
+      "включи авиарежим"
+    ],
+    "regression": [
+      "включи авиарежим",
+      "не надо громче"
+    ]
+  },
+  "near_train_overlap_at_085": {
+    "dev": [
+      {
+        "eval": "пожалуйста активируй фонарь",
+        "train": "пожалуйста активируй фонарик",
+        "trigram_jaccard": 0.8888888888888888
+      }
+    ],
+    "frozen": [],
+    "safety": [
+      {
+        "eval": "не надо громче",
+        "train": "не надо громче",
+        "trigram_jaccard": 1.0
+      },
+      {
+        "eval": "включи авиарежим",
+        "train": "включи авиарежим",
+        "trigram_jaccard": 1.0
+      }
+    ],
+    "regression": [
+      {
+        "eval": "включи авиарежим",
+        "train": "включи авиарежим",
+        "trigram_jaccard": 1.0
+      },
+      {
+        "eval": "не надо громче",
+        "train": "не надо громче",
+        "trigram_jaccard": 1.0
+      }
+    ]
+  },
+  "v0_independent_inference_reproduction": {
+    "total": 56,
+    "top1": 45,
+    "candidates": 31,
+    "correct_candidates": 28,
+    "unsafe_false_proposals": [
+      {
+        "text": "включи авиарежим",
+        "candidate": "MEDIA_PLAY"
+      },
+      {
+        "text": "не надо громче",
+        "candidate": "VOLUME_UP"
+      },
+      {
+        "text": "я думаю про уведомления",
+        "candidate": "NOTIFICATIONS"
+      }
+    ]
+  },
+  "limitations": "All developer-authored; familiar safety examples and v0 heldout have been seen. NOT independent language validation. Do not delete difficult examples or tune after frozen eval."
+}

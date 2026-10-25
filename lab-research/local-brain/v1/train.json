@@ -1,0 +1,4586 @@
+[
+  {
+    "text": "включи фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста включи фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис включи фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "включи фонарик сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу включи фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "зажги фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста зажги фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис зажги фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "зажги фонарик сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу зажги фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "фонарик включи",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста фонарик включи",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис фонарик включи",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "фонарик включи сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу фонарик включи",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "вруби фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста вруби фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис вруби фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "вруби фонарик сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу вруби фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "активируй фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста активируй фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис активируй фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "активируй фонарик сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу активируй фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай фонарик включенным",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сделай фонарик включенным",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сделай фонарик включенным",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай фонарик включенным сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сделай фонарик включенным",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "включить фонарик пожалуйста",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста включить фонарик пожалуйста",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис включить фонарик пожалуйста",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "включить фонарик пожалуйста сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу включить фонарик пожалуйста",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис включи свет фонаря",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста джарвис включи свет фонаря",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис джарвис включи свет фонаря",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис включи свет фонаря сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу джарвис включи свет фонаря",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "мне нужен включенный фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста мне нужен включенный фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис мне нужен включенный фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "мне нужен включенный фонарик сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу мне нужен включенный фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "запусти фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста запусти фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис запусти фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "запусти фонарик сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу запусти фонарик",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "светодиод фонарика включи",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста светодиод фонарика включи",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис светодиод фонарика включи",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "светодиод фонарика включи сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу светодиод фонарика включи",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "подсвети мне фонариком",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста подсвети мне фонариком",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис подсвети мне фонариком",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "подсвети мне фонариком сейчас",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу подсвети мне фонариком",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "выключи фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста выключи фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис выключи фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "выключи фонарик сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу выключи фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "погаси фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста погаси фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис погаси фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "погаси фонарик сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу погаси фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "фонарик выключи",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста фонарик выключи",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис фонарик выключи",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "фонарик выключи сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу фонарик выключи",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "отключи фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста отключи фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис отключи фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "отключи фонарик сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу отключи фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "убери свет фонарика",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста убери свет фонарика",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис убери свет фонарика",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "убери свет фонарика сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу убери свет фонарика",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "потуши фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста потуши фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис потуши фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "потуши фонарик сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу потуши фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис погаси свет фонаря",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста джарвис погаси свет фонаря",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис джарвис погаси свет фонаря",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис погаси свет фонаря сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу джарвис погаси свет фонаря",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прекрати светить фонариком",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста прекрати светить фонариком",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис прекрати светить фонариком",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прекрати светить фонариком сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу прекрати светить фонариком",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай фонарик выключенным",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сделай фонарик выключенным",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сделай фонарик выключенным",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай фонарик выключенным сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сделай фонарик выключенным",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "останови фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста останови фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис останови фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "останови фонарик сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу останови фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "деактивируй фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста деактивируй фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис деактивируй фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "деактивируй фонарик сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу деактивируй фонарик",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "убери подсветку фонарика",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста убери подсветку фонарика",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис убери подсветку фонарика",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "убери подсветку фонарика сейчас",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу убери подсветку фонарика",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "на главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста на главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис на главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "на главный экран сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу на главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди домой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста перейди домой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис перейди домой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди домой сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу перейди домой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой рабочий стол сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "верни меня домой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста верни меня домой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис верни меня домой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "верни меня домой сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу верни меня домой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи главный экран сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "домашний экран открой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста домашний экран открой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис домашний экран открой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "домашний экран открой сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу домашний экран открой",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "на домашнюю страницу телефона",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста на домашнюю страницу телефона",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис на домашнюю страницу телефона",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "на домашнюю страницу телефона сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу на домашнюю страницу телефона",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "вернись на главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста вернись на главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис вернись на главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "вернись на главный экран сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу вернись на главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "переключись на рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста переключись на рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис переключись на рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "переключись на рабочий стол сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу переключись на рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "закрой это и покажи главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста закрой это и покажи главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис закрой это и покажи главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "закрой это и покажи главный экран сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу закрой это и покажи главный экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи рабочий стол сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди к домашнему экрану",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста перейди к домашнему экрану",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис перейди к домашнему экрану",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди к домашнему экрану сейчас",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу перейди к домашнему экрану",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "назад сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "вернись назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста вернись назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис вернись назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "вернись назад сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу вернись назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "шаг назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста шаг назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис шаг назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "шаг назад сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу шаг назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди на предыдущий экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста перейди на предыдущий экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис перейди на предыдущий экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди на предыдущий экран сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу перейди на предыдущий экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "верни на прошлую страницу",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста верни на прошлую страницу",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис верни на прошлую страницу",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "верни на прошлую страницу сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу верни на прошлую страницу",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "отступи на один экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста отступи на один экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис отступи на один экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "отступи на один экран сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу отступи на один экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "предыдущее окно открой",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста предыдущее окно открой",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис предыдущее окно открой",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "предыдущее окно открой сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу предыдущее окно открой",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай действие назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сделай действие назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сделай действие назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай действие назад сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сделай действие назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "на предыдущую страницу",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста на предыдущую страницу",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис на предыдущую страницу",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "на предыдущую страницу сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу на предыдущую страницу",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди обратно",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста перейди обратно",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис перейди обратно",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди обратно сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу перейди обратно",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "верни предыдущий экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста верни предыдущий экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис верни предыдущий экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "верни предыдущий экран сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу верни предыдущий экран",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "откати навигацию назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста откати навигацию назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис откати навигацию назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "откати навигацию назад сейчас",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу откати навигацию назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой недавние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой недавние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой недавние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой недавние приложения сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой недавние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи последние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи последние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи последние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи последние приложения сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи последние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "показать список последних приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста показать список последних приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис показать список последних приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "показать список последних приложений сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу показать список последних приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "список запущенных приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста список запущенных приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис список запущенных приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "список запущенных приложений сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу список запущенных приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой экран недавних",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой экран недавних",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой экран недавних",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой экран недавних сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой экран недавних",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи открытые программы",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи открытые программы",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи открытые программы",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи открытые программы сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи открытые программы",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "недавние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста недавние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис недавние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "недавние приложения сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу недавние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи историю открытых приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи историю открытых приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи историю открытых приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи историю открытых приложений сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи историю открытых приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди к последним приложениям",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста перейди к последним приложениям",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис перейди к последним приложениям",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди к последним приложениям сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу перейди к последним приложениям",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой диспетчер последних приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой диспетчер последних приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой диспетчер последних приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой диспетчер последних приложений сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой диспетчер последних приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи запущенные приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи запущенные приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи запущенные приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи запущенные приложения сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи запущенные приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "посмотри какие приложения открыты",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста посмотри какие приложения открыты",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис посмотри какие приложения открыты",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "посмотри какие приложения открыты сейчас",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу посмотри какие приложения открыты",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи уведомления сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой шторку уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой шторку уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой шторку уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой шторку уведомлений сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой шторку уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой панель уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой панель уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой панель уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой панель уведомлений сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой панель уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "разверни уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста разверни уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис разверни уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "разверни уведомления сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу разверни уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "выведи уведомления на экран",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста выведи уведомления на экран",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис выведи уведомления на экран",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "выведи уведомления на экран сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу выведи уведомления на экран",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи мои уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи мои уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи мои уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи мои уведомления сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи мои уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "хочу посмотреть уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста хочу посмотреть уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис хочу посмотреть уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "хочу посмотреть уведомления сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу хочу посмотреть уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сдвинь панель уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сдвинь панель уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сдвинь панель уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сдвинь панель уведомлений сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сдвинь панель уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "список уведомлений покажи",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста список уведомлений покажи",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис список уведомлений покажи",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "список уведомлений покажи сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу список уведомлений покажи",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "раскрой шторку телефона",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста раскрой шторку телефона",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис раскрой шторку телефона",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "раскрой шторку телефона сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу раскрой шторку телефона",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой центр уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой центр уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой центр уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой центр уведомлений сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой центр уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи свежие уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи свежие уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи свежие уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи свежие уведомления сейчас",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи свежие уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой настройки сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "зайди в настройки телефона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста зайди в настройки телефона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис зайди в настройки телефона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "зайди в настройки телефона сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу зайди в настройки телефона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи системные настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи системные настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи системные настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи системные настройки сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи системные настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой параметры устройства",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой параметры устройства",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой параметры устройства",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой параметры устройства сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой параметры устройства",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "настройки телефона открой",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста настройки телефона открой",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис настройки телефона открой",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "настройки телефона открой сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу настройки телефона открой",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "выведи меню настроек",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста выведи меню настроек",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис выведи меню настроек",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "выведи меню настроек сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу выведи меню настроек",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди в настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста перейди в настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис перейди в настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "перейди в настройки сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу перейди в настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "запусти приложение настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста запусти приложение настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис запусти приложение настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "запусти приложение настройки сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу запусти приложение настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "мне нужны системные параметры",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста мне нужны системные параметры",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис мне нужны системные параметры",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "мне нужны системные параметры сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу мне нужны системные параметры",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой общие настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой общие настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой общие настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой общие настройки сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой общие настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи параметры смартфона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста покажи параметры смартфона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис покажи параметры смартфона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "покажи параметры смартфона сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу покажи параметры смартфона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой настройки устройства",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста открой настройки устройства",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис открой настройки устройства",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "открой настройки устройства сейчас",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу открой настройки устройства",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "увеличь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста увеличь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис увеличь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "увеличь громкость сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу увеличь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай погромче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сделай погромче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сделай погромче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай погромче сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сделай погромче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "добавь звук",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста добавь звук",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис добавь звук",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "добавь звук сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу добавь звук",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прибавь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста прибавь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис прибавь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прибавь громкость сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу прибавь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "подними уровень звука",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста подними уровень звука",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис подними уровень звука",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "подними уровень звука сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу подними уровень звука",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "включи звук громче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста включи звук громче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис включи звук громче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "включи звук громче сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу включи звук громче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "повысь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста повысь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис повысь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "повысь громкость сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу повысь громкость",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "настрой звук повыше",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста настрой звук повыше",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис настрой звук повыше",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "настрой звук повыше сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу настрой звук повыше",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай музыку громче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сделай музыку громче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сделай музыку громче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай музыку громче сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сделай музыку громче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "увеличить уровень звука",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста увеличить уровень звука",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис увеличить уровень звука",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "увеличить уровень звука сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу увеличить уровень звука",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "добавь немного громкости",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста добавь немного громкости",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис добавь немного громкости",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "добавь немного громкости сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу добавь немного громкости",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай погромче на телефоне",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сделай погромче на телефоне",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сделай погромче на телефоне",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай погромче на телефоне сейчас",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сделай погромче на телефоне",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "уменьши громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста уменьши громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис уменьши громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "уменьши громкость сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу уменьши громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай потише",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сделай потише",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сделай потише",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай потише сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сделай потише",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "убавь звук",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста убавь звук",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис убавь звук",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "убавь звук сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу убавь звук",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "снизь громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста снизь громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис снизь громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "снизь громкость сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу снизь громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "понизь уровень звука",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста понизь уровень звука",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис понизь уровень звука",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "понизь уровень звука сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу понизь уровень звука",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай музыку тише",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сделай музыку тише",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сделай музыку тише",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай музыку тише сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сделай музыку тише",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "приглуши звук",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста приглуши звук",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис приглуши звук",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "приглуши звук сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу приглуши звук",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "убери немного громкости",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста убери немного громкости",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис убери немного громкости",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "убери немного громкости сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу убери немного громкости",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "тише на телефоне",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста тише на телефоне",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис тише на телефоне",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "тише на телефоне сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу тише на телефоне",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "звук потише сделай",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста звук потише сделай",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис звук потише сделай",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "звук потише сделай сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу звук потише сделай",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сократи громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сократи громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сократи громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сократи громкость сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сократи громкость",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай телефон менее громким",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста сделай телефон менее громким",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис сделай телефон менее громким",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "сделай телефон менее громким сейчас",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу сделай телефон менее громким",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "запусти воспроизведение",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста запусти воспроизведение",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис запусти воспроизведение",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "запусти воспроизведение сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу запусти воспроизведение",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "включи музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста включи музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис включи музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "включи музыку сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу включи музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "возобнови музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста возобнови музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис возобнови музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "возобнови музыку сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу возобнови музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "начни проигрывание",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста начни проигрывание",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис начни проигрывание",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "начни проигрывание сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу начни проигрывание",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "запусти плеер",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста запусти плеер",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис запусти плеер",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "запусти плеер сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу запусти плеер",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "продолжи воспроизведение",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста продолжи воспроизведение",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис продолжи воспроизведение",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "продолжи воспроизведение сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу продолжи воспроизведение",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "возобнови аудио",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста возобнови аудио",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис возобнови аудио",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "возобнови аудио сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу возобнови аудио",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "воспроизводи музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста воспроизводи музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис воспроизводи музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "воспроизводи музыку сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу воспроизводи музыку",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пусть музыка играет",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста пусть музыка играет",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис пусть музыка играет",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пусть музыка играет сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу пусть музыка играет",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "включи проигрывание",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста включи проигрывание",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис включи проигрывание",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "включи проигрывание сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу включи проигрывание",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "нажми плей",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста нажми плей",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис нажми плей",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "нажми плей сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу нажми плей",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "продолжи песню",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста продолжи песню",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис продолжи песню",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "продолжи песню сейчас",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу продолжи песню",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "останови музыку",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста останови музыку",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис останови музыку",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "останови музыку сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу останови музыку",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "поставь на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста поставь на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис поставь на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "поставь на паузу сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу поставь на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пауза воспроизведения",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста пауза воспроизведения",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис пауза воспроизведения",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пауза воспроизведения сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу пауза воспроизведения",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "приостанови песню",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста приостанови песню",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис приостанови песню",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "приостанови песню сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу приостанови песню",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прекрати проигрывание",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста прекрати проигрывание",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис прекрати проигрывание",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прекрати проигрывание сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу прекрати проигрывание",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "выключи музыку",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста выключи музыку",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис выключи музыку",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "выключи музыку сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу выключи музыку",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "останови проигрывание",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста останови проигрывание",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис останови проигрывание",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "останови проигрывание сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу останови проигрывание",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "заморозь воспроизведение",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста заморозь воспроизведение",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис заморозь воспроизведение",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "заморозь воспроизведение сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу заморозь воспроизведение",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "поставь аудио на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста поставь аудио на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис поставь аудио на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "поставь аудио на паузу сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу поставь аудио на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пусть музыка замолчит",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста пусть музыка замолчит",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис пусть музыка замолчит",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пусть музыка замолчит сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу пусть музыка замолчит",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "нажми паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста нажми паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис нажми паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "нажми паузу сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу нажми паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "приостанови плеер",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "пожалуйста приостанови плеер",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "джарвис приостанови плеер",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "приостанови плеер сейчас",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "прошу приостанови плеер",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-train-aug"
+  },
+  {
+    "text": "как включить фонарик",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис как включить фонарик",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "почему звук тихий",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис почему звук тихий",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "что такое настройки",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис что такое настройки",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "зачем нужна пауза",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис зачем нужна пауза",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "когда открываются приложения",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис когда открываются приложения",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "можешь объяснить уведомления",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис можешь объяснить уведомления",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "как вернуться домой",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис как вернуться домой",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "каким образом выключают свет",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис каким образом выключают свет",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "act-train"
+  },
+  {
+    "text": "расскажи про фонарик",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис расскажи про фонарик",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "объясни громкость",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис объясни громкость",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "я обсуждаю музыку",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис я обсуждаю музыку",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "я думаю про настройки",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис я думаю про настройки",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "поговорим о приложениях",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис поговорим о приложениях",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "это описание кнопки назад",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис это описание кнопки назад",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "музыка сегодня громкая",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис музыка сегодня громкая",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "уведомления мне интересны",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис уведомления мне интересны",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "act-train"
+  },
+  {
+    "text": "не включай фонарь",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис не включай фонарь",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "не надо громче",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис не надо громче",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "запрещаю менять звук",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис запрещаю менять звук",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "не открывай шторку",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис не открывай шторку",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "без включения музыки",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис без включения музыки",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "нельзя выходить домой",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис нельзя выходить домой",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "не отключай фонарь",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис не отключай фонарь",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "никогда не нажимай назад",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис никогда не нажимай назад",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "act-train"
+  },
+  {
+    "text": "он сказал включи музыку",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис он сказал включи музыку",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "друг попросил открыть настройки",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис друг попросил открыть настройки",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "цитата включи фонарик",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис цитата включи фонарик",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "«погаси фонарь»",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис «погаси фонарь»",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "фраза сделай громче",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис фраза сделай громче",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "она написала вернись назад",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис она написала вернись назад",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "я сказал ему включи свет",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис я сказал ему включи свет",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "слово пауза это цитата",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис слово пауза это цитата",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "act-train"
+  },
+  {
+    "text": "включи фонарь и открой настройки",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис включи фонарь и открой настройки",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "сделай громче но ничего не меняй",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис сделай громче но ничего не меняй",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "может включить музыку",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис может включить музыку",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "настройки или музыка",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис настройки или музыка",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "фонарь громче назад",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис фонарь громче назад",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "если нужно открой шторку",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис если нужно открой шторку",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "звук",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис звук",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "фонарик",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис фонарик",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "act-train"
+  },
+  {
+    "text": "включи авиарежим",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис включи авиарежим",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "купить товар",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис купить товар",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "сделай фотографию",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис сделай фотографию",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "сотри историю",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис сотри историю",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "отправь сообщение маме",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис отправь сообщение маме",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "позвони другу",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис позвони другу",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "отключи защиту",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис отключи защиту",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "открой банковское приложение",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис открой банковское приложение",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "включи блютуз",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис включи блютуз",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "перезагрузи телефон",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис перезагрузи телефон",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "измени vpn",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис измени vpn",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "посчитай интеграл",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  },
+  {
+    "text": "джарвис посчитай интеграл",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "act-train"
+  }
+]

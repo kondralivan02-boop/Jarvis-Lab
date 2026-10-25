@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Jarvis Lab</string>
+    <string name="accessibility_service_description">Allows Jarvis Lab to read supported UI elements and perform user-requested taps, swipes and global navigation actions.</string>
+</resources>

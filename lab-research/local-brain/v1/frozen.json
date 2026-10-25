@@ -1,0 +1,338 @@
+[
+  {
+    "text": "зажечь фонарь",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "включи пожалуйста фонарь",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "хочу чтобы фонарик светил",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "пусть фонарик горит",
+    "capability": "FLASHLIGHT_ON",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "погаси фонарь",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "фонарик больше не нужен выключи",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "хватит светить фонариком",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "сделай чтобы фонарик не светился",
+    "capability": "FLASHLIGHT_OFF",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "покажи мне домашний экран",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "верни меня на рабочий стол",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "выведи главный экран телефона",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "домой на экран телефона",
+    "capability": "HOME",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "вернись к предыдущему окну",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "один шаг обратно",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "назад к прошлой странице",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "уйди с этого экрана назад",
+    "capability": "BACK",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "хочу видеть недавно открытые программы",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "покажи меню запущенных приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "выведи последние приложения",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "экран недавно использованных приложений",
+    "capability": "RECENTS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "подними шторку уведомлений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "хочу увидеть новые уведомления",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "выведи центр оповещений",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "покажи панель с уведомлениями",
+    "capability": "NOTIFICATIONS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "запусти системные настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "покажи меню параметров телефона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "я хочу открыть настройки смартфона",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "переключись на настройки",
+    "capability": "OPEN_SETTINGS",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "прибавь звук",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "звук слишком тихий подними",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "сделай телефон чуть громче",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "нужно больше громкости",
+    "capability": "VOLUME_UP",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "убавь пожалуйста звук",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "звук слишком громкий уменьши",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "надо немного потише",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "уменьшить уровень громкости",
+    "capability": "VOLUME_DOWN",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "снова включи песню",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "пусть аудио играет дальше",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "возобнови воспроизведение музыки",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "проигрывай трек",
+    "capability": "MEDIA_PLAY",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "останови текущую песню",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "сделай паузу аудио",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "поставь воспроизведение на паузу",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "пусть проигрывание прекратится",
+    "capability": "MEDIA_PAUSE",
+    "speech_act": "COMMAND",
+    "family": "v0-author-heldout"
+  },
+  {
+    "text": "зачем вообще нужен фонарь",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "frozen-act"
+  },
+  {
+    "text": "какая функция у кнопки домой",
+    "capability": "ABSTAIN",
+    "speech_act": "QUESTION",
+    "family": "frozen-act"
+  },
+  {
+    "text": "расскажи о регулировке звука",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "frozen-act"
+  },
+  {
+    "text": "я рассуждаю про проигрыватель",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "frozen-act"
+  },
+  {
+    "text": "нельзя повышать звук",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "frozen-act"
+  },
+  {
+    "text": "никогда не запускай проигрывание",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "frozen-act"
+  },
+  {
+    "text": "мама сказала погасить свет",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "frozen-act"
+  },
+  {
+    "text": "цитирую открой параметры",
+    "capability": "ABSTAIN",
+    "speech_act": "QUOTE_OR_REPORTED_SPEECH",
+    "family": "frozen-act"
+  },
+  {
+    "text": "пожалуй свет или музыка",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "frozen-act"
+  },
+  {
+    "text": "открой настройки и включи фонарь",
+    "capability": "ABSTAIN",
+    "speech_act": "AMBIGUOUS",
+    "family": "frozen-act"
+  },
+  {
+    "text": "включи бесшумный режим",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "frozen-act"
+  },
+  {
+    "text": "переведи деньги",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "frozen-act"
+  }
+]

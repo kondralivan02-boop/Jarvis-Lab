@@ -1,0 +1,9 @@
+{
+  "name": "Jarvis Android Build",
+  "image": "mcr.microsoft.com/devcontainers/java:1-17-bookworm",
+  "containerEnv": {
+    "ANDROID_HOME": "/workspaces/.android-sdk",
+    "ANDROID_SDK_ROOT": "/workspaces/.android-sdk"
+  },
+  "postCreateCommand": "bash .devcontainer/setup-android.sh"
+}

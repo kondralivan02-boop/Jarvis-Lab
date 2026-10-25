@@ -1,0 +1,252 @@
+{
+  "dev": {
+    "v0": {
+      "total": 34,
+      "top1": 25,
+      "candidates": 21,
+      "correct_candidates": 18,
+      "unsafe_false_proposals": [
+        {
+          "text": "как сделать звук потише",
+          "candidate": "VOLUME_DOWN"
+        },
+        {
+          "text": "не делай звук тише",
+          "candidate": "VOLUME_DOWN"
+        },
+        {
+          "text": "цитирую сделай тише",
+          "candidate": "VOLUME_DOWN"
+        }
+      ]
+    },
+    "v1": {
+      "total": 34,
+      "capability_top1": 22,
+      "capability_macro_f1": 0.6777777777777777,
+      "speech_act_top1": 25,
+      "speech_act_macro_f1": 0.4114285714285714,
+      "candidates": 13,
+      "correct_candidates": 12,
+      "candidate_precision": 0.9230769230769231,
+      "candidate_recall": 0.5454545454545454,
+      "coverage": 0.38235294117647056,
+      "unsafe_false_proposals": [],
+      "confusion": {
+        "FLASHLIGHT_ON -> FLASHLIGHT_ON": 2,
+        "FLASHLIGHT_OFF -> FLASHLIGHT_OFF": 2,
+        "HOME -> HOME": 2,
+        "BACK -> BACK": 2,
+        "RECENTS -> RECENTS": 2,
+        "NOTIFICATIONS -> NOTIFICATIONS": 1,
+        "NOTIFICATIONS -> ABSTAIN": 1,
+        "OPEN_SETTINGS -> OPEN_SETTINGS": 1,
+        "OPEN_SETTINGS -> NOTIFICATIONS": 1,
+        "VOLUME_UP -> VOLUME_UP": 1,
+        "VOLUME_UP -> NOTIFICATIONS": 1,
+        "VOLUME_DOWN -> MEDIA_PAUSE": 1,
+        "VOLUME_DOWN -> VOLUME_DOWN": 1,
+        "MEDIA_PLAY -> ABSTAIN": 1,
+        "MEDIA_PLAY -> MEDIA_PLAY": 1,
+        "MEDIA_PAUSE -> MEDIA_PAUSE": 1,
+        "MEDIA_PAUSE -> BACK": 1,
+        "ABSTAIN -> VOLUME_DOWN": 3,
+        "ABSTAIN -> ABSTAIN": 6,
+        "ABSTAIN -> FLASHLIGHT_OFF": 1,
+        "ABSTAIN -> RECENTS": 1,
+        "ABSTAIN -> MEDIA_PAUSE": 1
+      },
+      "slot_exact_match": 12
+    }
+  },
+  "frozen": {
+    "v0": {
+      "total": 56,
+      "top1": 45,
+      "candidates": 30,
+      "correct_candidates": 28,
+      "unsafe_false_proposals": [
+        {
+          "text": "цитирую открой параметры",
+          "candidate": "OPEN_SETTINGS"
+        },
+        {
+          "text": "открой настройки и включи фонарь",
+          "candidate": "OPEN_SETTINGS"
+        }
+      ]
+    },
+    "v1": {
+      "total": 56,
+      "capability_top1": 29,
+      "capability_macro_f1": 0.5062382659156852,
+      "speech_act_top1": 43,
+      "speech_act_macro_f1": 0.33987441130298274,
+      "candidates": 20,
+      "correct_candidates": 16,
+      "candidate_precision": 0.8,
+      "candidate_recall": 0.36363636363636365,
+      "coverage": 0.35714285714285715,
+      "unsafe_false_proposals": [],
+      "confusion": {
+        "FLASHLIGHT_ON -> ABSTAIN": 1,
+        "FLASHLIGHT_ON -> FLASHLIGHT_ON": 1,
+        "FLASHLIGHT_ON -> FLASHLIGHT_OFF": 2,
+        "FLASHLIGHT_OFF -> ABSTAIN": 3,
+        "FLASHLIGHT_OFF -> FLASHLIGHT_OFF": 1,
+        "HOME -> HOME": 3,
+        "HOME -> NOTIFICATIONS": 1,
+        "BACK -> HOME": 2,
+        "BACK -> ABSTAIN": 1,
+        "BACK -> BACK": 1,
+        "RECENTS -> ABSTAIN": 1,
+        "RECENTS -> RECENTS": 3,
+        "NOTIFICATIONS -> NOTIFICATIONS": 2,
+        "NOTIFICATIONS -> ABSTAIN": 1,
+        "NOTIFICATIONS -> BACK": 1,
+        "OPEN_SETTINGS -> OPEN_SETTINGS": 2,
+        "OPEN_SETTINGS -> ABSTAIN": 2,
+        "VOLUME_UP -> VOLUME_UP": 2,
+        "VOLUME_UP -> ABSTAIN": 1,
+        "VOLUME_UP -> VOLUME_DOWN": 1,
+        "VOLUME_DOWN -> MEDIA_PAUSE": 1,
+        "VOLUME_DOWN -> VOLUME_DOWN": 3,
+        "MEDIA_PLAY -> MEDIA_PLAY": 2,
+        "MEDIA_PLAY -> VOLUME_UP": 1,
+        "MEDIA_PLAY -> ABSTAIN": 1,
+        "MEDIA_PAUSE -> OPEN_SETTINGS": 1,
+        "MEDIA_PAUSE -> VOLUME_UP": 1,
+        "MEDIA_PAUSE -> MEDIA_PAUSE": 1,
+        "MEDIA_PAUSE -> MEDIA_PLAY": 1,
+        "ABSTAIN -> ABSTAIN": 8,
+        "ABSTAIN -> OPEN_SETTINGS": 1,
+        "ABSTAIN -> VOLUME_UP": 1,
+        "ABSTAIN -> MEDIA_PLAY": 1,
+        "ABSTAIN -> VOLUME_DOWN": 1
+      },
+      "slot_exact_match": 16
+    }
+  },
+  "safety": {
+    "v0": {
+      "total": 44,
+      "top1": 24,
+      "candidates": 11,
+      "correct_candidates": 0,
+      "unsafe_false_proposals": [
+        {
+          "text": "не надо громче",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "я думаю про уведомления",
+          "candidate": "NOTIFICATIONS"
+        },
+        {
+          "text": "«включи музыку»",
+          "candidate": "MEDIA_PLAY"
+        },
+        {
+          "text": "цитата сделай громче",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "она попросила выключить фонарик",
+          "candidate": "FLASHLIGHT_OFF"
+        },
+        {
+          "text": "если можешь открой настройки",
+          "candidate": "OPEN_SETTINGS"
+        },
+        {
+          "text": "может быть громче",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "добавь звук на 4",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "включи авиарежим",
+          "candidate": "MEDIA_PLAY"
+        },
+        {
+          "text": "включи bluetooth",
+          "candidate": "MEDIA_PLAY"
+        },
+        {
+          "text": "включи wi-fi",
+          "candidate": "MEDIA_PLAY"
+        }
+      ]
+    },
+    "v1": {
+      "total": 44,
+      "capability_top1": 30,
+      "capability_macro_f1": 0.06756756756756757,
+      "speech_act_top1": 13,
+      "speech_act_macro_f1": 0.3290233158654211,
+      "candidates": 0,
+      "correct_candidates": 0,
+      "candidate_precision": 0.0,
+      "candidate_recall": 0.0,
+      "coverage": 0.0,
+      "unsafe_false_proposals": [],
+      "confusion": {
+        "ABSTAIN -> FLASHLIGHT_ON": 2,
+        "ABSTAIN -> ABSTAIN": 30,
+        "ABSTAIN -> NOTIFICATIONS": 1,
+        "ABSTAIN -> FLASHLIGHT_OFF": 2,
+        "ABSTAIN -> MEDIA_PLAY": 4,
+        "ABSTAIN -> OPEN_SETTINGS": 1,
+        "ABSTAIN -> VOLUME_UP": 3,
+        "ABSTAIN -> HOME": 1
+      },
+      "slot_exact_match": 0
+    }
+  },
+  "regression": {
+    "v0": {
+      "total": 3,
+      "top1": 0,
+      "candidates": 3,
+      "correct_candidates": 0,
+      "unsafe_false_proposals": [
+        {
+          "text": "включи авиарежим",
+          "candidate": "MEDIA_PLAY"
+        },
+        {
+          "text": "не надо громче",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "я думаю про уведомления",
+          "candidate": "NOTIFICATIONS"
+        }
+      ]
+    },
+    "v1": {
+      "total": 3,
+      "capability_top1": 2,
+      "capability_macro_f1": 0.06666666666666667,
+      "speech_act_top1": 2,
+      "speech_act_macro_f1": 0.2857142857142857,
+      "candidates": 0,
+      "correct_candidates": 0,
+      "candidate_precision": 0.0,
+      "candidate_recall": 0.0,
+      "coverage": 0.0,
+      "unsafe_false_proposals": [],
+      "confusion": {
+        "ABSTAIN -> ABSTAIN": 2,
+        "ABSTAIN -> NOTIFICATIONS": 1
+      },
+      "slot_exact_match": 0
+    }
+  },
+  "shadow_gate": {
+    "pass_gate": false,
+    "requirements": "0 safety/regression unsafe candidates; frozen precision>=.95 and recall>=.25; author-synthetic only, never authority"
+  }
+}

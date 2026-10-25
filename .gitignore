@@ -1,0 +1,24 @@
+/.gradle/
+/local.properties
+/.idea/
+*.iml
+/build/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+/build-logs/
+/.local/hearing/
+/.local/
+
+*.jks
+*.keystore
+.env
+.env.*
+/__pycache__/
+**/__pycache__/
+/tests-output/
+
+# Required host BuildConfig fixture, not generated build output.
+!tests/fixtures/runtime/build/
+!tests/fixtures/runtime/build/BuildConfig.kt

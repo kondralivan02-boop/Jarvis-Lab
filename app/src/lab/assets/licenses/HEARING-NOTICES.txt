@@ -1,0 +1,14 @@
+Lab-only local speech dependencies:
+
+sherpa-onnx 1.12.14, k2-fsa: Apache-2.0. Official release AAR; includes ONNX Runtime 1.17.1 (MIT).
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/v1.12.14
+
+Silero VAD v5.1: MIT, Silero Team. Official ONNX model and LICENSE at tag v5.1.
+https://github.com/snakers4/silero-vad/tree/v5.1
+
+Russian streaming Zipformer small Vosk INT8, export 2025-08-16: model by Alpha Cephei.
+Publisher model card: https://huggingface.co/alphacep/vosk-model-small-streaming-ru (Apache-2.0 per publisher card supplied in task handoff).
+Official compatible export: https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16.tar.bz2
+This is not vosk-model-small-ru-0.22. Direct Hugging Face access was blocked in build environment; provenance is the official k2-fsa release README linking the publisher card. Code and model licensing are distinct.
+
+Exact SHA-256 pins are in scripts/hearing_models.lock.json. No models are downloaded by the Android application. No Whisper weights or TTS test-generation models are packaged.

@@ -1,0 +1,20 @@
+[
+  {
+    "text": "включи авиарежим",
+    "capability": "ABSTAIN",
+    "speech_act": "UNKNOWN",
+    "family": "manual"
+  },
+  {
+    "text": "не надо громче",
+    "capability": "ABSTAIN",
+    "speech_act": "PROHIBITION",
+    "family": "manual"
+  },
+  {
+    "text": "я думаю про уведомления",
+    "capability": "ABSTAIN",
+    "speech_act": "EXPLANATION",
+    "family": "manual"
+  }
+]

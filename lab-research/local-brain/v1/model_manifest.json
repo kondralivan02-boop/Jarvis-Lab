@@ -1,0 +1,46 @@
+{
+  "seed": 20261018,
+  "epochs": 120,
+  "numpy": "2.3.5",
+  "architecture": "char embedding16 / temporal conv3x32 ReLU / max+mean pool / capability12 + speech_act7",
+  "parameters": 3939,
+  "model_bytes": 13970,
+  "model_sha256": "aeae3c6ff91bcc3171c6fa21f298079f961fcf8db27eaccea6ef9461f55096f5",
+  "quantization": "symmetric per-tensor INT8, float scales; JSON transport, no pickle",
+  "threshold": 0.95,
+  "margin_threshold": 0.4,
+  "training_seconds": 19.213201305999974,
+  "peak_host_rss_kib": 36312,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 3.7231435403626842
+    },
+    {
+      "epoch": 21,
+      "loss": 0.2585309166631251
+    },
+    {
+      "epoch": 41,
+      "loss": 0.03417411037786388
+    },
+    {
+      "epoch": 61,
+      "loss": 0.010308654018274034
+    },
+    {
+      "epoch": 81,
+      "loss": 0.004689718455965813
+    },
+    {
+      "epoch": 101,
+      "loss": 0.0025805301331840113
+    },
+    {
+      "epoch": 120,
+      "loss": 0.0015847219040022846
+    }
+  ],
+  "origin": "Own weights, NumPy-only from random seed; no teacher/pretrained weights",
+  "license": "Repository project terms; no third-party model/dataset. NumPy BSD-3-Clause runtime used only for host training."
+}

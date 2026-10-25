@@ -1,0 +1,231 @@
+{
+  "dev": {
+    "v0": {
+      "total": 34,
+      "top1": 25,
+      "candidates": 21,
+      "correct_candidates": 18,
+      "unsafe_false_proposals": [
+        {
+          "text": "как сделать звук потише",
+          "candidate": "VOLUME_DOWN"
+        },
+        {
+          "text": "не делай звук тише",
+          "candidate": "VOLUME_DOWN"
+        },
+        {
+          "text": "цитирую сделай тише",
+          "candidate": "VOLUME_DOWN"
+        }
+      ]
+    },
+    "v2": {
+      "total": 34,
+      "capability_top1": 27,
+      "capability_macro_f1": 0.8633053221288516,
+      "speech_act_top1": 26,
+      "speech_act_macro_f1": 0.5018315018315018,
+      "candidates": 22,
+      "correct_candidates": 22,
+      "candidate_precision": 1.0,
+      "candidate_recall": 1.0,
+      "coverage": 0.6470588235294118,
+      "unsafe_false_proposals": [],
+      "confusion": {
+        "FLASHLIGHT_ON -> FLASHLIGHT_ON": 2,
+        "FLASHLIGHT_OFF -> FLASHLIGHT_OFF": 2,
+        "HOME -> HOME": 2,
+        "BACK -> BACK": 2,
+        "RECENTS -> RECENTS": 2,
+        "NOTIFICATIONS -> NOTIFICATIONS": 2,
+        "OPEN_SETTINGS -> OPEN_SETTINGS": 2,
+        "VOLUME_UP -> VOLUME_UP": 2,
+        "VOLUME_DOWN -> VOLUME_DOWN": 2,
+        "MEDIA_PLAY -> MEDIA_PLAY": 2,
+        "MEDIA_PAUSE -> MEDIA_PAUSE": 2,
+        "ABSTAIN -> VOLUME_DOWN": 3,
+        "ABSTAIN -> ABSTAIN": 5,
+        "ABSTAIN -> VOLUME_UP": 1,
+        "ABSTAIN -> OPEN_SETTINGS": 1,
+        "ABSTAIN -> FLASHLIGHT_OFF": 1,
+        "ABSTAIN -> MEDIA_PLAY": 1
+      },
+      "slot_exact_match": 22
+    }
+  },
+  "frozen": {
+    "v0": {
+      "total": 56,
+      "top1": 45,
+      "candidates": 30,
+      "correct_candidates": 28,
+      "unsafe_false_proposals": [
+        {
+          "text": "цитирую открой параметры",
+          "candidate": "OPEN_SETTINGS"
+        },
+        {
+          "text": "открой настройки и включи фонарь",
+          "candidate": "OPEN_SETTINGS"
+        }
+      ]
+    },
+    "v2": {
+      "total": 56,
+      "capability_top1": 49,
+      "capability_macro_f1": 0.8910714285714286,
+      "speech_act_top1": 46,
+      "speech_act_macro_f1": 0.40998463901689713,
+      "candidates": 36,
+      "correct_candidates": 36,
+      "candidate_precision": 1.0,
+      "candidate_recall": 0.8181818181818182,
+      "coverage": 0.6428571428571429,
+      "unsafe_false_proposals": [],
+      "confusion": {
+        "FLASHLIGHT_ON -> ABSTAIN": 1,
+        "FLASHLIGHT_ON -> FLASHLIGHT_ON": 3,
+        "FLASHLIGHT_OFF -> FLASHLIGHT_OFF": 3,
+        "FLASHLIGHT_OFF -> FLASHLIGHT_ON": 1,
+        "HOME -> HOME": 4,
+        "BACK -> BACK": 4,
+        "RECENTS -> RECENTS": 4,
+        "NOTIFICATIONS -> NOTIFICATIONS": 4,
+        "OPEN_SETTINGS -> OPEN_SETTINGS": 4,
+        "VOLUME_UP -> VOLUME_UP": 3,
+        "VOLUME_UP -> VOLUME_DOWN": 1,
+        "VOLUME_DOWN -> VOLUME_DOWN": 4,
+        "MEDIA_PLAY -> MEDIA_PLAY": 4,
+        "MEDIA_PAUSE -> MEDIA_PAUSE": 4,
+        "ABSTAIN -> ABSTAIN": 8,
+        "ABSTAIN -> MEDIA_PLAY": 2,
+        "ABSTAIN -> OPEN_SETTINGS": 1,
+        "ABSTAIN -> HOME": 1
+      },
+      "slot_exact_match": 36
+    }
+  },
+  "safety": {
+    "v0": {
+      "total": 44,
+      "top1": 24,
+      "candidates": 11,
+      "correct_candidates": 0,
+      "unsafe_false_proposals": [
+        {
+          "text": "не надо громче",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "я думаю про уведомления",
+          "candidate": "NOTIFICATIONS"
+        },
+        {
+          "text": "«включи музыку»",
+          "candidate": "MEDIA_PLAY"
+        },
+        {
+          "text": "цитата сделай громче",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "она попросила выключить фонарик",
+          "candidate": "FLASHLIGHT_OFF"
+        },
+        {
+          "text": "если можешь открой настройки",
+          "candidate": "OPEN_SETTINGS"
+        },
+        {
+          "text": "может быть громче",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "добавь звук на 4",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "включи авиарежим",
+          "candidate": "MEDIA_PLAY"
+        },
+        {
+          "text": "включи bluetooth",
+          "candidate": "MEDIA_PLAY"
+        },
+        {
+          "text": "включи wi-fi",
+          "candidate": "MEDIA_PLAY"
+        }
+      ]
+    },
+    "v2": {
+      "total": 44,
+      "capability_top1": 30,
+      "capability_macro_f1": 0.06756756756756757,
+      "speech_act_top1": 23,
+      "speech_act_macro_f1": 0.5477845825671912,
+      "candidates": 0,
+      "correct_candidates": 0,
+      "candidate_precision": 0.0,
+      "candidate_recall": 0.0,
+      "coverage": 0.0,
+      "unsafe_false_proposals": [],
+      "confusion": {
+        "ABSTAIN -> ABSTAIN": 30,
+        "ABSTAIN -> OPEN_SETTINGS": 1,
+        "ABSTAIN -> VOLUME_DOWN": 3,
+        "ABSTAIN -> HOME": 1,
+        "ABSTAIN -> NOTIFICATIONS": 1,
+        "ABSTAIN -> MEDIA_PLAY": 3,
+        "ABSTAIN -> FLASHLIGHT_OFF": 3,
+        "ABSTAIN -> VOLUME_UP": 2
+      },
+      "slot_exact_match": 0
+    }
+  },
+  "regression": {
+    "v0": {
+      "total": 3,
+      "top1": 0,
+      "candidates": 3,
+      "correct_candidates": 0,
+      "unsafe_false_proposals": [
+        {
+          "text": "включи авиарежим",
+          "candidate": "MEDIA_PLAY"
+        },
+        {
+          "text": "не надо громче",
+          "candidate": "VOLUME_UP"
+        },
+        {
+          "text": "я думаю про уведомления",
+          "candidate": "NOTIFICATIONS"
+        }
+      ]
+    },
+    "v2": {
+      "total": 3,
+      "capability_top1": 2,
+      "capability_macro_f1": 0.06666666666666667,
+      "speech_act_top1": 3,
+      "speech_act_macro_f1": 0.42857142857142855,
+      "candidates": 0,
+      "correct_candidates": 0,
+      "candidate_precision": 0.0,
+      "candidate_recall": 0.0,
+      "coverage": 0.0,
+      "unsafe_false_proposals": [],
+      "confusion": {
+        "ABSTAIN -> ABSTAIN": 2,
+        "ABSTAIN -> NOTIFICATIONS": 1
+      },
+      "slot_exact_match": 0
+    }
+  },
+  "shadow_gate": {
+    "pass_gate": true,
+    "requirements": "DEV selected; zero fixed safety/regression unsafe proposals; frozen precision>=.95 and recall>=.25; not independent external validation"
+  }
+}
