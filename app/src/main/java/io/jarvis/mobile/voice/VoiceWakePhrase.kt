@@ -53,7 +53,10 @@ object VoiceWakePhrase {
     fun commandAfterWake(raw: String, customName: String? = null): String? {
         val text = raw.trim()
         val prefix = invocation(customName).find(text) ?: return null
+        // Strip address punctuation before the command, but preserve a trailing '?'
+        // so the local action router can reject questions instead of executing them.
         return text.substring(prefix.value.length)
-            .trim(' ', '\t', '\n', '\r', ',', '.', ':', ';', '-', '!', '?', '–', '—')
+            .trimStart(' ', '\t', '\n', '\r', ',', '.', ':', ';', '-', '!', '?', '–', '—')
+            .trimEnd(' ', '\t', '\n', '\r', ',', '.', ':', ';', '-', '!', '–', '—')
     }
 }
