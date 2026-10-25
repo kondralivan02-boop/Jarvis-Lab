@@ -34,6 +34,11 @@ fun main() {
         Ledger.Status.CANCELLED to Trace.Evidence.FAILED
     )) verify(inspect(status, evidence) == rejected,
         "contradictory $status/$evidence must fail closed")
+    verify(inspect(Ledger.Status.GOAL_OBSERVED, Trace.Evidence.STATE_CONFIRMED) ==
+        Bridge.Verdict.Rejected(Bridge.Rejection.FALSE_CONFIRMATION),
+        "already-observed goal cannot be treated as executed action")
+    verify(inspect(Ledger.Status.GOAL_OBSERVED, Trace.Evidence.NONE) == rejected,
+        "observed-goal status with wrong evidence must fail closed")
     verify(inspect(Ledger.Status.FAILED, Trace.Evidence.RETURNED_UNVERIFIED, epoch = 13) ==
         Bridge.Verdict.Rejected(Bridge.Rejection.CANCELLED), "STOP has priority")
     verify(inspect(Ledger.Status.FAILED, Trace.Evidence.RETURNED_UNVERIFIED,
