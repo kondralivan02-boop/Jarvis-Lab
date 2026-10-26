@@ -137,7 +137,7 @@ class HearingEngine(private val sourceFactory: () -> PcmSource, private val back
                 source?.let { runCatching { it.stop() };runCatching { it.close() } }
                 source=null;frame.fill(0)
                 if(microphoneAcquired) PcmCapture.releaseMicrophone()
-                synchronized(this) { if(!closed && completion!=null) onSpeechActivity(false) }
+                synchronized(this) { if(!closed && completion!=null) runCatching { onSpeechActivity(false) } }
             }
             // The capture is released before potentially expensive decoding, TTS or fallback.
             try {
