@@ -64,5 +64,50 @@ fun main() {
     verify(noAuthority.advisory.kind == Review.Kind.STOP_CANCELLED, "existing STOP wins")
     val wrongId = inspect(snap=ledger().copy(id=999)) as Bridge.Verdict.Reviewed
     verify(wrongId.advisory.kind == Review.Kind.REJECTED, "existing ledger task-id gate retained")
+
+    // Deterministic host-only clock skew, ledger window, and overflow stress.
+    fun stressInspect(nano: Long, elapsed: Long, window: Long, skew: Long,
+                      started: Long = nano + 100L, updated: Long = nano + window - 100L): Bridge.Verdict {
+        val endNano = nano + window
+        val endElapsed = elapsed + window + skew
+        val evidence = ledger(started, updated)
+        val observed = Core.World(19, listOf(Core.Observation(
+            on, endElapsed - 10L, Core.Source.DEVICE_ADAPTER)))
+        return Bridge.inspectReadOnly(
+            input(evidence, observed).copy(nowMs = endElapsed),
+            Bridge.PairSample(nano, elapsed),
+            Bridge.PairSample(endNano, endElapsed)) { true }
+    }
+    val random = java.util.Random(20261026L)
+    var reviewedCases = 0
+    var driftRejectedCases = 0
+    repeat(30_000) {
+        val nano = random.nextInt(1_000_000).toLong()
+        val elapsed = nano + random.nextInt(100_000).toLong()
+        val window = 200L + random.nextInt(58_800)
+        val skew = (random.nextInt(111) - 55).toLong()
+        val verdict = stressInspect(nano, elapsed, window, skew)
+        if (skew in -50L..50L) {
+            verify(verdict is Bridge.Verdict.Reviewed &&
+                !verdict.authorityGranted && !verdict.deviceEffectVerified && !verdict.taskCompleted,
+                "aligned sample rejected or promoted: window=$window skew=$skew")
+            reviewedCases++
+        } else {
+            verify(verdict == Bridge.Verdict.Rejected(Bridge.Rejection.CLOCK_DRIFT_OR_SUSPEND),
+                "excess skew accepted: window=$window skew=$skew")
+            driftRejectedCases++
+        }
+    }
+    for (window in listOf(200L, 1_000L, 60_000L)) {
+        verify(stressInspect(10_000L, 12_000L, window, 0L) is Bridge.Verdict.Reviewed,
+            "legal boundary window=$window")
+    }
+    denied(stressInspect(10_000L, 12_000L, 60_001L, 0L), Bridge.Rejection.INVALID_SAMPLE)
+    verify(stressInspect(100L, Long.MAX_VALUE - 205L, 200L, 0L, 150L, 250L)
+        is Bridge.Verdict.Reviewed, "near Long.MAX_VALUE valid sample")
+    denied(stressInspect(100L, Long.MAX_VALUE - 155L, 200L, -50L, 150L, 300L),
+        Bridge.Rejection.OVERFLOW)
+    println("CLOCK_DOMAIN_STRESS_PASS reviewed=$reviewedCases driftRejected=$driftRejectedCases")
+
     println("COGNITIVE_CLOCK_DOMAIN_BRIDGE_PASS checks=$checks android=NOT_RUN authority=false")
 }
