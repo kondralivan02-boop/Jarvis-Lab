@@ -21,6 +21,7 @@ fun main() {
     checkCase(SpeechTurnRecoveryGate.nextIdleChecks(1, false) == 2, "Second idle probe reaches threshold")
     checkCase(SpeechTurnRecoveryGate.idleTerminalDetected(2), "Two idle probes recover")
     checkCase(SpeechTurnRecoveryGate.nextIdleChecks(2, false) == 2, "Saturated counter")
+    checkCase(SpeechTurnRecoveryGate.nextIdleChecks(Int.MAX_VALUE, false) == 2, "Counter overflow saturates")
     checkCase(SpeechTurnRecoveryGate.nextIdleChecks(1, true) == 0, "Currently speaking resets idle counter")
     checkCase(SpeechTurnRecoveryGate.nextIdleChecks(2, true) == 0, "Active speaking never forces recovery")
     checkCase(SpeechTurnRecoveryGate.nextIdleChecks(-3, false) == 1, "Negative counter fails safely")

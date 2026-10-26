@@ -17,7 +17,7 @@ internal object SpeechTurnRecoveryGate {
         activeUtteranceId != null && activeUtteranceId == callbackUtteranceId
 
     fun nextIdleChecks(previousChecks: Int, ttsSpeaking: Boolean): Int =
-        if (ttsSpeaking) 0 else (previousChecks.coerceAtLeast(0) + 1).coerceAtMost(MAX_IDLE_CHECKS)
+        if (ttsSpeaking) 0 else (previousChecks.coerceIn(0, MAX_IDLE_CHECKS - 1) + 1)
 
     fun idleTerminalDetected(idleChecks: Int): Boolean = idleChecks >= MAX_IDLE_CHECKS
 }
