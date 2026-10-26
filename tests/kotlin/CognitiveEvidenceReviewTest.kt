@@ -70,6 +70,13 @@ object CognitiveEvidenceReviewTest {
         case("zero-action confirmed label cannot prove anything") {
             expect(Review.Kind.NEEDS_OBSERVATION, review(receipt(total = 0, confirmed = 0)), Review.Reason.PARTIAL_OR_UNVERIFIED_ACTIONS)
         }
+        case("impossible ledger duration cannot produce a world-goal candidate") {
+            val t = now()
+            expect(Review.Kind.NEEDS_OBSERVATION,
+                review(snapshot = receipt(updated = t, duration = 2),
+                    observed = world(time = t), clock = t),
+                Review.Reason.PARTIAL_OR_UNVERIFIED_ACTIONS)
+        }
         case("missing duration cannot count as finished") {
             expect(Review.Kind.NEEDS_OBSERVATION, review(receipt(duration = null)), Review.Reason.PARTIAL_OR_UNVERIFIED_ACTIONS)
         }
