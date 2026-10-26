@@ -106,7 +106,8 @@ object CognitiveEvidenceReview {
         if (ledger.route != TaskEvidenceLedger.Route.LOCAL ||
             ledger.evidence != VoiceTaskTrace.Evidence.STATE_CONFIRMED ||
             receipts.total == 0 || receipts.stateConfirmed != receipts.total ||
-            ledger.durationMs == null || ledger.durationMs < 0)
+            ledger.durationMs == null || ledger.durationMs < 0 ||
+            ledger.durationMs > ledger.updatedAtMs - ledger.startedAtMs)
             return out(Kind.NEEDS_OBSERVATION, Reason.PARTIAL_OR_UNVERIFIED_ACTIONS)
         val world = input.world ?: return out(Kind.NEEDS_OBSERVATION, Reason.MISSING_WORLD)
         if (world.epoch != input.expectedWorldEpoch)
